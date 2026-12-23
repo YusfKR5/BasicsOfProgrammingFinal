@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 263dda0821a82be4faf94d8270513b38
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4300000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Meshes/ShieldBlock_Bits_Emit.mesh
+  uploadId: 1095402

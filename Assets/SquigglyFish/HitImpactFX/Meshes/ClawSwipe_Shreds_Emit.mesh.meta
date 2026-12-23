@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2d418c84214e6d64e9d6696df044c08c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4300000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Meshes/ClawSwipe_Shreds_Emit.mesh
+  uploadId: 1095402

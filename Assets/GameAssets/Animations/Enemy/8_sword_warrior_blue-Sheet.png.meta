@@ -1,0 +1,4725 @@
+fileFormatVersion: 2
+guid: c15e65e42eff49540966e775bbc2771c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4922522970020638370
+    second: 8_sword_warrior_blue-Sheet_0
+  - first:
+      213: -453848155759027102
+    second: 8_sword_warrior_blue-Sheet_1
+  - first:
+      213: -2671682176667651368
+    second: 8_sword_warrior_blue-Sheet_2
+  - first:
+      213: -8066283667843774993
+    second: 8_sword_warrior_blue-Sheet_3
+  - first:
+      213: -3914623960555755517
+    second: 8_sword_warrior_blue-Sheet_4
+  - first:
+      213: 4266920123189352165
+    second: 8_sword_warrior_blue-Sheet_5
+  - first:
+      213: 8842754764119762539
+    second: 8_sword_warrior_blue-Sheet_6
+  - first:
+      213: -4215301377016711154
+    second: 8_sword_warrior_blue-Sheet_7
+  - first:
+      213: -3803932735097890977
+    second: 8_sword_warrior_blue-Sheet_8
+  - first:
+      213: 834971948222458010
+    second: 8_sword_warrior_blue-Sheet_9
+  - first:
+      213: -541946212659787770
+    second: 8_sword_warrior_blue-Sheet_10
+  - first:
+      213: 4234659713221688929
+    second: 8_sword_warrior_blue-Sheet_11
+  - first:
+      213: 5685015991510178851
+    second: 8_sword_warrior_blue-Sheet_12
+  - first:
+      213: -7788842955753103816
+    second: 8_sword_warrior_blue-Sheet_13
+  - first:
+      213: -8938064589721650251
+    second: 8_sword_warrior_blue-Sheet_14
+  - first:
+      213: 2651537552658348701
+    second: 8_sword_warrior_blue-Sheet_15
+  - first:
+      213: -8507100308477938756
+    second: 8_sword_warrior_blue-Sheet_16
+  - first:
+      213: -8975141409500317274
+    second: 8_sword_warrior_blue-Sheet_17
+  - first:
+      213: 8233643352080058028
+    second: 8_sword_warrior_blue-Sheet_18
+  - first:
+      213: 6082802757217048193
+    second: 8_sword_warrior_blue-Sheet_19
+  - first:
+      213: 8566925268534817674
+    second: 8_sword_warrior_blue-Sheet_20
+  - first:
+      213: 5290726224342540363
+    second: 8_sword_warrior_blue-Sheet_21
+  - first:
+      213: 960042756995154615
+    second: 8_sword_warrior_blue-Sheet_22
+  - first:
+      213: -276024696197390304
+    second: 8_sword_warrior_blue-Sheet_23
+  - first:
+      213: -3670738190811617590
+    second: 8_sword_warrior_blue-Sheet_24
+  - first:
+      213: -1016242492028432426
+    second: 8_sword_warrior_blue-Sheet_25
+  - first:
+      213: -3294692835960795486
+    second: 8_sword_warrior_blue-Sheet_26
+  - first:
+      213: 6621314600178557403
+    second: 8_sword_warrior_blue-Sheet_27
+  - first:
+      213: 1693403188533030391
+    second: 8_sword_warrior_blue-Sheet_28
+  - first:
+      213: -6162378349265117018
+    second: 8_sword_warrior_blue-Sheet_29
+  - first:
+      213: -3912699978932238093
+    second: 8_sword_warrior_blue-Sheet_30
+  - first:
+      213: 3112644847647980036
+    second: 8_sword_warrior_blue-Sheet_31
+  - first:
+      213: 7559418261752514892
+    second: 8_sword_warrior_blue-Sheet_32
+  - first:
+      213: -6834006408564805241
+    second: 8_sword_warrior_blue-Sheet_33
+  - first:
+      213: 3383188300451987598
+    second: 8_sword_warrior_blue-Sheet_34
+  - first:
+      213: -4834858298291360061
+    second: 8_sword_warrior_blue-Sheet_35
+  - first:
+      213: -9042942541979138268
+    second: 8_sword_warrior_blue-Sheet_36
+  - first:
+      213: -478967174228325792
+    second: 8_sword_warrior_blue-Sheet_37
+  - first:
+      213: 3092043581165017449
+    second: 8_sword_warrior_blue-Sheet_38
+  - first:
+      213: -7259873651249198580
+    second: 8_sword_warrior_blue-Sheet_39
+  - first:
+      213: 2372474811552564214
+    second: 8_sword_warrior_blue-Sheet_40
+  - first:
+      213: 7995272596471383620
+    second: 8_sword_warrior_blue-Sheet_41
+  - first:
+      213: 9157770741264436881
+    second: 8_sword_warrior_blue-Sheet_42
+  - first:
+      213: -5068769212570013947
+    second: 8_sword_warrior_blue-Sheet_43
+  - first:
+      213: -9080458169084733141
+    second: 8_sword_warrior_blue-Sheet_44
+  - first:
+      213: 5165291544613428083
+    second: 8_sword_warrior_blue-Sheet_45
+  - first:
+      213: 59993534188961006
+    second: 8_sword_warrior_blue-Sheet_46
+  - first:
+      213: -5488457104521633984
+    second: 8_sword_warrior_blue-Sheet_47
+  - first:
+      213: -8044754649204952952
+    second: 8_sword_warrior_blue-Sheet_48
+  - first:
+      213: 566517179831385047
+    second: 8_sword_warrior_blue-Sheet_49
+  - first:
+      213: 7767613475835580416
+    second: 8_sword_warrior_blue-Sheet_50
+  - first:
+      213: 1512304654770134726
+    second: 8_sword_warrior_blue-Sheet_51
+  - first:
+      213: -6117225066296695705
+    second: 8_sword_warrior_blue-Sheet_52
+  - first:
+      213: 6742714170020112879
+    second: 8_sword_warrior_blue-Sheet_53
+  - first:
+      213: -2497322166968563117
+    second: 8_sword_warrior_blue-Sheet_54
+  - first:
+      213: 7414431561246702046
+    second: 8_sword_warrior_blue-Sheet_55
+  - first:
+      213: 7020015114660216568
+    second: 8_sword_warrior_blue-Sheet_56
+  - first:
+      213: -8263241510484286695
+    second: 8_sword_warrior_blue-Sheet_57
+  - first:
+      213: 6558717280856335658
+    second: 8_sword_warrior_blue-Sheet_58
+  - first:
+      213: 5780663868164572262
+    second: 8_sword_warrior_blue-Sheet_59
+  - first:
+      213: -6188965170806637411
+    second: 8_sword_warrior_blue-Sheet_60
+  - first:
+      213: -8071948127338057087
+    second: 8_sword_warrior_blue-Sheet_61
+  - first:
+      213: -1994442180767686457
+    second: 8_sword_warrior_blue-Sheet_62
+  - first:
+      213: -6207620253801632609
+    second: 8_sword_warrior_blue-Sheet_63
+  - first:
+      213: -4756869314328662234
+    second: 8_sword_warrior_blue-Sheet_64
+  - first:
+      213: 8271481614893863255
+    second: 8_sword_warrior_blue-Sheet_65
+  - first:
+      213: -8656609495131972882
+    second: 8_sword_warrior_blue-Sheet_66
+  - first:
+      213: -8195160034781378259
+    second: 8_sword_warrior_blue-Sheet_67
+  - first:
+      213: 3188292563025648132
+    second: 8_sword_warrior_blue-Sheet_68
+  - first:
+      213: -8254148542040878947
+    second: 8_sword_warrior_blue-Sheet_69
+  - first:
+      213: -5313071922012688749
+    second: 8_sword_warrior_blue-Sheet_70
+  - first:
+      213: 4574163128145752113
+    second: 8_sword_warrior_blue-Sheet_71
+  - first:
+      213: -5395927303717718443
+    second: 8_sword_warrior_blue-Sheet_72
+  - first:
+      213: -6803196453622389510
+    second: 8_sword_warrior_blue-Sheet_73
+  - first:
+      213: -1327723190497633496
+    second: 8_sword_warrior_blue-Sheet_74
+  - first:
+      213: 8405461362460413649
+    second: 8_sword_warrior_blue-Sheet_75
+  - first:
+      213: -6723149848045537198
+    second: 8_sword_warrior_blue-Sheet_76
+  - first:
+      213: 8658333900556645384
+    second: 8_sword_warrior_blue-Sheet_77
+  - first:
+      213: -1972351484650542465
+    second: 8_sword_warrior_blue-Sheet_78
+  - first:
+      213: 6971301611055061645
+    second: 8_sword_warrior_blue-Sheet_79
+  - first:
+      213: 8192245251428638456
+    second: 8_sword_warrior_blue-Sheet_80
+  - first:
+      213: -7578484610725222650
+    second: 8_sword_warrior_blue-Sheet_81
+  - first:
+      213: -3487197645197781567
+    second: 8_sword_warrior_blue-Sheet_82
+  - first:
+      213: -9039929332062206577
+    second: 8_sword_warrior_blue-Sheet_83
+  - first:
+      213: -9158697340673721108
+    second: 8_sword_warrior_blue-Sheet_84
+  - first:
+      213: 7715625032365046633
+    second: 8_sword_warrior_blue-Sheet_85
+  - first:
+      213: -6753906181225771690
+    second: 8_sword_warrior_blue-Sheet_86
+  - first:
+      213: -1103898477161539749
+    second: 8_sword_warrior_blue-Sheet_87
+  - first:
+      213: 1875675755622032073
+    second: 8_sword_warrior_blue-Sheet_88
+  - first:
+      213: 3919003461396616774
+    second: 8_sword_warrior_blue-Sheet_89
+  - first:
+      213: 8376838600423580094
+    second: 8_sword_warrior_blue-Sheet_90
+  - first:
+      213: 5031447959880067667
+    second: 8_sword_warrior_blue-Sheet_91
+  - first:
+      213: 7201668769571715342
+    second: 8_sword_warrior_blue-Sheet_92
+  - first:
+      213: 8911796744455051242
+    second: 8_sword_warrior_blue-Sheet_93
+  - first:
+      213: 8148086812347171733
+    second: 8_sword_warrior_blue-Sheet_94
+  - first:
+      213: -503231232323142365
+    second: 8_sword_warrior_blue-Sheet_95
+  - first:
+      213: -8054900107414950528
+    second: 8_sword_warrior_blue-Sheet_96
+  - first:
+      213: 7248226962640131448
+    second: 8_sword_warrior_blue-Sheet_97
+  - first:
+      213: 2216377343630511579
+    second: 8_sword_warrior_blue-Sheet_98
+  - first:
+      213: -4229217978627504087
+    second: 8_sword_warrior_blue-Sheet_99
+  - first:
+      213: 4604631316117383060
+    second: 8_sword_warrior_blue-Sheet_100
+  - first:
+      213: -1164157149733425910
+    second: 8_sword_warrior_blue-Sheet_101
+  - first:
+      213: 6724217919872493007
+    second: 8_sword_warrior_blue-Sheet_102
+  - first:
+      213: -3355824354931899721
+    second: 8_sword_warrior_blue-Sheet_103
+  - first:
+      213: -8330384608195103570
+    second: 8_sword_warrior_blue-Sheet_104
+  - first:
+      213: 8266424152529688505
+    second: 8_sword_warrior_blue-Sheet_105
+  - first:
+      213: 1713382573062758240
+    second: 8_sword_warrior_blue-Sheet_106
+  - first:
+      213: 6807186031712316305
+    second: 8_sword_warrior_blue-Sheet_107
+  - first:
+      213: 2879111921322495753
+    second: 8_sword_warrior_blue-Sheet_108
+  - first:
+      213: -1436547795301412653
+    second: 8_sword_warrior_blue-Sheet_109
+  - first:
+      213: 6526101402564345375
+    second: 8_sword_warrior_blue-Sheet_110
+  - first:
+      213: 6315524733193075870
+    second: 8_sword_warrior_blue-Sheet_111
+  - first:
+      213: -3362809155410876713
+    second: 8_sword_warrior_blue-Sheet_112
+  - first:
+      213: -4683870175604951513
+    second: 8_sword_warrior_blue-Sheet_113
+  - first:
+      213: 2255235327402749737
+    second: 8_sword_warrior_blue-Sheet_114
+  - first:
+      213: 8487831663343263162
+    second: 8_sword_warrior_blue-Sheet_115
+  - first:
+      213: -8271701361086545825
+    second: 8_sword_warrior_blue-Sheet_116
+  - first:
+      213: -6199243657832236890
+    second: 8_sword_warrior_blue-Sheet_117
+  - first:
+      213: -2625858189782612795
+    second: 8_sword_warrior_blue-Sheet_118
+  - first:
+      213: 2546236861264684996
+    second: 8_sword_warrior_blue-Sheet_119
+  - first:
+      213: 3300891916010586626
+    second: 8_sword_warrior_blue-Sheet_120
+  - first:
+      213: 7062364836794200997
+    second: 8_sword_warrior_blue-Sheet_121
+  - first:
+      213: 8024814240490349236
+    second: 8_sword_warrior_blue-Sheet_122
+  - first:
+      213: -1445241505148026186
+    second: 8_sword_warrior_blue-Sheet_123
+  - first:
+      213: -7312832341241530302
+    second: 8_sword_warrior_blue-Sheet_124
+  - first:
+      213: 4775283930600929893
+    second: 8_sword_warrior_blue-Sheet_125
+  - first:
+      213: -3647588455598249777
+    second: 8_sword_warrior_blue-Sheet_126
+  - first:
+      213: -6282705941861965954
+    second: 8_sword_warrior_blue-Sheet_127
+  - first:
+      213: 853356189360229146
+    second: 8_sword_warrior_blue-Sheet_128
+  - first:
+      213: -7102105504722322649
+    second: 8_sword_warrior_blue-Sheet_129
+  - first:
+      213: 5019040481550415895
+    second: 8_sword_warrior_blue-Sheet_130
+  - first:
+      213: 8477435435116395757
+    second: 8_sword_warrior_blue-Sheet_131
+  - first:
+      213: -7931660424775764302
+    second: 8_sword_warrior_blue-Sheet_132
+  - first:
+      213: -616236207289001275
+    second: 8_sword_warrior_blue-Sheet_133
+  - first:
+      213: 1823936709218766372
+    second: 8_sword_warrior_blue-Sheet_134
+  - first:
+      213: -2099242848563655221
+    second: 8_sword_warrior_blue-Sheet_135
+  - first:
+      213: -1915724035901023669
+    second: 8_sword_warrior_blue-Sheet_136
+  - first:
+      213: -845925548626643786
+    second: 8_sword_warrior_blue-Sheet_137
+  - first:
+      213: -3388276298791932651
+    second: 8_sword_warrior_blue-Sheet_138
+  - first:
+      213: -6144689527462941943
+    second: 8_sword_warrior_blue-Sheet_139
+  - first:
+      213: 3300772468024978580
+    second: 8_sword_warrior_blue-Sheet_140
+  - first:
+      213: 1561245562499765376
+    second: 8_sword_warrior_blue-Sheet_141
+  - first:
+      213: -2033781552733683109
+    second: 8_sword_warrior_blue-Sheet_142
+  - first:
+      213: 4957758642937934270
+    second: 8_sword_warrior_blue-Sheet_143
+  - first:
+      213: -3058464910525828140
+    second: 8_sword_warrior_blue-Sheet_144
+  - first:
+      213: -6173074738970164977
+    second: 8_sword_warrior_blue-Sheet_145
+  - first:
+      213: -4875695172167520235
+    second: 8_sword_warrior_blue-Sheet_146
+  - first:
+      213: 8895785310813938074
+    second: 8_sword_warrior_blue-Sheet_147
+  - first:
+      213: -8141555249438660636
+    second: 8_sword_warrior_blue-Sheet_148
+  - first:
+      213: 3184137176783044801
+    second: 8_sword_warrior_blue-Sheet_149
+  - first:
+      213: 336115897597257337
+    second: 8_sword_warrior_blue-Sheet_150
+  - first:
+      213: -6150329017229398258
+    second: 8_sword_warrior_blue-Sheet_151
+  - first:
+      213: -6904048499784852440
+    second: 8_sword_warrior_blue-Sheet_152
+  - first:
+      213: 2152639229193236555
+    second: 8_sword_warrior_blue-Sheet_153
+  - first:
+      213: -3341908958065583782
+    second: 8_sword_warrior_blue-Sheet_154
+  - first:
+      213: 8503448351525153777
+    second: 8_sword_warrior_blue-Sheet_155
+  - first:
+      213: 7011191089944816958
+    second: 8_sword_warrior_blue-Sheet_156
+  - first:
+      213: 4954669822077465714
+    second: 8_sword_warrior_blue-Sheet_157
+  - first:
+      213: -4289462553125922127
+    second: 8_sword_warrior_blue-Sheet_158
+  - first:
+      213: 2932613133485579375
+    second: 8_sword_warrior_blue-Sheet_159
+  - first:
+      213: 3268407978968168320
+    second: 8_sword_warrior_blue-Sheet_160
+  - first:
+      213: -6625357192830042017
+    second: 8_sword_warrior_blue-Sheet_161
+  - first:
+      213: 1840687535132535420
+    second: 8_sword_warrior_blue-Sheet_162
+  - first:
+      213: -687431522405100217
+    second: 8_sword_warrior_blue-Sheet_163
+  - first:
+      213: 2431048276171039294
+    second: 8_sword_warrior_blue-Sheet_164
+  - first:
+      213: 4308758506189642370
+    second: 8_sword_warrior_blue-Sheet_165
+  - first:
+      213: 6403406378380919197
+    second: 8_sword_warrior_blue-Sheet_166
+  - first:
+      213: 4687316807246530556
+    second: 8_sword_warrior_blue-Sheet_167
+  - first:
+      213: -5840393345088087168
+    second: 8_sword_warrior_blue-Sheet_168
+  - first:
+      213: -7988326431806652032
+    second: 8_sword_warrior_blue-Sheet_169
+  - first:
+      213: 9088797962619959967
+    second: 8_sword_warrior_blue-Sheet_170
+  - first:
+      213: -4231196278716313333
+    second: 8_sword_warrior_blue-Sheet_171
+  - first:
+      213: -9027821890697650283
+    second: 8_sword_warrior_blue-Sheet_172
+  - first:
+      213: 7273981441267839890
+    second: 8_sword_warrior_blue-Sheet_173
+  - first:
+      213: -5690120075284839969
+    second: 8_sword_warrior_blue-Sheet_174
+  - first:
+      213: -4618430078935399290
+    second: 8_sword_warrior_blue-Sheet_175
+  - first:
+      213: -6274738874647584572
+    second: 8_sword_warrior_blue-Sheet_176
+  - first:
+      213: 499958544963259745
+    second: 8_sword_warrior_blue-Sheet_177
+  - first:
+      213: 2895684954662275072
+    second: 8_sword_warrior_blue-Sheet_178
+  - first:
+      213: -8705823649050550689
+    second: 8_sword_warrior_blue-Sheet_179
+  - first:
+      213: -8774415347010962758
+    second: 8_sword_warrior_blue-Sheet_180
+  - first:
+      213: -5505587409791943298
+    second: 8_sword_warrior_blue-Sheet_181
+  - first:
+      213: -5889647957767573374
+    second: 8_sword_warrior_blue-Sheet_182
+  - first:
+      213: 2239084830729091149
+    second: 8_sword_warrior_blue-Sheet_183
+  - first:
+      213: -646175543841209173
+    second: 8_sword_warrior_blue-Sheet_184
+  - first:
+      213: 8348486755185332750
+    second: 8_sword_warrior_blue-Sheet_185
+  - first:
+      213: -3155663789284437642
+    second: 8_sword_warrior_blue-Sheet_186
+  - first:
+      213: -7542526562878617609
+    second: 8_sword_warrior_blue-Sheet_187
+  - first:
+      213: 8654494463622823463
+    second: 8_sword_warrior_blue-Sheet_188
+  - first:
+      213: 3300572077125407704
+    second: 8_sword_warrior_blue-Sheet_189
+  - first:
+      213: -4551319111999045503
+    second: 8_sword_warrior_blue-Sheet_190
+  - first:
+      213: -2785926327103058689
+    second: 8_sword_warrior_blue-Sheet_191
+  - first:
+      213: -1502639612569922040
+    second: 8_sword_warrior_blue-Sheet_192
+  - first:
+      213: 2398160027195504654
+    second: 8_sword_warrior_blue-Sheet_193
+  - first:
+      213: -6665150070305078414
+    second: 8_sword_warrior_blue-Sheet_194
+  - first:
+      213: 8708593788678091813
+    second: 8_sword_warrior_blue-Sheet_195
+  - first:
+      213: 1754055479443714638
+    second: 8_sword_warrior_blue-Sheet_196
+  - first:
+      213: -8252311700012738849
+    second: 8_sword_warrior_blue-Sheet_197
+  - first:
+      213: 111292363582163048
+    second: 8_sword_warrior_blue-Sheet_198
+  - first:
+      213: 2883928000436630064
+    second: 8_sword_warrior_blue-Sheet_199
+  - first:
+      213: -7075995782754210191
+    second: 8_sword_warrior_blue-Sheet_200
+  - first:
+      213: -2629765914084403750
+    second: 8_sword_warrior_blue-Sheet_201
+  - first:
+      213: 3368826358374292183
+    second: 8_sword_warrior_blue-Sheet_202
+  - first:
+      213: -5315670271932717641
+    second: 8_sword_warrior_blue-Sheet_203
+  - first:
+      213: -3849748803361782611
+    second: 8_sword_warrior_blue-Sheet_204
+  - first:
+      213: -1021555707420200773
+    second: 8_sword_warrior_blue-Sheet_205
+  - first:
+      213: 484923216123624409
+    second: 8_sword_warrior_blue-Sheet_206
+  - first:
+      213: 9143436726928247060
+    second: 8_sword_warrior_blue-Sheet_207
+  - first:
+      213: -3673139949774071313
+    second: 8_sword_warrior_blue-Sheet_208
+  - first:
+      213: -235947115959464397
+    second: 8_sword_warrior_blue-Sheet_209
+  - first:
+      213: 8939063903580195818
+    second: 8_sword_warrior_blue-Sheet_210
+  - first:
+      213: 527536146329461774
+    second: 8_sword_warrior_blue-Sheet_211
+  - first:
+      213: 1398318564937478136
+    second: 8_sword_warrior_blue-Sheet_212
+  - first:
+      213: 5639443607027556831
+    second: 8_sword_warrior_blue-Sheet_213
+  - first:
+      213: -6015882752394668446
+    second: 8_sword_warrior_blue-Sheet_214
+  - first:
+      213: -2554397699376219636
+    second: 8_sword_warrior_blue-Sheet_215
+  - first:
+      213: -6470787219742266151
+    second: 8_sword_warrior_blue-Sheet_216
+  - first:
+      213: 7738825206520863570
+    second: 8_sword_warrior_blue-Sheet_217
+  - first:
+      213: 6948006025125205674
+    second: 8_sword_warrior_blue-Sheet_218
+  - first:
+      213: 3240735615165047758
+    second: 8_sword_warrior_blue-Sheet_219
+  - first:
+      213: -7249374995043523172
+    second: 8_sword_warrior_blue-Sheet_220
+  - first:
+      213: 8755539378691132145
+    second: 8_sword_warrior_blue-Sheet_221
+  - first:
+      213: 2974353305610389609
+    second: 8_sword_warrior_blue-Sheet_222
+  - first:
+      213: -5503354322037532465
+    second: 8_sword_warrior_blue-Sheet_223
+  - first:
+      213: -7755566569655148774
+    second: 8_sword_warrior_blue-Sheet_224
+  - first:
+      213: -2508310472309869161
+    second: 8_sword_warrior_blue-Sheet_225
+  - first:
+      213: -116706850292246727
+    second: 8_sword_warrior_blue-Sheet_226
+  - first:
+      213: -7319893384443445927
+    second: 8_sword_warrior_blue-Sheet_227
+  - first:
+      213: -4591522992126395297
+    second: 8_sword_warrior_blue-Sheet_228
+  - first:
+      213: -5723649697770448569
+    second: 8_sword_warrior_blue-Sheet_229
+  - first:
+      213: -6260354411975126411
+    second: 8_sword_warrior_blue-Sheet_230
+  - first:
+      213: -3930731101880235752
+    second: 8_sword_warrior_blue-Sheet_231
+  - first:
+      213: -5838562278333777322
+    second: 8_sword_warrior_blue-Sheet_232
+  - first:
+      213: 757588857118446793
+    second: 8_sword_warrior_blue-Sheet_233
+  - first:
+      213: 5550371131934360404
+    second: 8_sword_warrior_blue-Sheet_234
+  - first:
+      213: 8962348570389428023
+    second: 8_sword_warrior_blue-Sheet_235
+  - first:
+      213: 7614558050510204272
+    second: 8_sword_warrior_blue-Sheet_236
+  - first:
+      213: -8499497308905639063
+    second: 8_sword_warrior_blue-Sheet_237
+  - first:
+      213: -735204500722574626
+    second: 8_sword_warrior_blue-Sheet_238
+  - first:
+      213: -1444245445230917336
+    second: 8_sword_warrior_blue-Sheet_239
+  - first:
+      213: -5150522098184750842
+    second: 8_sword_warrior_blue-Sheet_240
+  - first:
+      213: -7516095974207766979
+    second: 8_sword_warrior_blue-Sheet_241
+  - first:
+      213: 6587006438603387963
+    second: 8_sword_warrior_blue-Sheet_242
+  - first:
+      213: 6429136872902241371
+    second: 8_sword_warrior_blue-Sheet_243
+  - first:
+      213: 7247593628604696079
+    second: 8_sword_warrior_blue-Sheet_244
+  - first:
+      213: -5674793663539581100
+    second: 8_sword_warrior_blue-Sheet_245
+  - first:
+      213: -8465921250600207558
+    second: 8_sword_warrior_blue-Sheet_246
+  - first:
+      213: -7018795648157914867
+    second: 8_sword_warrior_blue-Sheet_247
+  - first:
+      213: -2715055312052512732
+    second: 8_sword_warrior_blue-Sheet_248
+  - first:
+      213: 4043518217384092638
+    second: 8_sword_warrior_blue-Sheet_249
+  - first:
+      213: 8857131584511613097
+    second: 8_sword_warrior_blue-Sheet_250
+  - first:
+      213: 4557051215646043304
+    second: 8_sword_warrior_blue-Sheet_251
+  - first:
+      213: 2169495861634921911
+    second: 8_sword_warrior_blue-Sheet_252
+  - first:
+      213: -4543510894362037640
+    second: 8_sword_warrior_blue-Sheet_253
+  - first:
+      213: -1260793213414087620
+    second: 8_sword_warrior_blue-Sheet_254
+  - first:
+      213: -6576708401139700174
+    second: 8_sword_warrior_blue-Sheet_255
+  - first:
+      213: 6687558267036310098
+    second: 8_sword_warrior_blue-Sheet_256
+  - first:
+      213: -7152130266105359696
+    second: 8_sword_warrior_blue-Sheet_257
+  - first:
+      213: -3750411206299232742
+    second: 8_sword_warrior_blue-Sheet_258
+  - first:
+      213: -1407613181791131036
+    second: 8_sword_warrior_blue-Sheet_259
+  - first:
+      213: 5275103052798929762
+    second: 8_sword_warrior_blue-Sheet_260
+  - first:
+      213: 2391267979890329715
+    second: 8_sword_warrior_blue-Sheet_261
+  - first:
+      213: -1887775194986841294
+    second: 8_sword_warrior_blue-Sheet_262
+  - first:
+      213: 8079664594680800336
+    second: 8_sword_warrior_blue-Sheet_263
+  - first:
+      213: 4284867321770346991
+    second: 8_sword_warrior_blue-Sheet_264
+  - first:
+      213: 7559076465310719603
+    second: 8_sword_warrior_blue-Sheet_265
+  - first:
+      213: -548845564926878906
+    second: 8_sword_warrior_blue-Sheet_266
+  - first:
+      213: 4279635744851055901
+    second: 8_sword_warrior_blue-Sheet_267
+  - first:
+      213: 1733117668579686003
+    second: 8_sword_warrior_blue-Sheet_268
+  - first:
+      213: -7870599883770435290
+    second: 8_sword_warrior_blue-Sheet_269
+  - first:
+      213: -7480133736431921238
+    second: 8_sword_warrior_blue-Sheet_270
+  - first:
+      213: -2782494909347418600
+    second: 8_sword_warrior_blue-Sheet_271
+  - first:
+      213: -3508525952641586140
+    second: 8_sword_warrior_blue-Sheet_272
+  - first:
+      213: 2985155049856697566
+    second: 8_sword_warrior_blue-Sheet_273
+  - first:
+      213: 7393534566092728087
+    second: 8_sword_warrior_blue-Sheet_274
+  - first:
+      213: 1829170226271996651
+    second: 8_sword_warrior_blue-Sheet_275
+  - first:
+      213: -8778645194442207597
+    second: 8_sword_warrior_blue-Sheet_276
+  - first:
+      213: -5861761178839839490
+    second: 8_sword_warrior_blue-Sheet_277
+  - first:
+      213: 2381783891720543375
+    second: 8_sword_warrior_blue-Sheet_278
+  - first:
+      213: 53610404175118968
+    second: 8_sword_warrior_blue-Sheet_279
+  - first:
+      213: 6142191985708576844
+    second: 8_sword_warrior_blue-Sheet_280
+  - first:
+      213: 1203529442093082162
+    second: 8_sword_warrior_blue-Sheet_281
+  - first:
+      213: 7041475296482640487
+    second: 8_sword_warrior_blue-Sheet_282
+  - first:
+      213: -5106495599760793432
+    second: 8_sword_warrior_blue-Sheet_283
+  - first:
+      213: -2516489085513308965
+    second: 8_sword_warrior_blue-Sheet_284
+  - first:
+      213: -420852539616919893
+    second: 8_sword_warrior_blue-Sheet_285
+  - first:
+      213: 3370023700219189584
+    second: 8_sword_warrior_blue-Sheet_286
+  - first:
+      213: -6931010847019839891
+    second: 8_sword_warrior_blue-Sheet_287
+  - first:
+      213: 1753173747981111919
+    second: 8_sword_warrior_blue-Sheet_288
+  - first:
+      213: -6082257395305200829
+    second: 8_sword_warrior_blue-Sheet_289
+  - first:
+      213: -117939698896435878
+    second: 8_sword_warrior_blue-Sheet_290
+  - first:
+      213: 5081302979860414251
+    second: 8_sword_warrior_blue-Sheet_291
+  - first:
+      213: 1997508606059292474
+    second: 8_sword_warrior_blue-Sheet_292
+  - first:
+      213: 914115702084269195
+    second: 8_sword_warrior_blue-Sheet_293
+  - first:
+      213: -6107543708534705969
+    second: 8_sword_warrior_blue-Sheet_294
+  - first:
+      213: 2224858962727348539
+    second: 8_sword_warrior_blue-Sheet_295
+  - first:
+      213: 1428783893723502814
+    second: 8_sword_warrior_blue-Sheet_296
+  - first:
+      213: 1989991282331792585
+    second: 8_sword_warrior_blue-Sheet_297
+  - first:
+      213: 6659327207335846299
+    second: 8_sword_warrior_blue-Sheet_298
+  - first:
+      213: 1070511109662035883
+    second: 8_sword_warrior_blue-Sheet_299
+  - first:
+      213: -9019084099678981155
+    second: 8_sword_warrior_blue-Sheet_300
+  - first:
+      213: -6852880342290543139
+    second: 8_sword_warrior_blue-Sheet_301
+  - first:
+      213: 4576794210266281947
+    second: 8_sword_warrior_blue-Sheet_302
+  - first:
+      213: -3837386339757794426
+    second: 8_sword_warrior_blue-Sheet_303
+  - first:
+      213: 4984258981881553575
+    second: 8_sword_warrior_blue-Sheet_304
+  - first:
+      213: 893073412690798938
+    second: 8_sword_warrior_blue-Sheet_305
+  - first:
+      213: -3410424275398184414
+    second: 8_sword_warrior_blue-Sheet_306
+  - first:
+      213: 4871797448655535038
+    second: 8_sword_warrior_blue-Sheet_307
+  - first:
+      213: 478499691157985374
+    second: 8_sword_warrior_blue-Sheet_308
+  - first:
+      213: 6586597361790298125
+    second: 8_sword_warrior_blue-Sheet_309
+  - first:
+      213: 4143382173217142499
+    second: 8_sword_warrior_blue-Sheet_310
+  - first:
+      213: -8937910578471967198
+    second: 8_sword_warrior_blue-Sheet_311
+  - first:
+      213: -1552668018718698359
+    second: 8_sword_warrior_blue-Sheet_312
+  - first:
+      213: 4352536667573267077
+    second: 8_sword_warrior_blue-Sheet_313
+  - first:
+      213: -9177297735477081048
+    second: 8_sword_warrior_blue-Sheet_314
+  - first:
+      213: 3342887713175913581
+    second: 8_sword_warrior_blue-Sheet_315
+  - first:
+      213: 9020435286319739262
+    second: 8_sword_warrior_blue-Sheet_316
+  - first:
+      213: 133984076052021946
+    second: 8_sword_warrior_blue-Sheet_317
+  - first:
+      213: -2778870703838466256
+    second: 8_sword_warrior_blue-Sheet_318
+  - first:
+      213: -1483027419139839094
+    second: 8_sword_warrior_blue-Sheet_319
+  - first:
+      213: -4595659421418501948
+    second: 8_sword_warrior_blue-Sheet_320
+  - first:
+      213: -3240701652348569798
+    second: 8_sword_warrior_blue-Sheet_321
+  - first:
+      213: -2502378130146407957
+    second: 8_sword_warrior_blue-Sheet_322
+  - first:
+      213: 6809428112017171878
+    second: 8_sword_warrior_blue-Sheet_323
+  - first:
+      213: 8573474554904569994
+    second: 8_sword_warrior_blue-Sheet_324
+  - first:
+      213: -1961544916213795243
+    second: 8_sword_warrior_blue-Sheet_325
+  - first:
+      213: 1736533941426925819
+    second: 8_sword_warrior_blue-Sheet_326
+  - first:
+      213: -2407807285532957127
+    second: 8_sword_warrior_blue-Sheet_327
+  - first:
+      213: -4987755650250008972
+    second: 8_sword_warrior_blue-Sheet_328
+  - first:
+      213: 7889339313352712205
+    second: 8_sword_warrior_blue-Sheet_329
+  - first:
+      213: -4876313030486871461
+    second: 8_sword_warrior_blue-Sheet_330
+  - first:
+      213: 8766692390572983178
+    second: 8_sword_warrior_blue-Sheet_331
+  - first:
+      213: 9079694761031704712
+    second: 8_sword_warrior_blue-Sheet_332
+  - first:
+      213: 1677828050350473743
+    second: 8_sword_warrior_blue-Sheet_333
+  - first:
+      213: 2462781513794664927
+    second: 8_sword_warrior_blue-Sheet_334
+  - first:
+      213: 1660707096235912183
+    second: 8_sword_warrior_blue-Sheet_335
+  - first:
+      213: -6911659613130577520
+    second: 8_sword_warrior_blue-Sheet_336
+  - first:
+      213: -7232777043332892402
+    second: 8_sword_warrior_blue-Sheet_337
+  - first:
+      213: 4436609317435307066
+    second: 8_sword_warrior_blue-Sheet_338
+  - first:
+      213: 6483845248974151234
+    second: 8_sword_warrior_blue-Sheet_339
+  - first:
+      213: 4883698282441582649
+    second: 8_sword_warrior_blue-Sheet_340
+  - first:
+      213: -1683683581563525678
+    second: 8_sword_warrior_blue-Sheet_341
+  - first:
+      213: -4262995122425539776
+    second: 8_sword_warrior_blue-Sheet_342
+  - first:
+      213: 8484940460593025555
+    second: 8_sword_warrior_blue-Sheet_343
+  - first:
+      213: -848141919434641511
+    second: 8_sword_warrior_blue-Sheet_344
+  - first:
+      213: 625936759489998375
+    second: 8_sword_warrior_blue-Sheet_345
+  - first:
+      213: 7507703753411364966
+    second: 8_sword_warrior_blue-Sheet_346
+  - first:
+      213: 1635858031592175469
+    second: 8_sword_warrior_blue-Sheet_347
+  - first:
+      213: 7356073404849940958
+    second: 8_sword_warrior_blue-Sheet_348
+  - first:
+      213: 5077735374868706118
+    second: 8_sword_warrior_blue-Sheet_349
+  - first:
+      213: 6481937445182295326
+    second: 8_sword_warrior_blue-Sheet_350
+  - first:
+      213: -1718600545754631374
+    second: 8_sword_warrior_blue-Sheet_351
+  - first:
+      213: -6120877069325963661
+    second: 8_sword_warrior_blue-Sheet_352
+  - first:
+      213: 3589350332028798335
+    second: 8_sword_warrior_blue-Sheet_353
+  - first:
+      213: -2321569285190282443
+    second: 8_sword_warrior_blue-Sheet_354
+  - first:
+      213: -4866229227010693960
+    second: 8_sword_warrior_blue-Sheet_355
+  - first:
+      213: 7536895232183442581
+    second: 8_sword_warrior_blue-Sheet_356
+  - first:
+      213: -1292244416997548076
+    second: 8_sword_warrior_blue-Sheet_357
+  - first:
+      213: 8218575412525960903
+    second: 8_sword_warrior_blue-Sheet_358
+  - first:
+      213: -8311256812233267391
+    second: 8_sword_warrior_blue-Sheet_359
+  - first:
+      213: -2769638269970719416
+    second: 8_sword_warrior_blue-Sheet_360
+  - first:
+      213: -5701202462487430958
+    second: 8_sword_warrior_blue-Sheet_361
+  - first:
+      213: -5944832327505998086
+    second: 8_sword_warrior_blue-Sheet_362
+  - first:
+      213: 1818647831755245142
+    second: 8_sword_warrior_blue-Sheet_363
+  - first:
+      213: -8394063933083633515
+    second: 8_sword_warrior_blue-Sheet_364
+  - first:
+      213: -3351053791597957532
+    second: 8_sword_warrior_blue-Sheet_365
+  - first:
+      213: -573695689466934537
+    second: 8_sword_warrior_blue-Sheet_366
+  - first:
+      213: -4280601851274594457
+    second: 8_sword_warrior_blue-Sheet_367
+  - first:
+      213: 2115864728000826095
+    second: 8_sword_warrior_blue-Sheet_368
+  - first:
+      213: 2915795888217412479
+    second: 8_sword_warrior_blue-Sheet_369
+  - first:
+      213: 3294716070422710263
+    second: 8_sword_warrior_blue-Sheet_370
+  - first:
+      213: -3512260291303518717
+    second: 8_sword_warrior_blue-Sheet_371
+  - first:
+      213: -494619392319425402
+    second: 8_sword_warrior_blue-Sheet_372
+  - first:
+      213: 1268102213798186486
+    second: 8_sword_warrior_blue-Sheet_373
+  - first:
+      213: -4488218367448842275
+    second: 8_sword_warrior_blue-Sheet_374
+  - first:
+      213: -6773211836943726822
+    second: 8_sword_warrior_blue-Sheet_375
+  - first:
+      213: 8497577374781977407
+    second: 8_sword_warrior_blue-Sheet_376
+  - first:
+      213: 7604192401348826931
+    second: 8_sword_warrior_blue-Sheet_377
+  - first:
+      213: 5919606870071346988
+    second: 8_sword_warrior_blue-Sheet_378
+  - first:
+      213: -6696195606872500555
+    second: 8_sword_warrior_blue-Sheet_379
+  - first:
+      213: 9195446140990214235
+    second: 8_sword_warrior_blue-Sheet_380
+  - first:
+      213: -854381091675636382
+    second: 8_sword_warrior_blue-Sheet_381
+  - first:
+      213: -4850609378765887155
+    second: 8_sword_warrior_blue-Sheet_382
+  - first:
+      213: -8097701160202465418
+    second: 8_sword_warrior_blue-Sheet_383
+  - first:
+      213: -6851128719383153395
+    second: 8_sword_warrior_blue-Sheet_384
+  - first:
+      213: -7837788314803881061
+    second: 8_sword_warrior_blue-Sheet_385
+  - first:
+      213: 6581187097301000204
+    second: 8_sword_warrior_blue-Sheet_386
+  - first:
+      213: -5252830841763575894
+    second: 8_sword_warrior_blue-Sheet_387
+  - first:
+      213: -339343482047721954
+    second: 8_sword_warrior_blue-Sheet_388
+  - first:
+      213: -7127140098656695030
+    second: 8_sword_warrior_blue-Sheet_389
+  - first:
+      213: -8847041723330558785
+    second: 8_sword_warrior_blue-Sheet_390
+  - first:
+      213: -6163802681333794518
+    second: 8_sword_warrior_blue-Sheet_391
+  - first:
+      213: 4681547974708940733
+    second: 8_sword_warrior_blue-Sheet_392
+  - first:
+      213: 926653771229244851
+    second: 8_sword_warrior_blue-Sheet_393
+  - first:
+      213: 7998039840508518895
+    second: 8_sword_warrior_blue-Sheet_394
+  - first:
+      213: -7193581450266695297
+    second: 8_sword_warrior_blue-Sheet_395
+  - first:
+      213: -3322833718869929443
+    second: 8_sword_warrior_blue-Sheet_396
+  - first:
+      213: -6441516173192337211
+    second: 8_sword_warrior_blue-Sheet_397
+  - first:
+      213: -3355041546262414572
+    second: 8_sword_warrior_blue-Sheet_398
+  - first:
+      213: 358463982678761698
+    second: 8_sword_warrior_blue-Sheet_399
+  - first:
+      213: 2156887537585839951
+    second: 8_sword_warrior_blue-Sheet_400
+  - first:
+      213: -1944950594769182978
+    second: 8_sword_warrior_blue-Sheet_401
+  - first:
+      213: -2083780350337975415
+    second: 8_sword_warrior_blue-Sheet_402
+  - first:
+      213: 5524106165378441467
+    second: 8_sword_warrior_blue-Sheet_403
+  - first:
+      213: 7636184190250287304
+    second: 8_sword_warrior_blue-Sheet_404
+  - first:
+      213: 8329151394442897814
+    second: 8_sword_warrior_blue-Sheet_405
+  - first:
+      213: -5454499486772433649
+    second: 8_sword_warrior_blue-Sheet_406
+  - first:
+      213: 9144398699223609395
+    second: 8_sword_warrior_blue-Sheet_407
+  - first:
+      213: 1658731358552549655
+    second: 8_sword_warrior_blue-Sheet_408
+  - first:
+      213: 3773870581831476352
+    second: 8_sword_warrior_blue-Sheet_409
+  - first:
+      213: -5478574300002426470
+    second: 8_sword_warrior_blue-Sheet_410
+  - first:
+      213: -6529126339807476946
+    second: 8_sword_warrior_blue-Sheet_411
+  - first:
+      213: 240082082395355098
+    second: 8_sword_warrior_blue-Sheet_412
+  - first:
+      213: -4432647271358661793
+    second: 8_sword_warrior_blue-Sheet_413
+  - first:
+      213: 6915497557365488721
+    second: 8_sword_warrior_blue-Sheet_414
+  - first:
+      213: -5268982387498989760
+    second: 8_sword_warrior_blue-Sheet_415
+  - first:
+      213: 5630945745224218534
+    second: 8_sword_warrior_blue-Sheet_416
+  - first:
+      213: -2059334615714761221
+    second: 8_sword_warrior_blue-Sheet_417
+  - first:
+      213: 1125395421272816668
+    second: 8_sword_warrior_blue-Sheet_418
+  - first:
+      213: -8749375885210767601
+    second: 8_sword_warrior_blue-Sheet_419
+  - first:
+      213: 4780427725712180940
+    second: 8_sword_warrior_blue-Sheet_420
+  - first:
+      213: 5859553145139261324
+    second: 8_sword_warrior_blue-Sheet_421
+  - first:
+      213: -7011884653881872312
+    second: 8_sword_warrior_blue-Sheet_422
+  - first:
+      213: 9204665665716887692
+    second: 8_sword_warrior_blue-Sheet_423
+  - first:
+      213: -41139045497371315
+    second: 8_sword_warrior_blue-Sheet_424
+  - first:
+      213: -3096542151741563687
+    second: 8_sword_warrior_blue-Sheet_425
+  - first:
+      213: 2978707720817825927
+    second: 8_sword_warrior_blue-Sheet_426
+  - first:
+      213: -4706232243609184441
+    second: 8_sword_warrior_blue-Sheet_427
+  - first:
+      213: 5166757051905829115
+    second: 8_sword_warrior_blue-Sheet_428
+  - first:
+      213: -1335141816267514714
+    second: 8_sword_warrior_blue-Sheet_429
+  - first:
+      213: 7525887776732333618
+    second: 8_sword_warrior_blue-Sheet_430
+  - first:
+      213: -7298310768917314593
+    second: 8_sword_warrior_blue-Sheet_431
+  - first:
+      213: 8720066431870762378
+    second: 8_sword_warrior_blue-Sheet_432
+  - first:
+      213: 7591500055858444927
+    second: 8_sword_warrior_blue-Sheet_433
+  - first:
+      213: 864796339891707005
+    second: 8_sword_warrior_blue-Sheet_434
+  - first:
+      213: 3661462693416602720
+    second: 8_sword_warrior_blue-Sheet_435
+  - first:
+      213: -3736085599686122259
+    second: 8_sword_warrior_blue-Sheet_436
+  - first:
+      213: 9143590494455252960
+    second: 8_sword_warrior_blue-Sheet_437
+  - first:
+      213: -3287800897266903842
+    second: 8_sword_warrior_blue-Sheet_438
+  - first:
+      213: 5393010835394430465
+    second: 8_sword_warrior_blue-Sheet_439
+  - first:
+      213: -5077762384968571345
+    second: 8_sword_warrior_blue-Sheet_440
+  - first:
+      213: 4556933304681867642
+    second: 8_sword_warrior_blue-Sheet_441
+  - first:
+      213: -3538976909900228070
+    second: 8_sword_warrior_blue-Sheet_442
+  - first:
+      213: 1465681644159790253
+    second: 8_sword_warrior_blue-Sheet_443
+  - first:
+      213: -8880672017293206251
+    second: 8_sword_warrior_blue-Sheet_444
+  - first:
+      213: 6429323770010384894
+    second: 8_sword_warrior_blue-Sheet_445
+  - first:
+      213: 2758651821357904745
+    second: 8_sword_warrior_blue-Sheet_446
+  - first:
+      213: -7862253719655284541
+    second: 8_sword_warrior_blue-Sheet_447
+  - first:
+      213: 7147716847051427371
+    second: 8_sword_warrior_blue-Sheet_448
+  - first:
+      213: 1909024990420255534
+    second: 8_sword_warrior_blue-Sheet_449
+  - first:
+      213: -2393249337852507452
+    second: 8_sword_warrior_blue-Sheet_450
+  - first:
+      213: 8878996807084891684
+    second: 8_sword_warrior_blue-Sheet_451
+  - first:
+      213: -24973004947535121
+    second: 8_sword_warrior_blue-Sheet_452
+  - first:
+      213: 1488513822683023701
+    second: 8_sword_warrior_blue-Sheet_453
+  - first:
+      213: -3129331192584036784
+    second: 8_sword_warrior_blue-Sheet_454
+  - first:
+      213: 1674581384886314411
+    second: 8_sword_warrior_blue-Sheet_455
+  - first:
+      213: 5675794650790275067
+    second: 8_sword_warrior_blue-Sheet_456
+  - first:
+      213: 8970185818486271835
+    second: 8_sword_warrior_blue-Sheet_457
+  - first:
+      213: -3871479987611797726
+    second: 8_sword_warrior_blue-Sheet_458
+  - first:
+      213: -4969282573218520633
+    second: 8_sword_warrior_blue-Sheet_459
+  - first:
+      213: 4086230791980197848
+    second: 8_sword_warrior_blue-Sheet_460
+  - first:
+      213: -2108648768756533585
+    second: 8_sword_warrior_blue-Sheet_461
+  - first:
+      213: 2366100865212952645
+    second: 8_sword_warrior_blue-Sheet_462
+  - first:
+      213: -406850638952952702
+    second: 8_sword_warrior_blue-Sheet_463
+  - first:
+      213: 2414975906531486210
+    second: 8_sword_warrior_blue-Sheet_464
+  - first:
+      213: -8286377708750354473
+    second: 8_sword_warrior_blue-Sheet_465
+  - first:
+      213: -7583656227424680867
+    second: 8_sword_warrior_blue-Sheet_466
+  - first:
+      213: 6691930614414187048
+    second: 8_sword_warrior_blue-Sheet_467
+  - first:
+      213: -710906488447904807
+    second: 8_sword_warrior_blue-Sheet_468
+  - first:
+      213: -6262736146160138102
+    second: 8_sword_warrior_blue-Sheet_469
+  - first:
+      213: -743092911773257916
+    second: 8_sword_warrior_blue-Sheet_470
+  - first:
+      213: 1008841319356491403
+    second: 8_sword_warrior_blue-Sheet_471
+  - first:
+      213: -1905372212048056902
+    second: 8_sword_warrior_blue-Sheet_472
+  - first:
+      213: -5028796768208875611
+    second: 8_sword_warrior_blue-Sheet_473
+  - first:
+      213: 4260399338700348133
+    second: 8_sword_warrior_blue-Sheet_474
+  - first:
+      213: 6182401013296344908
+    second: 8_sword_warrior_blue-Sheet_475
+  - first:
+      213: 5331788604230649757
+    second: 8_sword_warrior_blue-Sheet_476
+  - first:
+      213: 12736685961687587
+    second: 8_sword_warrior_blue-Sheet_477
+  - first:
+      213: 6221790387649816569
+    second: 8_sword_warrior_blue-Sheet_478
+  - first:
+      213: 1618506290528181022
+    second: 8_sword_warrior_blue-Sheet_479
+  - first:
+      213: -9012880820051808625
+    second: 8_sword_warrior_blue-Sheet_480
+  - first:
+      213: 8683937402546936525
+    second: 8_sword_warrior_blue-Sheet_481
+  - first:
+      213: -5948001189642209322
+    second: 8_sword_warrior_blue-Sheet_482
+  - first:
+      213: 2710647392523965552
+    second: 8_sword_warrior_blue-Sheet_483
+  - first:
+      213: -1456576902946593553
+    second: 8_sword_warrior_blue-Sheet_484
+  - first:
+      213: 5995993045426240374
+    second: 8_sword_warrior_blue-Sheet_485
+  - first:
+      213: -4025866504244933107
+    second: 8_sword_warrior_blue-Sheet_486
+  - first:
+      213: 748677526914311347
+    second: 8_sword_warrior_blue-Sheet_487
+  - first:
+      213: 5387105130612681247
+    second: 8_sword_warrior_blue-Sheet_488
+  - first:
+      213: 2834710111941628722
+    second: 8_sword_warrior_blue-Sheet_489
+  - first:
+      213: -2605007898800363691
+    second: 8_sword_warrior_blue-Sheet_490
+  - first:
+      213: 5328798628592725574
+    second: 8_sword_warrior_blue-Sheet_491
+  - first:
+      213: -6245603462600458940
+    second: 8_sword_warrior_blue-Sheet_492
+  - first:
+      213: 2539835771265310172
+    second: 8_sword_warrior_blue-Sheet_493
+  - first:
+      213: 4523601009342145028
+    second: 8_sword_warrior_blue-Sheet_494
+  - first:
+      213: 1378400866233990622
+    second: 8_sword_warrior_blue-Sheet_495
+  - first:
+      213: -9048059798172260663
+    second: 8_sword_warrior_blue-Sheet_496
+  - first:
+      213: -8017924984101557200
+    second: 8_sword_warrior_blue-Sheet_497
+  - first:
+      213: 3849162804654721530
+    second: 8_sword_warrior_blue-Sheet_498
+  - first:
+      213: -3787737239868791743
+    second: 8_sword_warrior_blue-Sheet_499
+  - first:
+      213: 5678648425336116524
+    second: 8_sword_warrior_blue-Sheet_500
+  - first:
+      213: -3444837543369304290
+    second: 8_sword_warrior_blue-Sheet_501
+  - first:
+      213: 2162043265342320867
+    second: 8_sword_warrior_blue-Sheet_502
+  - first:
+      213: -1626778923429878361
+    second: 8_sword_warrior_blue-Sheet_503
+  - first:
+      213: 5761935693758412372
+    second: 8_sword_warrior_blue-Sheet_504
+  - first:
+      213: 639728123322933101
+    second: 8_sword_warrior_blue-Sheet_505
+  - first:
+      213: -3404068258521094735
+    second: 8_sword_warrior_blue-Sheet_506
+  - first:
+      213: 480502267428804326
+    second: 8_sword_warrior_blue-Sheet_507
+  - first:
+      213: 5564730698897879344
+    second: 8_sword_warrior_blue-Sheet_508
+  - first:
+      213: -2407904781450459962
+    second: 8_sword_warrior_blue-Sheet_509
+  - first:
+      213: -482861577508687576
+    second: 8_sword_warrior_blue-Sheet_510
+  - first:
+      213: -9173851482569656986
+    second: 8_sword_warrior_blue-Sheet_511
+  - first:
+      213: -5406387774608688942
+    second: 8_sword_warrior_blue-Sheet_512
+  - first:
+      213: 951672868297011929
+    second: 8_sword_warrior_blue-Sheet_513
+  - first:
+      213: -5624502004563993961
+    second: 8_sword_warrior_blue-Sheet_514
+  - first:
+      213: -949153205540013636
+    second: 8_sword_warrior_blue-Sheet_515
+  - first:
+      213: 4758617238272574472
+    second: 8_sword_warrior_blue-Sheet_516
+  - first:
+      213: 14412848022427935
+    second: 8_sword_warrior_blue-Sheet_517
+  - first:
+      213: 1837645658212420619
+    second: 8_sword_warrior_blue-Sheet_518
+  - first:
+      213: 6344986151188950778
+    second: 8_sword_warrior_blue-Sheet_519
+  - first:
+      213: -8415227818559228186
+    second: 8_sword_warrior_blue-Sheet_520
+  - first:
+      213: -6378007252196035627
+    second: 8_sword_warrior_blue-Sheet_521
+  - first:
+      213: -291558825876274888
+    second: 8_sword_warrior_blue-Sheet_522
+  - first:
+      213: -182832409502589099
+    second: 8_sword_warrior_blue-Sheet_523
+  - first:
+      213: -4808209471289132618
+    second: 8_sword_warrior_blue-Sheet_524
+  - first:
+      213: -7165902011873550004
+    second: 8_sword_warrior_blue-Sheet_525
+  - first:
+      213: 9056089043750606226
+    second: 8_sword_warrior_blue-Sheet_526
+  - first:
+      213: 788297830274465791
+    second: 8_sword_warrior_blue-Sheet_527
+  - first:
+      213: 3207043833631512586
+    second: 8_sword_warrior_blue-Sheet_528
+  - first:
+      213: 7213172688558287856
+    second: 8_sword_warrior_blue-Sheet_529
+  - first:
+      213: -8144873259239063492
+    second: 8_sword_warrior_blue-Sheet_530
+  - first:
+      213: -4846626086334447817
+    second: 8_sword_warrior_blue-Sheet_531
+  - first:
+      213: -5285729373916761958
+    second: 8_sword_warrior_blue-Sheet_532
+  - first:
+      213: 4529147881207044492
+    second: 8_sword_warrior_blue-Sheet_533
+  - first:
+      213: 1253150762704670891
+    second: 8_sword_warrior_blue-Sheet_534
+  - first:
+      213: 7072017659246733323
+    second: 8_sword_warrior_blue-Sheet_535
+  - first:
+      213: 2396969271804396546
+    second: 8_sword_warrior_blue-Sheet_536
+  - first:
+      213: 442690615259792231
+    second: 8_sword_warrior_blue-Sheet_537
+  - first:
+      213: 1807985983075028873
+    second: 8_sword_warrior_blue-Sheet_538
+  - first:
+      213: 4110221005295439568
+    second: 8_sword_warrior_blue-Sheet_539
+  - first:
+      213: -7507488966604456409
+    second: 8_sword_warrior_blue-Sheet_540
+  - first:
+      213: 4110399124793584931
+    second: 8_sword_warrior_blue-Sheet_541
+  - first:
+      213: -9166928186328456834
+    second: 8_sword_warrior_blue-Sheet_542
+  - first:
+      213: -6859485972615640849
+    second: 8_sword_warrior_blue-Sheet_543
+  - first:
+      213: -2914058237595719412
+    second: 8_sword_warrior_blue-Sheet_544
+  - first:
+      213: 7028488921276478276
+    second: 8_sword_warrior_blue-Sheet_545
+  - first:
+      213: -7558119368967913166
+    second: 8_sword_warrior_blue-Sheet_546
+  - first:
+      213: -8181182342396381515
+    second: 8_sword_warrior_blue-Sheet_547
+  - first:
+      213: -3090472680252754988
+    second: 8_sword_warrior_blue-Sheet_548
+  - first:
+      213: -8954758598519581521
+    second: 8_sword_warrior_blue-Sheet_549
+  - first:
+      213: 2559173480139364677
+    second: 8_sword_warrior_blue-Sheet_550
+  - first:
+      213: -518115154161305406
+    second: 8_sword_warrior_blue-Sheet_551
+  - first:
+      213: -8511016566320158751
+    second: 8_sword_warrior_blue-Sheet_552
+  - first:
+      213: 6315599134510616071
+    second: 8_sword_warrior_blue-Sheet_553
+  - first:
+      213: -7593323772895045386
+    second: 8_sword_warrior_blue-Sheet_554
+  - first:
+      213: -1372145700924200522
+    second: 8_sword_warrior_blue-Sheet_555
+  - first:
+      213: -8715586559571055572
+    second: 8_sword_warrior_blue-Sheet_556
+  - first:
+      213: -2468057908012984927
+    second: 8_sword_warrior_blue-Sheet_557
+  - first:
+      213: 6258013320218974006
+    second: 8_sword_warrior_blue-Sheet_558
+  - first:
+      213: 7108017536470485615
+    second: 8_sword_warrior_blue-Sheet_559
+  - first:
+      213: 4876393722952467548
+    second: 8_sword_warrior_blue-Sheet_560
+  - first:
+      213: 2709001915088973487
+    second: 8_sword_warrior_blue-Sheet_561
+  - first:
+      213: 7589817886563407008
+    second: 8_sword_warrior_blue-Sheet_562
+  - first:
+      213: -5891396476005500885
+    second: 8_sword_warrior_blue-Sheet_563
+  - first:
+      213: 3575150338961209068
+    second: 8_sword_warrior_blue-Sheet_564
+  - first:
+      213: 7034147050470444126
+    second: 8_sword_warrior_blue-Sheet_565
+  - first:
+      213: -945377510006634331
+    second: 8_sword_warrior_blue-Sheet_566
+  - first:
+      213: 8012355040511091632
+    second: 8_sword_warrior_blue-Sheet_567
+  - first:
+      213: -5381932315981426705
+    second: 8_sword_warrior_blue-Sheet_568
+  - first:
+      213: -1583763027116555238
+    second: 8_sword_warrior_blue-Sheet_569
+  - first:
+      213: -4846646521788708702
+    second: 8_sword_warrior_blue-Sheet_570
+  - first:
+      213: 8899540964309875069
+    second: 8_sword_warrior_blue-Sheet_571
+  - first:
+      213: -8456390914985366708
+    second: 8_sword_warrior_blue-Sheet_572
+  - first:
+      213: -223219311624206887
+    second: 8_sword_warrior_blue-Sheet_573
+  - first:
+      213: 2330710249463406827
+    second: 8_sword_warrior_blue-Sheet_574
+  - first:
+      213: -6049635270019328156
+    second: 8_sword_warrior_blue-Sheet_575
+  - first:
+      213: 4215103474723235789
+    second: 8_sword_warrior_blue-Sheet_576
+  - first:
+      213: 7722847339692486911
+    second: 8_sword_warrior_blue-Sheet_577
+  - first:
+      213: -5656468168250220565
+    second: 8_sword_warrior_blue-Sheet_578
+  - first:
+      213: 4276791042526944413
+    second: 8_sword_warrior_blue-Sheet_579
+  - first:
+      213: -6132187892509297406
+    second: 8_sword_warrior_blue-Sheet_580
+  - first:
+      213: 951512876271287342
+    second: 8_sword_warrior_blue-Sheet_581
+  - first:
+      213: -188705418837244329
+    second: 8_sword_warrior_blue-Sheet_582
+  - first:
+      213: 204917183991207301
+    second: 8_sword_warrior_blue-Sheet_583
+  - first:
+      213: 81793656010150390
+    second: 8_sword_warrior_blue-Sheet_584
+  - first:
+      213: 8535238302400248841
+    second: 8_sword_warrior_blue-Sheet_585
+  - first:
+      213: 9179175057897058525
+    second: 8_sword_warrior_blue-Sheet_586
+  - first:
+      213: -4207766052197056809
+    second: 8_sword_warrior_blue-Sheet_587
+  - first:
+      213: -6826209813246559155
+    second: 8_sword_warrior_blue-Sheet_588
+  - first:
+      213: 6509217994417954804
+    second: 8_sword_warrior_blue-Sheet_589
+  - first:
+      213: -3929910096257761957
+    second: 8_sword_warrior_blue-Sheet_590
+  - first:
+      213: -7583754815937367669
+    second: 8_sword_warrior_blue-Sheet_591
+  - first:
+      213: 6544657180259245184
+    second: 8_sword_warrior_blue-Sheet_592
+  - first:
+      213: 5575660830918694139
+    second: 8_sword_warrior_blue-Sheet_593
+  - first:
+      213: 30116695073061728
+    second: 8_sword_warrior_blue-Sheet_594
+  - first:
+      213: 6639289161255465738
+    second: 8_sword_warrior_blue-Sheet_595
+  - first:
+      213: -6573779336650230147
+    second: 8_sword_warrior_blue-Sheet_596
+  - first:
+      213: 4320795501551620940
+    second: 8_sword_warrior_blue-Sheet_597
+  - first:
+      213: -3429768266413204394
+    second: 8_sword_warrior_blue-Sheet_598
+  - first:
+      213: -5235325412337743778
+    second: 8_sword_warrior_blue-Sheet_599
+  - first:
+      213: -4026201104860337417
+    second: 8_sword_warrior_blue-Sheet_600
+  - first:
+      213: -685248169745451657
+    second: 8_sword_warrior_blue-Sheet_601
+  - first:
+      213: -6128867705057238034
+    second: 8_sword_warrior_blue-Sheet_602
+  - first:
+      213: -1292596274344013003
+    second: 8_sword_warrior_blue-Sheet_603
+  - first:
+      213: 6813042215676287165
+    second: 8_sword_warrior_blue-Sheet_604
+  - first:
+      213: -6969614845654760155
+    second: 8_sword_warrior_blue-Sheet_605
+  - first:
+      213: 2786034784400928634
+    second: 8_sword_warrior_blue-Sheet_606
+  - first:
+      213: 8572720346981953131
+    second: 8_sword_warrior_blue-Sheet_607
+  - first:
+      213: -3429203022944743008
+    second: 8_sword_warrior_blue-Sheet_608
+  - first:
+      213: 6803618590118435391
+    second: 8_sword_warrior_blue-Sheet_609
+  - first:
+      213: -4765258733186682079
+    second: 8_sword_warrior_blue-Sheet_610
+  - first:
+      213: 365997697887296779
+    second: 8_sword_warrior_blue-Sheet_611
+  - first:
+      213: -7935697283640501574
+    second: 8_sword_warrior_blue-Sheet_612
+  - first:
+      213: -648416207656666601
+    second: 8_sword_warrior_blue-Sheet_613
+  - first:
+      213: 7814447774677490651
+    second: 8_sword_warrior_blue-Sheet_614
+  - first:
+      213: -9196214068758320513
+    second: 8_sword_warrior_blue-Sheet_615
+  - first:
+      213: 4098381476608808134
+    second: 8_sword_warrior_blue-Sheet_616
+  - first:
+      213: -1242063226783562216
+    second: 8_sword_warrior_blue-Sheet_617
+  - first:
+      213: -6420373352523607281
+    second: 8_sword_warrior_blue-Sheet_618
+  - first:
+      213: 4925597814816229689
+    second: 8_sword_warrior_blue-Sheet_619
+  - first:
+      213: -4759039707920494463
+    second: 8_sword_warrior_blue-Sheet_620
+  - first:
+      213: -5562489154271408355
+    second: 8_sword_warrior_blue-Sheet_621
+  - first:
+      213: 991045881811109326
+    second: 8_sword_warrior_blue-Sheet_622
+  - first:
+      213: -4239959208714569614
+    second: 8_sword_warrior_blue-Sheet_623
+  - first:
+      213: 4601895747929035877
+    second: 8_sword_warrior_blue-Sheet_624
+  - first:
+      213: 3006638134348465115
+    second: 8_sword_warrior_blue-Sheet_625
+  - first:
+      213: -7474277366766038267
+    second: 8_sword_warrior_blue-Sheet_626
+  - first:
+      213: 3922940159326974902
+    second: 8_sword_warrior_blue-Sheet_627
+  - first:
+      213: -5300649865502096566
+    second: 8_sword_warrior_blue-Sheet_628
+  - first:
+      213: 3381895587799142139
+    second: 8_sword_warrior_blue-Sheet_629
+  - first:
+      213: 6988892902597163004
+    second: 8_sword_warrior_blue-Sheet_630
+  - first:
+      213: 2655793017981601974
+    second: 8_sword_warrior_blue-Sheet_631
+  - first:
+      213: -5290722152396012613
+    second: 8_sword_warrior_blue-Sheet_632
+  - first:
+      213: 584453488006920231
+    second: 8_sword_warrior_blue-Sheet_633
+  - first:
+      213: 3417794329072234563
+    second: 8_sword_warrior_blue-Sheet_634
+  - first:
+      213: 6276517293054602180
+    second: 8_sword_warrior_blue-Sheet_635
+  - first:
+      213: -7061248297129716886
+    second: 8_sword_warrior_blue-Sheet_636
+  - first:
+      213: 563008708827892234
+    second: 8_sword_warrior_blue-Sheet_637
+  - first:
+      213: -5614187963960473169
+    second: 8_sword_warrior_blue-Sheet_638
+  - first:
+      213: -5536760257226369493
+    second: 8_sword_warrior_blue-Sheet_639
+  - first:
+      213: 4863863527268027920
+    second: 8_sword_warrior_blue-Sheet_640
+  - first:
+      213: -6245963808489230412
+    second: 8_sword_warrior_blue-Sheet_641
+  - first:
+      213: 2848113947335662802
+    second: 8_sword_warrior_blue-Sheet_642
+  - first:
+      213: 8947223919331098292
+    second: 8_sword_warrior_blue-Sheet_643
+  - first:
+      213: 8145549967407451830
+    second: 8_sword_warrior_blue-Sheet_644
+  - first:
+      213: 6538982906942708170
+    second: 8_sword_warrior_blue-Sheet_645
+  - first:
+      213: 3397343939925950457
+    second: 8_sword_warrior_blue-Sheet_646
+  - first:
+      213: 6221994718234100046
+    second: 8_sword_warrior_blue-Sheet_647
+  - first:
+      213: -2202329212876329021
+    second: 8_sword_warrior_blue-Sheet_648
+  - first:
+      213: 1797136623833173993
+    second: 8_sword_warrior_blue-Sheet_649
+  - first:
+      213: -6108736968496609807
+    second: 8_sword_warrior_blue-Sheet_650
+  - first:
+      213: 5546961019437832228
+    second: 8_sword_warrior_blue-Sheet_651
+  - first:
+      213: 447703132579822385
+    second: 8_sword_warrior_blue-Sheet_652
+  - first:
+      213: 6664195405011147034
+    second: 8_sword_warrior_blue-Sheet_653
+  - first:
+      213: 837283548854466067
+    second: 8_sword_warrior_blue-Sheet_654
+  - first:
+      213: 2824525205736622049
+    second: 8_sword_warrior_blue-Sheet_655
+  - first:
+      213: -1764269602753245486
+    second: 8_sword_warrior_blue-Sheet_656
+  - first:
+      213: -795585611166138841
+    second: 8_sword_warrior_blue-Sheet_657
+  - first:
+      213: -138422393953152596
+    second: 8_sword_warrior_blue-Sheet_658
+  - first:
+      213: 3064465148409037928
+    second: 8_sword_warrior_blue-Sheet_659
+  - first:
+      213: 7936287915488071885
+    second: 8_sword_warrior_blue-Sheet_660
+  - first:
+      213: 4375317472286390877
+    second: 8_sword_warrior_blue-Sheet_661
+  - first:
+      213: 8486311930124590892
+    second: 8_sword_warrior_blue-Sheet_662
+  - first:
+      213: -4646310950511555704
+    second: 8_sword_warrior_blue-Sheet_663
+  - first:
+      213: 1727678933978415494
+    second: 8_sword_warrior_blue-Sheet_664
+  - first:
+      213: 1975943968208856019
+    second: 8_sword_warrior_blue-Sheet_665
+  - first:
+      213: -5310686319151183838
+    second: 8_sword_warrior_blue-Sheet_666
+  - first:
+      213: -2786351880115377619
+    second: 8_sword_warrior_blue-Sheet_667
+  - first:
+      213: 1405584170006699201
+    second: 8_sword_warrior_blue-Sheet_668
+  - first:
+      213: 8580025257671598145
+    second: 8_sword_warrior_blue-Sheet_669
+  - first:
+      213: 7338203219503782568
+    second: 8_sword_warrior_blue-Sheet_670
+  - first:
+      213: -6228926012686689838
+    second: 8_sword_warrior_blue-Sheet_671
+  - first:
+      213: 1487585992633060397
+    second: 8_sword_warrior_blue-Sheet_672
+  - first:
+      213: 5966420772595581832
+    second: 8_sword_warrior_blue-Sheet_673
+  - first:
+      213: -2416231367203117877
+    second: 8_sword_warrior_blue-Sheet_674
+  - first:
+      213: 1861818702817650596
+    second: 8_sword_warrior_blue-Sheet_675
+  - first:
+      213: -5365520307391126539
+    second: 8_sword_warrior_blue-Sheet_676
+  - first:
+      213: 6207526225991085271
+    second: 8_sword_warrior_blue-Sheet_677
+  - first:
+      213: 827212965231852414
+    second: 8_sword_warrior_blue-Sheet_678
+  - first:
+      213: -6396413301579242258
+    second: 8_sword_warrior_blue-Sheet_679
+  - first:
+      213: 5379915495117864642
+    second: 8_sword_warrior_blue-Sheet_680
+  - first:
+      213: 5464925989636881697
+    second: 8_sword_warrior_blue-Sheet_681
+  - first:
+      213: -5099105282455299771
+    second: 8_sword_warrior_blue-Sheet_682
+  - first:
+      213: -5021666699783125883
+    second: 8_sword_warrior_blue-Sheet_683
+  - first:
+      213: 4816639449470154223
+    second: 8_sword_warrior_blue-Sheet_684
+  - first:
+      213: 5011887103133393115
+    second: 8_sword_warrior_blue-Sheet_685
+  - first:
+      213: -705436283336680611
+    second: 8_sword_warrior_blue-Sheet_686
+  - first:
+      213: 5663259977074858119
+    second: 8_sword_warrior_blue-Sheet_687
+  - first:
+      213: 8339431054494294385
+    second: 8_sword_warrior_blue-Sheet_688
+  - first:
+      213: 3042197912168889709
+    second: 8_sword_warrior_blue-Sheet_689
+  - first:
+      213: -8368252087212981465
+    second: 8_sword_warrior_blue-Sheet_690
+  - first:
+      213: -3091360130189292996
+    second: 8_sword_warrior_blue-Sheet_691
+  - first:
+      213: 4252771641789601516
+    second: 8_sword_warrior_blue-Sheet_692
+  - first:
+      213: 5586308363533723323
+    second: 8_sword_warrior_blue-Sheet_693
+  - first:
+      213: 2111528397388408819
+    second: 8_sword_warrior_blue-Sheet_694
+  - first:
+      213: 518333541346243083
+    second: 8_sword_warrior_blue-Sheet_695
+  - first:
+      213: 5452565697597487862
+    second: 8_sword_warrior_blue-Sheet_696
+  - first:
+      213: -6194301822941042604
+    second: 8_sword_warrior_blue-Sheet_697
+  - first:
+      213: 28669355483857154
+    second: 8_sword_warrior_blue-Sheet_698
+  - first:
+      213: -6217616920407636254
+    second: 8_sword_warrior_blue-Sheet_699
+  - first:
+      213: -8087050410395062275
+    second: 8_sword_warrior_blue-Sheet_700
+  - first:
+      213: -1034528863833911379
+    second: 8_sword_warrior_blue-Sheet_701
+  - first:
+      213: -1190691084361143508
+    second: 8_sword_warrior_blue-Sheet_702
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 15
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aee7c28f80505440800000000000000
+      internalID: 4922522970020638370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c5406c18b93b9f0800000000000000
+      internalID: -453848155759027102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d27bfa27374cead0800000000000000
+      internalID: -2671682176667651368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe503a8bdbdce0090800000000000000
+      internalID: -8066283667843774993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30867d99f367ca9c0800000000000000
+      internalID: -3914623960555755517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6daa3be35273b30800000000000000
+      internalID: 4266920123189352165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6660476b96c7ba70800000000000000
+      internalID: 8842754764119762539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0834b13bbd3085c0800000000000000
+      internalID: -4215301377016711154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57920fd457b53bc0800000000000000
+      internalID: -3803932735097890977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a982733209a669b00800000000000000
+      internalID: 834971948222458010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6088b0b7ace9a78f0800000000000000
+      internalID: -541946212659787770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e7c3fa29884ca30800000000000000
+      internalID: 4234659713221688929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c116c7ceb35ee40800000000000000
+      internalID: 5685015991510178851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e580b499878e390800000000000000
+      internalID: -7788842955753103816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbb42e8c9d95f380800000000000000
+      internalID: -8938064589721650251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a3fce0b572cc420800000000000000
+      internalID: 2651537552658348701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb37e8c8755b0f980800000000000000
+      internalID: -8507100308477938756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9b5ddb074e17380800000000000000
+      internalID: -8975141409500317274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca60df74107c34270800000000000000
+      internalID: 8233643352080058028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18650be21e47a6450800000000000000
+      internalID: 6082802757217048193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83f5586425d3e670800000000000000
+      internalID: 8566925268534817674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40e7c5387f6c6940800000000000000
+      internalID: 5290726224342540363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b202eb0dc1c25d00800000000000000
+      internalID: 960042756995154615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0206be1500d5b2cf0800000000000000
+      internalID: -276024696197390304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6a639501bee0dc0800000000000000
+      internalID: -3670738190811617590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfccf876d495e1f0800000000000000
+      internalID: -1016242492028432426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae488c5256e642d0800000000000000
+      internalID: -3294692835960795486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd120c13c82a3eb50800000000000000
+      internalID: 6621314600178557403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd660a5a3d208710800000000000000
+      internalID: 1693403188533030391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0ae708a85da7aa0800000000000000
+      internalID: -6162378349265117018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8c01b791c43b9c0800000000000000
+      internalID: -3912699978932238093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40af1085ff5523b20800000000000000
+      internalID: 3112644847647980036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c490c588bd278e860800000000000000
+      internalID: 7559418261752514892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78170c8216bb821a0800000000000000
+      internalID: -6834006408564805241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80c2b895df73fe20800000000000000
+      internalID: 3383188300451987598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce6efe6ef127ecb0800000000000000
+      internalID: -4834858298291360061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427c01d6ba3018280800000000000000
+      internalID: -9042942541979138268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a4c0984ed5a59f0800000000000000
+      internalID: -478967174228325792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9691e55314529ea20800000000000000
+      internalID: 3092043581165017449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ac21fe06fbf3b90800000000000000
+      internalID: -7259873651249198580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3072d6549bce020800000000000000
+      internalID: 2372474811552564214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4468713d01ae4fe60800000000000000
+      internalID: 7995272596471383620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e488f18ffe61f70800000000000000
+      internalID: 9157770741264436881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fe354b14d18a9b0800000000000000
+      internalID: -5068769212570013947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2919e1d76bbbf180800000000000000
+      internalID: -9080458169084733141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b130efa4dcea740800000000000000
+      internalID: 5165291544613428083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec372e2dc325d000800000000000000
+      internalID: 59993534188961006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fd400b75515d3b0800000000000000
+      internalID: -5488457104521633984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88077fcf44a4b5090800000000000000
+      internalID: -8044754649204952952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db710f9f5cacd700800000000000000
+      internalID: 566517179831385047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00097bb3d4b1ccb60800000000000000
+      internalID: 7767613475835580416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce5ebb2219ccf410800000000000000
+      internalID: 1512304654770134726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764254076304b1ba0800000000000000
+      internalID: -6117225066296695705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9aa0e20dee29d50800000000000000
+      internalID: 6742714170020112879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a412478bab75dd0800000000000000
+      internalID: -2497322166968563117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9fd8bb83a55e660800000000000000
+      internalID: 7414431561246702046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 3040
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fef13b9d8a1c6160800000000000000
+      internalID: 7020015114660216568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913625270a1135d80800000000000000
+      internalID: -8263241510484286695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2568ab0e9e350b50800000000000000
+      internalID: 6558717280856335658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66482eb292b093050800000000000000
+      internalID: 5780663868164572262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c3ecab7f06c1aa0800000000000000
+      internalID: -6188965170806637411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182b2a8f1fdaaff80800000000000000
+      internalID: -8071948127338057087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0694257615254e0800000000000000
+      internalID: -1994442180767686457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_63
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c22afb44a1ad9a0800000000000000
+      internalID: -6207620253801632609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_64
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62feb74cf843cfdb0800000000000000
+      internalID: -4756869314328662234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7515ced54b43ac270800000000000000
+      internalID: 8271481614893863255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea9263678b8dd780800000000000000
+      internalID: -8656609495131972882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_67
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29c0614e51f44e80800000000000000
+      internalID: -8195160034781378259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_68
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ad92b91371f3c20800000000000000
+      internalID: 3188292563025648132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_69
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90585422af537d80800000000000000
+      internalID: -8254148542040878947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_70
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ee45e9c3d2446b0800000000000000
+      internalID: -5313071922012688749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_71
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13031dd4121ba7f30800000000000000
+      internalID: 4574163128145752113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556f214c4b0dd15b0800000000000000
+      internalID: -5395927303717718443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_73
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4e3acced03691a0800000000000000
+      internalID: -6803196453622389510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_74
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b1756facaf29de0800000000000000
+      internalID: -1327723190497633496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_75
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de49ba339236a470800000000000000
+      internalID: 8405461362460413649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_76
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258368f75d292b2a0800000000000000
+      internalID: -6723149848045537198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_77
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804b6690fc4982870800000000000000
+      internalID: 8658333900556645384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_78
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7aa03156ccc0a4e0800000000000000
+      internalID: -1972351484650542465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_79
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a9b0531e90fb060800000000000000
+      internalID: 6971301611055061645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fed84cd6a3b0b170800000000000000
+      internalID: 8192245251428638456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_81
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60765f92660d3d690800000000000000
+      internalID: -7578484610725222650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c55868b73cfa9fc0800000000000000
+      internalID: -3487197645197781567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_83
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f854cc70b28bb8280800000000000000
+      internalID: -9039929332062206577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_84
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecf3d32b45c5e080800000000000000
+      internalID: -9158697340673721108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_85
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bfa3a7618631b60800000000000000
+      internalID: 7715625032365046633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_86
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d09b5ac1e4542a0800000000000000
+      internalID: -6753906181225771690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_87
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5711b80f2a2ea0f0800000000000000
+      internalID: -1103898477161539749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_88
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2e9a7792db70a10800000000000000
+      internalID: 1875675755622032073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_89
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646521662e8136630800000000000000
+      internalID: 3919003461396616774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_90
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1270f1352804470800000000000000
+      internalID: 8376838600423580094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_91
+      rect:
+        serializedVersion: 2
+        x: 3040
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ae382034b43d540800000000000000
+      internalID: 5031447959880067667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_92
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09b850079771f360800000000000000
+      internalID: 7201668769571715342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_93
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7d9bf1cef0dab70800000000000000
+      internalID: 8911796744455051242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_94
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5938ff019c1d31170800000000000000
+      internalID: 8148086812347171733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_95
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d3f754cd92409f0800000000000000
+      internalID: -503231232323142365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_96
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08da64c670f373090800000000000000
+      internalID: -8054900107414950528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_97
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875d29f0500e69460800000000000000
+      internalID: 7248226962640131448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_98
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd025f737722ce10800000000000000
+      internalID: 2216377343630511579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_99
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9284632e7acce45c0800000000000000
+      internalID: -4229217978627504087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_100
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497e0de19cfe6ef30800000000000000
+      internalID: 4604631316117383060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_101
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d68638d3518dfe0800000000000000
+      internalID: -1164157149733425910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_102
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5e05a5298315d50800000000000000
+      internalID: 6724217919872493007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_103
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b20ea37787bd61d0800000000000000
+      internalID: -3355824354931899721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_104
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4362ac557846c80800000000000000
+      internalID: -8330384608195103570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_105
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7dd3628fc38b270800000000000000
+      internalID: 8266424152529688505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_106
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f10cf4f5827c710800000000000000
+      internalID: 1713382573062758240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8_sword_warrior_blue-Sheet_107
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ba63c31abf77e50800000000000000
+      internalID: 6807186031712316305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f78b6601f1687dd43a3b98cf5ff2dca2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":21.0,"y":7.0},"gridSpriteSize":{"x":160.0,"y":160.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      8_sword_warrior_blue-Sheet_0: 4922522970020638370
+      8_sword_warrior_blue-Sheet_1: -453848155759027102
+      8_sword_warrior_blue-Sheet_10: -541946212659787770
+      8_sword_warrior_blue-Sheet_100: 4604631316117383060
+      8_sword_warrior_blue-Sheet_101: -1164157149733425910
+      8_sword_warrior_blue-Sheet_102: 6724217919872493007
+      8_sword_warrior_blue-Sheet_103: -3355824354931899721
+      8_sword_warrior_blue-Sheet_104: -8330384608195103570
+      8_sword_warrior_blue-Sheet_105: 8266424152529688505
+      8_sword_warrior_blue-Sheet_106: 1713382573062758240
+      8_sword_warrior_blue-Sheet_107: 6807186031712316305
+      8_sword_warrior_blue-Sheet_11: 4234659713221688929
+      8_sword_warrior_blue-Sheet_12: 5685015991510178851
+      8_sword_warrior_blue-Sheet_13: -7788842955753103816
+      8_sword_warrior_blue-Sheet_14: -8938064589721650251
+      8_sword_warrior_blue-Sheet_15: 2651537552658348701
+      8_sword_warrior_blue-Sheet_16: -8507100308477938756
+      8_sword_warrior_blue-Sheet_17: -8975141409500317274
+      8_sword_warrior_blue-Sheet_18: 8233643352080058028
+      8_sword_warrior_blue-Sheet_19: 6082802757217048193
+      8_sword_warrior_blue-Sheet_2: -2671682176667651368
+      8_sword_warrior_blue-Sheet_20: 8566925268534817674
+      8_sword_warrior_blue-Sheet_21: 5290726224342540363
+      8_sword_warrior_blue-Sheet_22: 960042756995154615
+      8_sword_warrior_blue-Sheet_23: -276024696197390304
+      8_sword_warrior_blue-Sheet_24: -3670738190811617590
+      8_sword_warrior_blue-Sheet_25: -1016242492028432426
+      8_sword_warrior_blue-Sheet_26: -3294692835960795486
+      8_sword_warrior_blue-Sheet_27: 6621314600178557403
+      8_sword_warrior_blue-Sheet_28: 1693403188533030391
+      8_sword_warrior_blue-Sheet_29: -6162378349265117018
+      8_sword_warrior_blue-Sheet_3: -8066283667843774993
+      8_sword_warrior_blue-Sheet_30: -3912699978932238093
+      8_sword_warrior_blue-Sheet_31: 3112644847647980036
+      8_sword_warrior_blue-Sheet_32: 7559418261752514892
+      8_sword_warrior_blue-Sheet_33: -6834006408564805241
+      8_sword_warrior_blue-Sheet_34: 3383188300451987598
+      8_sword_warrior_blue-Sheet_35: -4834858298291360061
+      8_sword_warrior_blue-Sheet_36: -9042942541979138268
+      8_sword_warrior_blue-Sheet_37: -478967174228325792
+      8_sword_warrior_blue-Sheet_38: 3092043581165017449
+      8_sword_warrior_blue-Sheet_39: -7259873651249198580
+      8_sword_warrior_blue-Sheet_4: -3914623960555755517
+      8_sword_warrior_blue-Sheet_40: 2372474811552564214
+      8_sword_warrior_blue-Sheet_41: 7995272596471383620
+      8_sword_warrior_blue-Sheet_42: 9157770741264436881
+      8_sword_warrior_blue-Sheet_43: -5068769212570013947
+      8_sword_warrior_blue-Sheet_44: -9080458169084733141
+      8_sword_warrior_blue-Sheet_45: 5165291544613428083
+      8_sword_warrior_blue-Sheet_46: 59993534188961006
+      8_sword_warrior_blue-Sheet_47: -5488457104521633984
+      8_sword_warrior_blue-Sheet_48: -8044754649204952952
+      8_sword_warrior_blue-Sheet_49: 566517179831385047
+      8_sword_warrior_blue-Sheet_5: 4266920123189352165
+      8_sword_warrior_blue-Sheet_50: 7767613475835580416
+      8_sword_warrior_blue-Sheet_51: 1512304654770134726
+      8_sword_warrior_blue-Sheet_52: -6117225066296695705
+      8_sword_warrior_blue-Sheet_53: 6742714170020112879
+      8_sword_warrior_blue-Sheet_54: -2497322166968563117
+      8_sword_warrior_blue-Sheet_55: 7414431561246702046
+      8_sword_warrior_blue-Sheet_56: 7020015114660216568
+      8_sword_warrior_blue-Sheet_57: -8263241510484286695
+      8_sword_warrior_blue-Sheet_58: 6558717280856335658
+      8_sword_warrior_blue-Sheet_59: 5780663868164572262
+      8_sword_warrior_blue-Sheet_6: 8842754764119762539
+      8_sword_warrior_blue-Sheet_60: -6188965170806637411
+      8_sword_warrior_blue-Sheet_61: -8071948127338057087
+      8_sword_warrior_blue-Sheet_62: -1994442180767686457
+      8_sword_warrior_blue-Sheet_63: -6207620253801632609
+      8_sword_warrior_blue-Sheet_64: -4756869314328662234
+      8_sword_warrior_blue-Sheet_65: 8271481614893863255
+      8_sword_warrior_blue-Sheet_66: -8656609495131972882
+      8_sword_warrior_blue-Sheet_67: -8195160034781378259
+      8_sword_warrior_blue-Sheet_68: 3188292563025648132
+      8_sword_warrior_blue-Sheet_69: -8254148542040878947
+      8_sword_warrior_blue-Sheet_7: -4215301377016711154
+      8_sword_warrior_blue-Sheet_70: -5313071922012688749
+      8_sword_warrior_blue-Sheet_71: 4574163128145752113
+      8_sword_warrior_blue-Sheet_72: -5395927303717718443
+      8_sword_warrior_blue-Sheet_73: -6803196453622389510
+      8_sword_warrior_blue-Sheet_74: -1327723190497633496
+      8_sword_warrior_blue-Sheet_75: 8405461362460413649
+      8_sword_warrior_blue-Sheet_76: -6723149848045537198
+      8_sword_warrior_blue-Sheet_77: 8658333900556645384
+      8_sword_warrior_blue-Sheet_78: -1972351484650542465
+      8_sword_warrior_blue-Sheet_79: 6971301611055061645
+      8_sword_warrior_blue-Sheet_8: -3803932735097890977
+      8_sword_warrior_blue-Sheet_80: 8192245251428638456
+      8_sword_warrior_blue-Sheet_81: -7578484610725222650
+      8_sword_warrior_blue-Sheet_82: -3487197645197781567
+      8_sword_warrior_blue-Sheet_83: -9039929332062206577
+      8_sword_warrior_blue-Sheet_84: -9158697340673721108
+      8_sword_warrior_blue-Sheet_85: 7715625032365046633
+      8_sword_warrior_blue-Sheet_86: -6753906181225771690
+      8_sword_warrior_blue-Sheet_87: -1103898477161539749
+      8_sword_warrior_blue-Sheet_88: 1875675755622032073
+      8_sword_warrior_blue-Sheet_89: 3919003461396616774
+      8_sword_warrior_blue-Sheet_9: 834971948222458010
+      8_sword_warrior_blue-Sheet_90: 8376838600423580094
+      8_sword_warrior_blue-Sheet_91: 5031447959880067667
+      8_sword_warrior_blue-Sheet_92: 7201668769571715342
+      8_sword_warrior_blue-Sheet_93: 8911796744455051242
+      8_sword_warrior_blue-Sheet_94: 8148086812347171733
+      8_sword_warrior_blue-Sheet_95: -503231232323142365
+      8_sword_warrior_blue-Sheet_96: -8054900107414950528
+      8_sword_warrior_blue-Sheet_97: 7248226962640131448
+      8_sword_warrior_blue-Sheet_98: 2216377343630511579
+      8_sword_warrior_blue-Sheet_99: -4229217978627504087
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

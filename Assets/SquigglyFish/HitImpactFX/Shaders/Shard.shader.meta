@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3188ade64d3bcc246af82d7966adf165
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Shaders/Shard.shader
+  uploadId: 1095402

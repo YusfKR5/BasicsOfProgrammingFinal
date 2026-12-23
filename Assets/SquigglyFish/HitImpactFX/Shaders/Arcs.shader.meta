@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 32bbe111485bedb48a046e924182e906
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Shaders/Arcs.shader
+  uploadId: 1095402

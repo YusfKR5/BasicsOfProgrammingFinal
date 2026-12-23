@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 410c14503f252ec458bf66bea36dfb3c
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Shaders/SpeedLines.shader
+  uploadId: 1095402

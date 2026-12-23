@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2c61f5b2be894b84db9ff68b7e08c116
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Materials/GroundSlam/GroundSlam_Shockwave.mat
+  uploadId: 1095402

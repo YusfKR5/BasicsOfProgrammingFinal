@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 20014c4985da8134e9d1a29c8c01f4d1
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Shaders/HexBit.shader
+  uploadId: 1095402

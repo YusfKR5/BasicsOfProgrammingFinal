@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39fe277a4ecfa13448155e8dcb696fa3, type: 3}
+  m_Name: EnemyPhase2Attack
+  m_EditorClassIdentifier: Assembly-CSharp::AttackData
+  damage: 25
+  animation: Attack
+  knockbackForce: 3
+  knockbackDuration: 0.3
+  hitStop: 0.1
+  staminaCost: 30
+  postureDamage: 20
+  AttackVFX: {fileID: 0}

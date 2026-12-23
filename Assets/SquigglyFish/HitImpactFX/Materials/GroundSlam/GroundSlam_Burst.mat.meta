@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7478925c80ca5e94e9c7d1ca955e4ad0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Materials/GroundSlam/GroundSlam_Burst.mat
+  uploadId: 1095402

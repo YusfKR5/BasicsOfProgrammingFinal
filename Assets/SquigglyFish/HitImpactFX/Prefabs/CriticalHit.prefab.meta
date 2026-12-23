@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a7094d7a3e43d9b40b2c9bf34a7bc27b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Prefabs/CriticalHit.prefab
+  uploadId: 1095402

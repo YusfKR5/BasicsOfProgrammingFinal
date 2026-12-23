@@ -1,0 +1,401 @@
+fileFormatVersion: 2
+guid: 49d7f3ad70c637b4ea53db777d4b71ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1746895984856031310
+    second: Gemini_Generated_Image_ecd05b657bd01352_0
+  - first:
+      213: -5045444808004743679
+    second: Gemini_Generated_Image_ecd05b657bd01352_1
+  - first:
+      213: 366415282389382641
+    second: Gemini_Generated_Image_ecd05b657bd01352_2
+  - first:
+      213: -1078070244433230769
+    second: Gemini_Generated_Image_ecd05b657bd01352_3
+  - first:
+      213: -160109996212355379
+    second: Gemini_Generated_Image_ecd05b657bd01352_4
+  - first:
+      213: 7861565938753930716
+    second: Gemini_Generated_Image_ecd05b657bd01352_5
+  - first:
+      213: -6175734095057500168
+    second: Gemini_Generated_Image_ecd05b657bd01352_6
+  - first:
+      213: 8644850717535118780
+    second: Gemini_Generated_Image_ecd05b657bd01352_7
+  - first:
+      213: -7772144310713659069
+    second: Gemini_Generated_Image_ecd05b657bd01352_8
+  - first:
+      213: -5270903690181264108
+    second: Gemini_Generated_Image_ecd05b657bd01352_9
+  - first:
+      213: 7539564214548742130
+    second: Gemini_Generated_Image_ecd05b657bd01352_10
+  - first:
+      213: 4924202615595096503
+    second: Gemini_Generated_Image_ecd05b657bd01352_11
+  - first:
+      213: 3611183821798070312
+    second: Gemini_Generated_Image_ecd05b657bd01352_12
+  - first:
+      213: -8623269218389105597
+    second: Gemini_Generated_Image_ecd05b657bd01352_13
+  - first:
+      213: -96983955596122413
+    second: Gemini_Generated_Image_ecd05b657bd01352_14
+  - first:
+      213: -1538379039270682544
+    second: Gemini_Generated_Image_ecd05b657bd01352_15
+  - first:
+      213: -2121693390677964174
+    second: Gemini_Generated_Image_ecd05b657bd01352_16
+  - first:
+      213: 242190448501065049
+    second: Gemini_Generated_Image_ecd05b657bd01352_17
+  - first:
+      213: 8991278935416735433
+    second: Gemini_Generated_Image_ecd05b657bd01352_18
+  - first:
+      213: 85990522326086321
+    second: Gemini_Generated_Image_ecd05b657bd01352_19
+  - first:
+      213: 196358352862887764
+    second: Gemini_Generated_Image_ecd05b657bd01352_20
+  - first:
+      213: 751593378156925070
+    second: Gemini_Generated_Image_ecd05b657bd01352_21
+  - first:
+      213: 5526792075039474143
+    second: Gemini_Generated_Image_ecd05b657bd01352_22
+  - first:
+      213: -2868142705464720013
+    second: Gemini_Generated_Image_ecd05b657bd01352_23
+  - first:
+      213: -8083627907841659010
+    second: Gemini_Generated_Image_ecd05b657bd01352_24
+  - first:
+      213: -4931599838986792984
+    second: Gemini_Generated_Image_ecd05b657bd01352_25
+  - first:
+      213: 6787575269028811236
+    second: Gemini_Generated_Image_ecd05b657bd01352_26
+  - first:
+      213: 3682389128358592571
+    second: Gemini_Generated_Image_ecd05b657bd01352_27
+  - first:
+      213: 8034820400781913915
+    second: Gemini_Generated_Image_ecd05b657bd01352_28
+  - first:
+      213: 5589774113884541054
+    second: Gemini_Generated_Image_ecd05b657bd01352_29
+  - first:
+      213: 6842778623535363017
+    second: Gemini_Generated_Image_ecd05b657bd01352_30
+  - first:
+      213: 6826381974629175894
+    second: Gemini_Generated_Image_ecd05b657bd01352_31
+  - first:
+      213: -1723225420754325026
+    second: Gemini_Generated_Image_ecd05b657bd01352_32
+  - first:
+      213: -8171416177393642732
+    second: Gemini_Generated_Image_ecd05b657bd01352_33
+  - first:
+      213: 1077067796936962536
+    second: Gemini_Generated_Image_ecd05b657bd01352_34
+  - first:
+      213: 4678394154033163133
+    second: Gemini_Generated_Image_ecd05b657bd01352_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 37.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Phase2Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 300
+        height: 900
+      alignment: 9
+      pivot: {x: 0.4961632, y: 0.519549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852c1f84013a11048a84d3a52b5176c5
+      internalID: -108340014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase2Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 300
+        height: 900
+      alignment: 9
+      pivot: {x: 0.4961632, y: 0.519549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c6dda54d2214014094ba2a82981ffd8
+      internalID: 1193562146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase2Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 300
+        height: 900
+      alignment: 9
+      pivot: {x: 0.4961632, y: 0.519549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d371c2cbb548b54f922d37eadd53b47
+      internalID: 802816253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase2Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 300
+        height: 900
+      alignment: 9
+      pivot: {x: 0.4961632, y: 0.519549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfeca8b4071ff834fa2245a0fecc5d43
+      internalID: -521554659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase2Hurt_4
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 300
+        height: 900
+      alignment: 9
+      pivot: {x: 0.4961632, y: 0.519549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b144ed221895c6246b00cd96832b4a9d
+      internalID: 179920008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase2Hurt_5
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 0
+        width: 300
+        height: 900
+      alignment: 9
+      pivot: {x: 0.4961632, y: 0.519549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b90538f71e1ad1e4fa2621a1fe37a630
+      internalID: 210893082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase2Hurt_6
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 300
+        height: 900
+      alignment: 9
+      pivot: {x: 0.4961632, y: 0.519549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fd74eaf115aab541988a7cae36a320a
+      internalID: 1572122541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 794cd90c1629e0f4cb405a86490e32b6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":1.0},"gridSpriteSize":{"x":300.0,"y":900.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Phase2Hurt_0: -108340014
+      Phase2Hurt_1: 1193562146
+      Phase2Hurt_2: 802816253
+      Phase2Hurt_3: -521554659
+      Phase2Hurt_4: 179920008
+      Phase2Hurt_5: 210893082
+      Phase2Hurt_6: 1572122541
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

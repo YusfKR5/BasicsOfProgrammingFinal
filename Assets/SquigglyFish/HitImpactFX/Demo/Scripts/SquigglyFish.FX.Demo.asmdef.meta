@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6ea56504a6e1fc84b8f9b8695da9b699
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Demo/Scripts/SquigglyFish.FX.Demo.asmdef
+  uploadId: 1095402

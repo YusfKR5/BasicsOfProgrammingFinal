@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2610250274ac328499f35491b2817dce
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Shaders/FxCommon.hlsl
+  uploadId: 1095402

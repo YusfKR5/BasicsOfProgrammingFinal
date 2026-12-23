@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d2f8b8643b0bc0141b1661c5556f0528
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 432296
+  packageName: Hit & Impact VFX + SFX Lite
+  packageVersion: 1.1.0
+  assetPath: Assets/SquigglyFish/HitImpactFX/Shaders/Chunk.hlsl
+  uploadId: 1095402
