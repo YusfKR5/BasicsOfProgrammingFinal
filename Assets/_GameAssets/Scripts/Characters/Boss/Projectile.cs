@@ -26,19 +26,26 @@ public class Projectile : MonoBehaviour, IParryable
     {
         transform.up = -(transform.position - player.transform.position);
     }
-    public Vector2 SetPosition()
+    public Vector2 SetPosition(float distance = 3f)
     {
+        //This function is changed by ai to set the position close to the camera viewpoint borders. It's structure is still same as old version. 
+        Camera cam = Camera.main;
+        Vector2 center = cam.transform.position;
+
+        float halfH = cam.orthographicSize;
+        float halfW = halfH * cam.aspect;
+
         float x;
         float y;
 
         do
         {
-            x = Random.Range(-13f, 13f);
-            y = Random.Range(-7f, 7f);
+            x = Random.Range(-halfW - distance, halfW + distance);
+            y = Random.Range(-halfH - distance, halfH + distance);
 
-        } while (x > -10f && x < 10f && y > -5f && y < 5f);
+        } while (Mathf.Abs(x) < halfW && Mathf.Abs(y) < halfH);
 
-        return new Vector2(x, y);
+        return center + new Vector2(x, y);
     }
     public IEnumerator SetDisabled(float delay)
     {

@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class PlayerController : MonoBehaviour
@@ -26,6 +27,7 @@ public class PlayerController : MonoBehaviour
     public bool _isCrouching = false;
     public bool _isStunning = false;
     public bool _isDead = false;
+    public bool _onWall;
 
     [Header("Transforms")]
     public Transform _groundCheckTransform;
@@ -55,6 +57,10 @@ public class PlayerController : MonoBehaviour
     public BlockState _blockState;
     public DeathState _deathState;
 
+    [Header("Others")]
+    public PhysicsMaterial2D _physicsMaterial;
+    public PhysicsMaterial2D _physicsMaterialOnWall;
+
     [Header("NotVisibleInInspector")]
     public PlayerInput _playerInput;
     [HideInInspector] public float _standardColliderOffsetY = -0.3334965f;
@@ -64,6 +70,8 @@ public class PlayerController : MonoBehaviour
     [HideInInspector] public Vector2 moveVector;
     private void Awake()
     {
+        _rigidbody.sharedMaterial = _physicsMaterial;
+
         _playerInput = new PlayerInput();
 
         _stateMachine = new StateMachine<PlayerController>();
@@ -248,6 +256,24 @@ public class PlayerController : MonoBehaviour
             scaleX *= -1f;
             _facingRight = !_facingRight;
             transform.localScale = new Vector3(scaleX, transform.localScale.y, transform.localScale.z);
+        }
+    }
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Wall"))
+        {
+            _onWall = true;
+            _rigidbody.sharedMaterial = _physicsMaterialOnWall;
+            _collider.sharedMaterial = _physicsMaterialOnWall;
+        }
+    }
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Wall"))
+        {
+            _onWall = false;
+            _rigidbody.sharedMaterial = _physicsMaterial;
+            _collider.sharedMaterial = _physicsMaterial;
         }
     }
 }
