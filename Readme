@@ -1,0 +1,21 @@
+Bazı mekaniklerin çalışma mantığı ve sistemini açıklamak, kendim oluşturmama rehber olması amacıyla AI kullandım. Kodları tamamen kendim yazdım.
+(Yorum satırında AI olduğunu belirttiğim fonksiyonlar ve işimi kolaylaştırmak için yaptırdığım Editör kodları hariç. AI tarafından oluşturulan her bir kodu yorum satırı ile belirttim.)
+
+Assetler itch.io ve unity asset store üzerinden alındı. Import edilen assetlerden bazıları kullanılmamış olabilir. Hangilerini kullandığımı spesifik olarak incelemedim.
+Projeye import ettiğim assetler:
+https://assetstore.unity.com/packages/vfx/particles/hit-impact-vfx-sfx-lite-432296
+https://assetstore.unity.com/packages/vfx/particles/free-game-vfx-collection-urp-345212
+https://assetstore.unity.com/publishers/90170
+https://assetstore.unity.com/publishers/90170
+https://assetstore.unity.com/publishers/81454
+https://assetstore.unity.com/publishers/50715
+https://assetstore.unity.com/publishers/110043
+https://assetstore.unity.com/publishers/66382
+https://assetstore.unity.com/publishers/52638
+https://assetstore.unity.com/packages/audio/sound-fx/weapons/swordsoundpack-177824
+https://assetstore.unity.com/packages/2d/gui/bloodlines-dark-ui-328721
+
+https://xzany.itch.io/autumn-forest-2d-pixel-art
+https://creativekind.itch.io/animated-boss-character
+
+Hem player, hem boss için assette bulunmayan bazı animasyonlar(Player-Block/BlockLoop | Enemy-Hurt) Gemini aracılığıyla üretilmiştir. (Maalesef) 
