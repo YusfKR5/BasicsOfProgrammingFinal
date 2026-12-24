@@ -58,8 +58,13 @@ public class EnemyController : MonoBehaviour
     public IState<EnemyController> _nextState;
 
     public Coroutine AIState;
+    public Coroutine AILoop;
+
+    public Transform _randomPoint;
     private void Awake()
     {
+        _randomPoint = new GameObject().transform;
+
         _animator.runtimeAnimatorController = _firstPhaseAnimationController;
 
         _stateMachine = new StateMachine<EnemyController>();
@@ -99,7 +104,7 @@ public class EnemyController : MonoBehaviour
     }
     private void Start()
     {
-        StartCoroutine(EnemyAIRoutine());
+        AILoop = StartCoroutine(EnemyAIRoutine());
         StartCoroutine(CheckFlip());
     }
     private void Update()
@@ -160,10 +165,7 @@ public class EnemyController : MonoBehaviour
     public IEnumerator GoProjectileState()
     {
         //Gonna change it a random upper position instead of midscreen.
-        float x = Random.Range(-8f, 8f);
-        float y = Random.Range(1.5f, 3f);
-        _enemyCombat._midScreen.position = new Vector2(x, y);
-        yield return StartCoroutine(GoMoveState(_enemyCombat._midScreen));
+        yield return StartCoroutine(GoMoveState(ChooseRandomTransform()));
         FaceToPlayer();
         _enemyCombat._midScreen.position = new Vector3(0f, 2f, 0f);
         ChangeState(_projectileState);
@@ -247,13 +249,25 @@ public class EnemyController : MonoBehaviour
         switch (dice)
         {
             case 1:
+                if (_enemyCombat._frontOfPlayer.GetComponent<BorderCheck>().isInBorder)
+                {
+                    return DecideMoveTransform();
+                }
                 target = _enemyCombat._frontOfPlayer;
                 break;
             case 2:
+                if (_enemyCombat._frontOfPlayer.GetComponent<BorderCheck>().isInBorder)
+                {
+                    return DecideMoveTransform();
+                }
+                if (_enemyCombat._behindOfPlayer.GetComponent<BorderCheck>().isInBorder)
+                {
+                    return DecideMoveTransform();
+                }
                 target = _enemyCombat._behindOfPlayer;
                 break;
             default:
-                target = _enemyCombat._midScreen;
+                target = ChooseRandomTransform();
                 break;
         }
         return target;
@@ -278,6 +292,23 @@ public class EnemyController : MonoBehaviour
             yield return new WaitForSeconds(1f);
         }
     }
+    public Transform ChooseRandomTransform()
+    {
+        for (int i = 0; i < 25; i++)
+        {
+            _randomPoint.position = new Vector3(Random.Range(-17f, 17f), Random.Range(1.5f, 3f), 0f);
+            if (IsInCameraView(_randomPoint)) return _randomPoint;
+        }
+
+        _randomPoint.position = _enemyCombat._midScreen.position;
+        return _randomPoint;
+    }
+    public bool IsInCameraView(Transform target, float margin = 0.03f)
+    {
+        Vector3 point = Camera.main.WorldToViewportPoint(target.position);
+
+        return point.x >= margin && point.x <= 1f - margin && point.y >= margin && point.y <= 1f - margin;
+    }
     public void ReturnToIdle()
     {
         //Called on animation event.
@@ -285,7 +316,7 @@ public class EnemyController : MonoBehaviour
     }
     public void StopAI()
     {
-        StopCoroutine(EnemyAIRoutine());
+        StopCoroutine(AILoop);
     }
     #region Others
     public void ChangeState(IState<EnemyController> newState)
