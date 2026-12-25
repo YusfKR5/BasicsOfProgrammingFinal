@@ -1,0 +1,2392 @@
+fileFormatVersion: 2
+guid: 070de32ac4364924198796b4a120efc5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6738323573287412265
+    second: Crystal Light Tower_silver_attack-Sheet_0
+  - first:
+      213: -3975906099276495904
+    second: Crystal Light Tower_silver_attack-Sheet_1
+  - first:
+      213: -155531713627877343
+    second: Crystal Light Tower_silver_attack-Sheet_2
+  - first:
+      213: 4674931154034572834
+    second: Crystal Light Tower_silver_attack-Sheet_3
+  - first:
+      213: 6815678885378741358
+    second: Crystal Light Tower_silver_attack-Sheet_4
+  - first:
+      213: 3086999766934311380
+    second: Crystal Light Tower_silver_attack-Sheet_5
+  - first:
+      213: 6136996903560514644
+    second: Crystal Light Tower_silver_attack-Sheet_6
+  - first:
+      213: 8614353634369949092
+    second: Crystal Light Tower_silver_attack-Sheet_7
+  - first:
+      213: -5767445634409684292
+    second: Crystal Light Tower_silver_attack-Sheet_8
+  - first:
+      213: 6559622597559323399
+    second: Crystal Light Tower_silver_attack-Sheet_9
+  - first:
+      213: 7144513882552296471
+    second: Crystal Light Tower_silver_attack-Sheet_10
+  - first:
+      213: 38281410920174531
+    second: Crystal Light Tower_silver_attack-Sheet_11
+  - first:
+      213: -8914500634126566957
+    second: Crystal Light Tower_silver_attack-Sheet_12
+  - first:
+      213: -5201737951355034979
+    second: Crystal Light Tower_silver_attack-Sheet_13
+  - first:
+      213: 2374880488623252426
+    second: Crystal Light Tower_silver_attack-Sheet_14
+  - first:
+      213: -6826166239091555009
+    second: Crystal Light Tower_silver_attack-Sheet_15
+  - first:
+      213: -3125654990035896935
+    second: Crystal Light Tower_silver_attack-Sheet_16
+  - first:
+      213: 5308800541380619843
+    second: Crystal Light Tower_silver_attack-Sheet_17
+  - first:
+      213: 1777171777709004869
+    second: Crystal Light Tower_silver_attack-Sheet_18
+  - first:
+      213: -339314126967639535
+    second: Crystal Light Tower_silver_attack-Sheet_19
+  - first:
+      213: -531501924645203870
+    second: Crystal Light Tower_silver_attack-Sheet_20
+  - first:
+      213: 6152199085865922298
+    second: Crystal Light Tower_silver_attack-Sheet_21
+  - first:
+      213: -5074183928818392445
+    second: Crystal Light Tower_silver_attack-Sheet_22
+  - first:
+      213: 8466540491153614627
+    second: Crystal Light Tower_silver_attack-Sheet_23
+  - first:
+      213: 488312152891718829
+    second: Crystal Light Tower_silver_attack-Sheet_24
+  - first:
+      213: 6942040639465995438
+    second: Crystal Light Tower_silver_attack-Sheet_25
+  - first:
+      213: 2410943471947773028
+    second: Crystal Light Tower_silver_attack-Sheet_26
+  - first:
+      213: -2673290425952052004
+    second: Crystal Light Tower_silver_attack-Sheet_27
+  - first:
+      213: 6190683715413089048
+    second: Crystal Light Tower_silver_attack-Sheet_28
+  - first:
+      213: 3781006197398749079
+    second: Crystal Light Tower_silver_attack-Sheet_29
+  - first:
+      213: -805275241935656105
+    second: Crystal Light Tower_silver_attack-Sheet_30
+  - first:
+      213: -2968051361649955537
+    second: Crystal Light Tower_silver_attack-Sheet_31
+  - first:
+      213: 4074476706730486421
+    second: Crystal Light Tower_silver_attack-Sheet_32
+  - first:
+      213: -7604812003814912742
+    second: Crystal Light Tower_silver_attack-Sheet_33
+  - first:
+      213: -1002736251062980924
+    second: Crystal Light Tower_silver_attack-Sheet_34
+  - first:
+      213: -8686754211817385436
+    second: Crystal Light Tower_silver_attack-Sheet_35
+  - first:
+      213: -6702817930142937523
+    second: Crystal Light Tower_silver_attack-Sheet_36
+  - first:
+      213: -640593882984120755
+    second: Crystal Light Tower_silver_attack-Sheet_37
+  - first:
+      213: -4782345168776149493
+    second: Crystal Light Tower_silver_attack-Sheet_38
+  - first:
+      213: -1477101967339721732
+    second: Crystal Light Tower_silver_attack-Sheet_39
+  - first:
+      213: 2993644003669337036
+    second: Crystal Light Tower_silver_attack-Sheet_40
+  - first:
+      213: 983763438655865407
+    second: Crystal Light Tower_silver_attack-Sheet_41
+  - first:
+      213: -878446289114779193
+    second: Crystal Light Tower_silver_attack-Sheet_42
+  - first:
+      213: -1309015180086165459
+    second: Crystal Light Tower_silver_attack-Sheet_43
+  - first:
+      213: 4588254176739035407
+    second: Crystal Light Tower_silver_attack-Sheet_44
+  - first:
+      213: -7047996097067633590
+    second: Crystal Light Tower_silver_attack-Sheet_45
+  - first:
+      213: -1772308921975581887
+    second: Crystal Light Tower_silver_attack-Sheet_46
+  - first:
+      213: 5908211446792878560
+    second: Crystal Light Tower_silver_attack-Sheet_47
+  - first:
+      213: 5059596776539963
+    second: Crystal Light Tower_silver_attack-Sheet_48
+  - first:
+      213: 8713598109816075895
+    second: Crystal Light Tower_silver_attack-Sheet_49
+  - first:
+      213: -6783119271407897774
+    second: Crystal Light Tower_silver_attack-Sheet_50
+  - first:
+      213: 819841027048135579
+    second: Crystal Light Tower_silver_attack-Sheet_51
+  - first:
+      213: 7871885380145407755
+    second: Crystal Light Tower_silver_attack-Sheet_52
+  - first:
+      213: 2710652441156482022
+    second: Crystal Light Tower_silver_attack-Sheet_53
+  - first:
+      213: 1826498547008630383
+    second: Crystal Light Tower_silver_attack-Sheet_54
+  - first:
+      213: 7619378971199916828
+    second: Crystal Light Tower_silver_attack-Sheet_55
+  - first:
+      213: -2091348614204547812
+    second: Crystal Light Tower_silver_attack-Sheet_56
+  - first:
+      213: -2128327919370794674
+    second: Crystal Light Tower_silver_attack-Sheet_57
+  - first:
+      213: 5540120871043092558
+    second: Crystal Light Tower_silver_attack-Sheet_58
+  - first:
+      213: 5929228058835770640
+    second: Crystal Light Tower_silver_attack-Sheet_59
+  - first:
+      213: 1042029543449517783
+    second: Crystal Light Tower_silver_attack-Sheet_60
+  - first:
+      213: -7618610080239675732
+    second: Crystal Light Tower_silver_attack-Sheet_61
+  - first:
+      213: 1757557157471248111
+    second: Crystal Light Tower_silver_attack-Sheet_62
+  - first:
+      213: -8085796986171847018
+    second: Crystal Light Tower_silver_attack-Sheet_63
+  - first:
+      213: 2315192087438385992
+    second: Crystal Light Tower_silver_attack-Sheet_64
+  - first:
+      213: -6749073820990237277
+    second: Crystal Light Tower_silver_attack-Sheet_65
+  - first:
+      213: 1567466064429041229
+    second: Crystal Light Tower_silver_attack-Sheet_66
+  - first:
+      213: -3083085217158806565
+    second: Crystal Light Tower_silver_attack-Sheet_67
+  - first:
+      213: -6873905752307584061
+    second: Crystal Light Tower_silver_attack-Sheet_68
+  - first:
+      213: 9081000005635713536
+    second: Crystal Light Tower_silver_attack-Sheet_69
+  - first:
+      213: -8319738563786588443
+    second: Crystal Light Tower_silver_attack-Sheet_70
+  - first:
+      213: 1127542664914434093
+    second: Crystal Light Tower_silver_attack-Sheet_71
+  - first:
+      213: 7272382409945606356
+    second: Crystal Light Tower_silver_attack-Sheet_72
+  - first:
+      213: 4209686154539333673
+    second: Crystal Light Tower_silver_attack-Sheet_73
+  - first:
+      213: -563616096339825235
+    second: Crystal Light Tower_silver_attack-Sheet_74
+  - first:
+      213: -7875243179368861768
+    second: Crystal Light Tower_silver_attack-Sheet_75
+  - first:
+      213: -5025236244315698650
+    second: Crystal Light Tower_silver_attack-Sheet_76
+  - first:
+      213: -3191407209649264177
+    second: Crystal Light Tower_silver_attack-Sheet_77
+  - first:
+      213: -633454180753101419
+    second: Crystal Light Tower_silver_attack-Sheet_78
+  - first:
+      213: 8530458992416661730
+    second: Crystal Light Tower_silver_attack-Sheet_79
+  - first:
+      213: 7749332102701452128
+    second: Crystal Light Tower_silver_attack-Sheet_80
+  - first:
+      213: -6233545737875873489
+    second: Crystal Light Tower_silver_attack-Sheet_81
+  - first:
+      213: -8308172492294437162
+    second: Crystal Light Tower_silver_attack-Sheet_82
+  - first:
+      213: 2973206458506729920
+    second: Crystal Light Tower_silver_attack-Sheet_83
+  - first:
+      213: 3796464445855849143
+    second: Crystal Light Tower_silver_attack-Sheet_84
+  - first:
+      213: -3691899964563152360
+    second: Crystal Light Tower_silver_attack-Sheet_85
+  - first:
+      213: -1868743702420393994
+    second: Crystal Light Tower_silver_attack-Sheet_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 322
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922ef67b695538d50800000000000000
+      internalID: 6738323573287412265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 323
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3c05cc77eb2d8c0800000000000000
+      internalID: -3975906099276495904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 305
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12017e10bb077ddf0800000000000000
+      internalID: -155531713627877343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 323
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e33a1ad11b0e040800000000000000
+      internalID: 4674931154034572834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 325
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e645122d5d7269e50800000000000000
+      internalID: 6815678885378741358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 324
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d155d1bee937da20800000000000000
+      internalID: 3086999766934311380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 322
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c85682b2efa2550800000000000000
+      internalID: 6136996903560514644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 304
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad473a5df45c8770800000000000000
+      internalID: 8614353634369949092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 322
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb222a3b0cae5ffa0800000000000000
+      internalID: -5767445634409684292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 326
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b06248ff5780b50800000000000000
+      internalID: 6559622597559323399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 302
+        width: 98
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714606ed589662360800000000000000
+      internalID: 7144513882552296471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 171
+        width: 138
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3d56b8db0088000800000000000000
+      internalID: 38281410920174531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 205
+        width: 116
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d934e087e4594480800000000000000
+      internalID: -8914500634126566957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 205
+        width: 122
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92a0daa4e6bfc7b0800000000000000
+      internalID: -5201737951355034979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 312
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac32564c83545f020800000000000000
+      internalID: 2374880488623252426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 300
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f350f2dd8f59441a0800000000000000
+      internalID: -6826166239091555009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 300
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995bb74d8517f94d0800000000000000
+      internalID: -3125654990035896935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 312
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ea46417f5aca940800000000000000
+      internalID: 5308800541380619843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 311
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548d133e058c9a810800000000000000
+      internalID: 1777171777709004869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 299
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11272da69938a4bf0800000000000000
+      internalID: -339314126967639535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 299
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2601618c0d9bf98f0800000000000000
+      internalID: -531501924645203870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 311
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe658c0970016550800000000000000
+      internalID: 6152199085865922298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 205
+        width: 26
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382a8c5d990e499b0800000000000000
+      internalID: -5074183928818392445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 205
+        width: 26
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3272ca318b13f7570800000000000000
+      internalID: 8466540491153614627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 297
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dacfd9cd055d6c600800000000000000
+      internalID: 488312152891718829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 181
+        width: 26
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac32bb5e25175060800000000000000
+      internalID: 6942040639465995438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 297
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4647ef26054657120800000000000000
+      internalID: 2410943471947773028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 171
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcdca3758096ead0800000000000000
+      internalID: -2673290425952052004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 170
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b1efd1a0ab9e550800000000000000
+      internalID: 6190683715413089048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 173
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79fb0899a15d87430800000000000000
+      internalID: 3781006197398749079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 177
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b220a1f6613d4f0800000000000000
+      internalID: -805275241935656105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 178
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d6db1130d5fc6d0800000000000000
+      internalID: -2968051361649955537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 178
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a264e2af27b8830800000000000000
+      internalID: 4074476706730486421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 182
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d4cf846c7467690800000000000000
+      internalID: -7604812003814912742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 157
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ceebff31b09512f0800000000000000
+      internalID: -1002736251062980924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 160
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4221f799113727780800000000000000
+      internalID: -8686754211817385436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 163
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e06b70b9ecaf2a0800000000000000
+      internalID: -6702817930142937523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 153
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e7177e1472c17f0800000000000000
+      internalID: -640593882984120755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 162
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06cacd2862b1adb0800000000000000
+      internalID: -4782345168776149493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 168
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb6fa33697408be0800000000000000
+      internalID: -1477101967339721732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 13
+        width: 109
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc360be3c5f8b8920800000000000000
+      internalID: 2993644003669337036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 13
+        width: 105
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f328910a2a707ad00800000000000000
+      internalID: 983763438655865407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 125
+        width: 47
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1bd0711c12fc3f0800000000000000
+      internalID: -878446289114779193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 130
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20ce5111a175dde0800000000000000
+      internalID: -1309015180086165459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 13
+        width: 26
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f098bb73dd0ccaf30800000000000000
+      internalID: 4588254176739035407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 130
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44b1ff34ec703e90800000000000000
+      internalID: -7047996097067633590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 137
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143d361fc6e7767e0800000000000000
+      internalID: -1772308921975581887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 69
+        width: 50
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e97cfff10f2ef150800000000000000
+      internalID: 5908211446792878560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 131
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37829c2da9f11000800000000000000
+      internalID: 5059596776539963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 13
+        width: 26
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7763a13705bece870800000000000000
+      internalID: 8713598109816075895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 131
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25330ae06f48dd1a0800000000000000
+      internalID: -6783119271407897774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 134
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bde750219a06b00800000000000000
+      internalID: 819841027048135579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 132
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b076824db0e8e3d60800000000000000
+      internalID: 7871885380145407755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 13
+        width: 26
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e37da8980c2e9520800000000000000
+      internalID: 2710652441156482022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 132
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e673550c6095910800000000000000
+      internalID: 1826498547008630383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 133
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1bc37b1ec87db960800000000000000
+      internalID: 7619378971199916828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 132
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d15dc04890af2e0800000000000000
+      internalID: -2091348614204547812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 113
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e498b50a809a672e0800000000000000
+      internalID: -2128327919370794674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 132
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e405043549672ec40800000000000000
+      internalID: 5540120871043092558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 133
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d5f2f4189d84250800000000000000
+      internalID: 5929228058835770640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 126
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de55ce4958067e00800000000000000
+      internalID: 1042029543449517783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 126
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca69a154f72454690800000000000000
+      internalID: -7618610080239675732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 119
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feed48b3ce8146810800000000000000
+      internalID: 1757557157471248111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_63
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 119
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e8d414b7a79cf80800000000000000
+      internalID: -8085796986171847018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_64
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 120
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8436f86efe6312020800000000000000
+      internalID: 2315192087438385992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_65
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 120
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a51df03e197652a0800000000000000
+      internalID: -6749073820990237277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_66
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 128
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46c5cfa412c0c510800000000000000
+      internalID: 1567466064429041229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_67
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 121
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3cdf2745ea635d0800000000000000
+      internalID: -3083085217158806565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_68
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 121
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c33136432bfa90a0800000000000000
+      internalID: -6873905752307584061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_69
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 127
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00aac355461360e70800000000000000
+      internalID: 9081000005635713536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_70
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 121
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eeb1692bd95a8c80800000000000000
+      internalID: -8319738563786588443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_71
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 121
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28725b6416d5af00800000000000000
+      internalID: 1127542664914434093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_72
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 96
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d86b976541bce460800000000000000
+      internalID: 7272382409945606356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_73
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 107
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9287231f04fcb6a30800000000000000
+      internalID: 4209686154539333673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_74
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 107
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dade8f38522ad28f0800000000000000
+      internalID: -563616096339825235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_75
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 108
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfa6ed9d0485b290800000000000000
+      internalID: -7875243179368861768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_76
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 65
+        width: 51
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a0529b246c24ab0800000000000000
+      internalID: -5025236244315698650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_77
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 109
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc92c373d08d5b3d0800000000000000
+      internalID: -3191407209649264177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_78
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 109
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59da9be57c48537f0800000000000000
+      internalID: -633454180753101419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_79
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 109
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0280ed147426670800000000000000
+      internalID: 8530458992416661730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 13
+        width: 26
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b0d0c5d782b8b60800000000000000
+      internalID: 7749332102701452128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_81
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 109
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2122ca9d2ffd79a0800000000000000
+      internalID: -6233545737875873489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_82
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 93
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d64e18032173bc80800000000000000
+      internalID: -8308172492294437162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_83
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 90
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9d0337583f24920800000000000000
+      internalID: 2973206458506729920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_84
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 70
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba53a98c40cfa430800000000000000
+      internalID: 3796464445855849143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_85
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 89
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812afe1fa8cb3ccc0800000000000000
+      internalID: -3691899964563152360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_silver_attack-Sheet_86
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffebf0f083e016e0800000000000000
+      internalID: -1868743702420393994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crystal Light Tower_silver_attack-Sheet_0: 6738323573287412265
+      Crystal Light Tower_silver_attack-Sheet_1: -3975906099276495904
+      Crystal Light Tower_silver_attack-Sheet_10: 7144513882552296471
+      Crystal Light Tower_silver_attack-Sheet_11: 38281410920174531
+      Crystal Light Tower_silver_attack-Sheet_12: -8914500634126566957
+      Crystal Light Tower_silver_attack-Sheet_13: -5201737951355034979
+      Crystal Light Tower_silver_attack-Sheet_14: 2374880488623252426
+      Crystal Light Tower_silver_attack-Sheet_15: -6826166239091555009
+      Crystal Light Tower_silver_attack-Sheet_16: -3125654990035896935
+      Crystal Light Tower_silver_attack-Sheet_17: 5308800541380619843
+      Crystal Light Tower_silver_attack-Sheet_18: 1777171777709004869
+      Crystal Light Tower_silver_attack-Sheet_19: -339314126967639535
+      Crystal Light Tower_silver_attack-Sheet_2: -155531713627877343
+      Crystal Light Tower_silver_attack-Sheet_20: -531501924645203870
+      Crystal Light Tower_silver_attack-Sheet_21: 6152199085865922298
+      Crystal Light Tower_silver_attack-Sheet_22: -5074183928818392445
+      Crystal Light Tower_silver_attack-Sheet_23: 8466540491153614627
+      Crystal Light Tower_silver_attack-Sheet_24: 488312152891718829
+      Crystal Light Tower_silver_attack-Sheet_25: 6942040639465995438
+      Crystal Light Tower_silver_attack-Sheet_26: 2410943471947773028
+      Crystal Light Tower_silver_attack-Sheet_27: -2673290425952052004
+      Crystal Light Tower_silver_attack-Sheet_28: 6190683715413089048
+      Crystal Light Tower_silver_attack-Sheet_29: 3781006197398749079
+      Crystal Light Tower_silver_attack-Sheet_3: 4674931154034572834
+      Crystal Light Tower_silver_attack-Sheet_30: -805275241935656105
+      Crystal Light Tower_silver_attack-Sheet_31: -2968051361649955537
+      Crystal Light Tower_silver_attack-Sheet_32: 4074476706730486421
+      Crystal Light Tower_silver_attack-Sheet_33: -7604812003814912742
+      Crystal Light Tower_silver_attack-Sheet_34: -1002736251062980924
+      Crystal Light Tower_silver_attack-Sheet_35: -8686754211817385436
+      Crystal Light Tower_silver_attack-Sheet_36: -6702817930142937523
+      Crystal Light Tower_silver_attack-Sheet_37: -640593882984120755
+      Crystal Light Tower_silver_attack-Sheet_38: -4782345168776149493
+      Crystal Light Tower_silver_attack-Sheet_39: -1477101967339721732
+      Crystal Light Tower_silver_attack-Sheet_4: 6815678885378741358
+      Crystal Light Tower_silver_attack-Sheet_40: 2993644003669337036
+      Crystal Light Tower_silver_attack-Sheet_41: 983763438655865407
+      Crystal Light Tower_silver_attack-Sheet_42: -878446289114779193
+      Crystal Light Tower_silver_attack-Sheet_43: -1309015180086165459
+      Crystal Light Tower_silver_attack-Sheet_44: 4588254176739035407
+      Crystal Light Tower_silver_attack-Sheet_45: -7047996097067633590
+      Crystal Light Tower_silver_attack-Sheet_46: -1772308921975581887
+      Crystal Light Tower_silver_attack-Sheet_47: 5908211446792878560
+      Crystal Light Tower_silver_attack-Sheet_48: 5059596776539963
+      Crystal Light Tower_silver_attack-Sheet_49: 8713598109816075895
+      Crystal Light Tower_silver_attack-Sheet_5: 3086999766934311380
+      Crystal Light Tower_silver_attack-Sheet_50: -6783119271407897774
+      Crystal Light Tower_silver_attack-Sheet_51: 819841027048135579
+      Crystal Light Tower_silver_attack-Sheet_52: 7871885380145407755
+      Crystal Light Tower_silver_attack-Sheet_53: 2710652441156482022
+      Crystal Light Tower_silver_attack-Sheet_54: 1826498547008630383
+      Crystal Light Tower_silver_attack-Sheet_55: 7619378971199916828
+      Crystal Light Tower_silver_attack-Sheet_56: -2091348614204547812
+      Crystal Light Tower_silver_attack-Sheet_57: -2128327919370794674
+      Crystal Light Tower_silver_attack-Sheet_58: 5540120871043092558
+      Crystal Light Tower_silver_attack-Sheet_59: 5929228058835770640
+      Crystal Light Tower_silver_attack-Sheet_6: 6136996903560514644
+      Crystal Light Tower_silver_attack-Sheet_60: 1042029543449517783
+      Crystal Light Tower_silver_attack-Sheet_61: -7618610080239675732
+      Crystal Light Tower_silver_attack-Sheet_62: 1757557157471248111
+      Crystal Light Tower_silver_attack-Sheet_63: -8085796986171847018
+      Crystal Light Tower_silver_attack-Sheet_64: 2315192087438385992
+      Crystal Light Tower_silver_attack-Sheet_65: -6749073820990237277
+      Crystal Light Tower_silver_attack-Sheet_66: 1567466064429041229
+      Crystal Light Tower_silver_attack-Sheet_67: -3083085217158806565
+      Crystal Light Tower_silver_attack-Sheet_68: -6873905752307584061
+      Crystal Light Tower_silver_attack-Sheet_69: 9081000005635713536
+      Crystal Light Tower_silver_attack-Sheet_7: 8614353634369949092
+      Crystal Light Tower_silver_attack-Sheet_70: -8319738563786588443
+      Crystal Light Tower_silver_attack-Sheet_71: 1127542664914434093
+      Crystal Light Tower_silver_attack-Sheet_72: 7272382409945606356
+      Crystal Light Tower_silver_attack-Sheet_73: 4209686154539333673
+      Crystal Light Tower_silver_attack-Sheet_74: -563616096339825235
+      Crystal Light Tower_silver_attack-Sheet_75: -7875243179368861768
+      Crystal Light Tower_silver_attack-Sheet_76: -5025236244315698650
+      Crystal Light Tower_silver_attack-Sheet_77: -3191407209649264177
+      Crystal Light Tower_silver_attack-Sheet_78: -633454180753101419
+      Crystal Light Tower_silver_attack-Sheet_79: 8530458992416661730
+      Crystal Light Tower_silver_attack-Sheet_8: -5767445634409684292
+      Crystal Light Tower_silver_attack-Sheet_80: 7749332102701452128
+      Crystal Light Tower_silver_attack-Sheet_81: -6233545737875873489
+      Crystal Light Tower_silver_attack-Sheet_82: -8308172492294437162
+      Crystal Light Tower_silver_attack-Sheet_83: 2973206458506729920
+      Crystal Light Tower_silver_attack-Sheet_84: 3796464445855849143
+      Crystal Light Tower_silver_attack-Sheet_85: -3691899964563152360
+      Crystal Light Tower_silver_attack-Sheet_86: -1868743702420393994
+      Crystal Light Tower_silver_attack-Sheet_9: 6559622597559323399
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

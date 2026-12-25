@@ -1,0 +1,708 @@
+fileFormatVersion: 2
+guid: b9e8da4246ce83449a93d5b1e9a2558f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 960790003229614332
+    second: Crystal Light Tower_emerald_idle-Sheet_0
+  - first:
+      213: 799760500863684790
+    second: Crystal Light Tower_emerald_idle-Sheet_1
+  - first:
+      213: 5380451678087506959
+    second: Crystal Light Tower_emerald_idle-Sheet_2
+  - first:
+      213: -6896251391335220987
+    second: Crystal Light Tower_emerald_idle-Sheet_3
+  - first:
+      213: -3294277473600065254
+    second: Crystal Light Tower_emerald_idle-Sheet_4
+  - first:
+      213: 7557376852433926602
+    second: Crystal Light Tower_emerald_idle-Sheet_5
+  - first:
+      213: 7437466666205390531
+    second: Crystal Light Tower_emerald_idle-Sheet_6
+  - first:
+      213: 3518751522008091927
+    second: Crystal Light Tower_emerald_idle-Sheet_7
+  - first:
+      213: 201670270040984790
+    second: Crystal Light Tower_emerald_idle-Sheet_8
+  - first:
+      213: 4641459525793180915
+    second: Crystal Light Tower_emerald_idle-Sheet_9
+  - first:
+      213: -6391785504327735774
+    second: Crystal Light Tower_emerald_idle-Sheet_10
+  - first:
+      213: 3223381011057779792
+    second: Crystal Light Tower_emerald_idle-Sheet_11
+  - first:
+      213: -5586774277237848855
+    second: Crystal Light Tower_emerald_idle-Sheet_12
+  - first:
+      213: 6493908652654103428
+    second: Crystal Light Tower_emerald_idle-Sheet_13
+  - first:
+      213: 7601174392144372170
+    second: Crystal Light Tower_emerald_idle-Sheet_14
+  - first:
+      213: -3262738760532171701
+    second: Crystal Light Tower_emerald_idle-Sheet_15
+  - first:
+      213: 8804368018828119019
+    second: Crystal Light Tower_emerald_idle-Sheet_16
+  - first:
+      213: 3037122694454243736
+    second: Crystal Light Tower_emerald_idle-Sheet_17
+  - first:
+      213: -6135629936285561703
+    second: Crystal Light Tower_emerald_idle-Sheet_18
+  - first:
+      213: -8566246420938395901
+    second: Crystal Light Tower_emerald_idle-Sheet_19
+  - first:
+      213: 3991407347852611183
+    second: Crystal Light Tower_emerald_idle-Sheet_20
+  - first:
+      213: 55054843138639998
+    second: Crystal Light Tower_emerald_idle-Sheet_21
+  - first:
+      213: -5715819655425920157
+    second: Crystal Light Tower_emerald_idle-Sheet_22
+  - first:
+      213: 6720423091552111167
+    second: Crystal Light Tower_emerald_idle-Sheet_23
+  - first:
+      213: -2419375292240965057
+    second: Crystal Light Tower_emerald_idle-Sheet_24
+  - first:
+      213: -6252543875067364710
+    second: Crystal Light Tower_emerald_idle-Sheet_25
+  - first:
+      213: 8472844175703182811
+    second: Crystal Light Tower_emerald_idle-Sheet_26
+  - first:
+      213: -1571954094314877374
+    second: Crystal Light Tower_emerald_idle-Sheet_27
+  - first:
+      213: -6713056464827601123
+    second: Crystal Light Tower_emerald_idle-Sheet_28
+  - first:
+      213: -8448865002532243631
+    second: Crystal Light Tower_emerald_idle-Sheet_29
+  - first:
+      213: 663918171527885304
+    second: Crystal Light Tower_emerald_idle-Sheet_30
+  - first:
+      213: -5619240384552445057
+    second: Crystal Light Tower_emerald_idle-Sheet_31
+  - first:
+      213: -5303750582577794572
+    second: Crystal Light Tower_emerald_idle-Sheet_32
+  - first:
+      213: -5883018497309129984
+    second: Crystal Light Tower_emerald_idle-Sheet_33
+  - first:
+      213: 1769003593900927585
+    second: Crystal Light Tower_emerald_idle-Sheet_34
+  - first:
+      213: -863609895222103834
+    second: Crystal Light Tower_emerald_idle-Sheet_35
+  - first:
+      213: -2798727962246636435
+    second: Crystal Light Tower_emerald_idle-Sheet_36
+  - first:
+      213: -2314595929038370576
+    second: Crystal Light Tower_emerald_idle-Sheet_37
+  - first:
+      213: 6327562786559593465
+    second: Crystal Light Tower_emerald_idle-Sheet_38
+  - first:
+      213: 7724945381041796948
+    second: Crystal Light Tower_emerald_idle-Sheet_39
+  - first:
+      213: 4880149902378020680
+    second: Crystal Light Tower_emerald_idle-Sheet_40
+  - first:
+      213: -5572578647515814557
+    second: Crystal Light Tower_emerald_idle-Sheet_41
+  - first:
+      213: 3392279026701455307
+    second: Crystal Light Tower_emerald_idle-Sheet_42
+  - first:
+      213: -593766918522373669
+    second: Crystal Light Tower_emerald_idle-Sheet_43
+  - first:
+      213: 7785161079832791798
+    second: Crystal Light Tower_emerald_idle-Sheet_44
+  - first:
+      213: 3779010791898197059
+    second: Crystal Light Tower_emerald_idle-Sheet_45
+  - first:
+      213: -2554753444213904613
+    second: Crystal Light Tower_emerald_idle-Sheet_46
+  - first:
+      213: 4863205060187793070
+    second: Crystal Light Tower_emerald_idle-Sheet_47
+  - first:
+      213: 3041938127426618884
+    second: Crystal Light Tower_emerald_idle-Sheet_48
+  - first:
+      213: -6544093319162296262
+    second: Crystal Light Tower_emerald_idle-Sheet_49
+  - first:
+      213: 5724070593013863409
+    second: Crystal Light Tower_emerald_idle-Sheet_50
+  - first:
+      213: 6932234515722806499
+    second: Crystal Light Tower_emerald_idle-Sheet_51
+  - first:
+      213: -6508234230875523991
+    second: Crystal Light Tower_emerald_idle-Sheet_52
+  - first:
+      213: 6315060420263834361
+    second: Crystal Light Tower_emerald_idle-Sheet_53
+  - first:
+      213: 5798365582207551203
+    second: Crystal Light Tower_emerald_idle-Sheet_54
+  - first:
+      213: 8352847995925059948
+    second: Crystal Light Tower_emerald_idle-Sheet_55
+  - first:
+      213: -4512772976946000833
+    second: Crystal Light Tower_emerald_idle-Sheet_56
+  - first:
+      213: -9212448298449999484
+    second: Crystal Light Tower_emerald_idle-Sheet_57
+  - first:
+      213: -96256101116619696
+    second: Crystal Light Tower_emerald_idle-Sheet_58
+  - first:
+      213: 8413135162031139802
+    second: Crystal Light Tower_emerald_idle-Sheet_59
+  - first:
+      213: -7647080334697846698
+    second: Crystal Light Tower_emerald_idle-Sheet_60
+  - first:
+      213: -9169839377570351399
+    second: Crystal Light Tower_emerald_idle-Sheet_61
+  - first:
+      213: 285299931389464772
+    second: Crystal Light Tower_emerald_idle-Sheet_62
+  - first:
+      213: -310971306933885762
+    second: Crystal Light Tower_emerald_idle-Sheet_63
+  - first:
+      213: -588358707961933899
+    second: Crystal Light Tower_emerald_idle-Sheet_64
+  - first:
+      213: 2597976935533187967
+    second: Crystal Light Tower_emerald_idle-Sheet_65
+  - first:
+      213: -8200735828360057678
+    second: Crystal Light Tower_emerald_idle-Sheet_66
+  - first:
+      213: 4911002045807873024
+    second: Crystal Light Tower_emerald_idle-Sheet_67
+  - first:
+      213: -909898006948354324
+    second: Crystal Light Tower_emerald_idle-Sheet_68
+  - first:
+      213: -3876160883901597782
+    second: Crystal Light Tower_emerald_idle-Sheet_69
+  - first:
+      213: 2532979401404140226
+    second: Crystal Light Tower_emerald_idle-Sheet_70
+  - first:
+      213: 8024212588151078855
+    second: Crystal Light Tower_emerald_idle-Sheet_71
+  - first:
+      213: -5915287561476106400
+    second: Crystal Light Tower_emerald_idle-Sheet_72
+  - first:
+      213: 8565129848242979062
+    second: Crystal Light Tower_emerald_idle-Sheet_73
+  - first:
+      213: -4784628327664656561
+    second: Crystal Light Tower_emerald_idle-Sheet_74
+  - first:
+      213: 4732089737019736310
+    second: Crystal Light Tower_emerald_idle-Sheet_75
+  - first:
+      213: 1982522788832905105
+    second: Crystal Light Tower_emerald_idle-Sheet_76
+  - first:
+      213: 6958091411932380490
+    second: Crystal Light Tower_emerald_idle-Sheet_77
+  - first:
+      213: -5776063229295392137
+    second: Crystal Light Tower_emerald_idle-Sheet_78
+  - first:
+      213: 3672051246178151563
+    second: Crystal Light Tower_emerald_idle-Sheet_79
+  - first:
+      213: -3591032769620752662
+    second: Crystal Light Tower_emerald_idle-Sheet_80
+  - first:
+      213: 2487538937895061486
+    second: Crystal Light Tower_emerald_idle-Sheet_81
+  - first:
+      213: 8245870399282804250
+    second: Crystal Light Tower_emerald_idle-Sheet_82
+  - first:
+      213: 7612959689720284656
+    second: Crystal Light Tower_emerald_idle-Sheet_83
+  - first:
+      213: -4880639629634850917
+    second: Crystal Light Tower_emerald_idle-Sheet_84
+  - first:
+      213: -88796694754392097
+    second: Crystal Light Tower_emerald_idle-Sheet_85
+  - first:
+      213: -4338718254013440051
+    second: Crystal Light Tower_emerald_idle-Sheet_86
+  - first:
+      213: 936578467449705993
+    second: Crystal Light Tower_emerald_idle-Sheet_87
+  - first:
+      213: 154187835386588965
+    second: Crystal Light Tower_emerald_idle-Sheet_88
+  - first:
+      213: 8590752453794520592
+    second: Crystal Light Tower_emerald_idle-Sheet_89
+  - first:
+      213: 8938599963630002856
+    second: Crystal Light Tower_emerald_idle-Sheet_90
+  - first:
+      213: 2604129910906486756
+    second: Crystal Light Tower_emerald_idle-Sheet_91
+  - first:
+      213: 1866655633687095573
+    second: Crystal Light Tower_emerald_idle-Sheet_92
+  - first:
+      213: -8363903122952778930
+    second: Crystal Light Tower_emerald_idle-Sheet_93
+  - first:
+      213: -2090185233395666903
+    second: Crystal Light Tower_emerald_idle-Sheet_94
+  - first:
+      213: 4079347245384850210
+    second: Crystal Light Tower_emerald_idle-Sheet_95
+  - first:
+      213: 891023184409856909
+    second: Crystal Light Tower_emerald_idle-Sheet_96
+  - first:
+      213: 7825245612988577421
+    second: Crystal Light Tower_emerald_idle-Sheet_97
+  - first:
+      213: -3187572239616418129
+    second: Crystal Light Tower_emerald_idle-Sheet_98
+  - first:
+      213: 2798779951859582640
+    second: Crystal Light Tower_emerald_idle-Sheet_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 35
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf06f3eda69655d00800000000000000
+      internalID: 960790003229614332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b05e5f20f1591b00800000000000000
+      internalID: 799760500863684790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c6f8b5b443baa40800000000000000
+      internalID: 5380451678087506959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509bba1c5e79b40a0800000000000000
+      internalID: -6896251391335220987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a113f7277106842d0800000000000000
+      internalID: -3294277473600065254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac97513e43231e860800000000000000
+      internalID: 7557376852433926602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c62bfb0780373760800000000000000
+      internalID: 7437466666205390531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d482abddd15d030800000000000000
+      internalID: 3518751522008091927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dccc87ca0a7cc200800000000000000
+      internalID: 201670270040984790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc6142e8d6c96040800000000000000
+      internalID: 4641459525793180915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226ed0ee2f0db47a0800000000000000
+      internalID: -6391785504327735774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_idle-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054a6db83ffbbbc20800000000000000
+      internalID: 3223381011057779792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: adabf3acdd011ab4b97c0db0d674c97a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":2.0},"gridSpriteSize":{"x":192.0,"y":192.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Crystal Light Tower_emerald_idle-Sheet_0: 960790003229614332
+      Crystal Light Tower_emerald_idle-Sheet_1: 799760500863684790
+      Crystal Light Tower_emerald_idle-Sheet_10: -6391785504327735774
+      Crystal Light Tower_emerald_idle-Sheet_11: 3223381011057779792
+      Crystal Light Tower_emerald_idle-Sheet_2: 5380451678087506959
+      Crystal Light Tower_emerald_idle-Sheet_3: -6896251391335220987
+      Crystal Light Tower_emerald_idle-Sheet_4: -3294277473600065254
+      Crystal Light Tower_emerald_idle-Sheet_5: 7557376852433926602
+      Crystal Light Tower_emerald_idle-Sheet_6: 7437466666205390531
+      Crystal Light Tower_emerald_idle-Sheet_7: 3518751522008091927
+      Crystal Light Tower_emerald_idle-Sheet_8: 201670270040984790
+      Crystal Light Tower_emerald_idle-Sheet_9: 4641459525793180915
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

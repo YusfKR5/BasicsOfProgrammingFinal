@@ -1,0 +1,605 @@
+fileFormatVersion: 2
+guid: c5510c297950f7344b425bd633af4988
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7188957687007423454
+    second: Crystal Light Tower_emerald_destruction-Sheet_0
+  - first:
+      213: 2914922950967193822
+    second: Crystal Light Tower_emerald_destruction-Sheet_1
+  - first:
+      213: 5075432763469856830
+    second: Crystal Light Tower_emerald_destruction-Sheet_2
+  - first:
+      213: -2997778161770998898
+    second: Crystal Light Tower_emerald_destruction-Sheet_3
+  - first:
+      213: -7964998645074004257
+    second: Crystal Light Tower_emerald_destruction-Sheet_4
+  - first:
+      213: -4332905788416772935
+    second: Crystal Light Tower_emerald_destruction-Sheet_5
+  - first:
+      213: -576855435741095079
+    second: Crystal Light Tower_emerald_destruction-Sheet_6
+  - first:
+      213: 817036515643239963
+    second: Crystal Light Tower_emerald_destruction-Sheet_7
+  - first:
+      213: -4007835520843025567
+    second: Crystal Light Tower_emerald_destruction-Sheet_8
+  - first:
+      213: 7485134855325528554
+    second: Crystal Light Tower_emerald_destruction-Sheet_9
+  - first:
+      213: -5864901823698550156
+    second: Crystal Light Tower_emerald_destruction-Sheet_10
+  - first:
+      213: -433845501532122316
+    second: Crystal Light Tower_emerald_destruction-Sheet_11
+  - first:
+      213: 6313840272035440755
+    second: Crystal Light Tower_emerald_destruction-Sheet_12
+  - first:
+      213: 1747474256152045064
+    second: Crystal Light Tower_emerald_destruction-Sheet_13
+  - first:
+      213: -4990652162316780581
+    second: Crystal Light Tower_emerald_destruction-Sheet_14
+  - first:
+      213: 1283080062339467264
+    second: Crystal Light Tower_emerald_destruction-Sheet_15
+  - first:
+      213: 7484404929342199438
+    second: Crystal Light Tower_emerald_destruction-Sheet_16
+  - first:
+      213: -3152866970837846715
+    second: Crystal Light Tower_emerald_destruction-Sheet_17
+  - first:
+      213: -1270657959075075836
+    second: Crystal Light Tower_emerald_destruction-Sheet_18
+  - first:
+      213: 7751106375599214046
+    second: Crystal Light Tower_emerald_destruction-Sheet_19
+  - first:
+      213: -8365869799875274145
+    second: Crystal Light Tower_emerald_destruction-Sheet_20
+  - first:
+      213: -6451628392370289054
+    second: Crystal Light Tower_emerald_destruction-Sheet_21
+  - first:
+      213: -8684194655817870221
+    second: Crystal Light Tower_emerald_destruction-Sheet_22
+  - first:
+      213: -6735913545599039789
+    second: Crystal Light Tower_emerald_destruction-Sheet_23
+  - first:
+      213: -5986671766204318382
+    second: Crystal Light Tower_emerald_destruction-Sheet_24
+  - first:
+      213: 5659095598151881584
+    second: Crystal Light Tower_emerald_destruction-Sheet_25
+  - first:
+      213: 7455862698073647838
+    second: Crystal Light Tower_emerald_destruction-Sheet_26
+  - first:
+      213: 4746075506548681940
+    second: Crystal Light Tower_emerald_destruction-Sheet_27
+  - first:
+      213: 3671716004756529471
+    second: Crystal Light Tower_emerald_destruction-Sheet_28
+  - first:
+      213: 369177577767454241
+    second: Crystal Light Tower_emerald_destruction-Sheet_29
+  - first:
+      213: 6530867757448991368
+    second: Crystal Light Tower_emerald_destruction-Sheet_30
+  - first:
+      213: 8704118163332103123
+    second: Crystal Light Tower_emerald_destruction-Sheet_31
+  - first:
+      213: 2429901187548195061
+    second: Crystal Light Tower_emerald_destruction-Sheet_32
+  - first:
+      213: -1812688514057564471
+    second: Crystal Light Tower_emerald_destruction-Sheet_33
+  - first:
+      213: 1732135011214683940
+    second: Crystal Light Tower_emerald_destruction-Sheet_34
+  - first:
+      213: 6415308110526619072
+    second: Crystal Light Tower_emerald_destruction-Sheet_35
+  - first:
+      213: 2446152016996063810
+    second: Crystal Light Tower_emerald_destruction-Sheet_36
+  - first:
+      213: 161106468507759868
+    second: Crystal Light Tower_emerald_destruction-Sheet_37
+  - first:
+      213: 86830971698546059
+    second: Crystal Light Tower_emerald_destruction-Sheet_38
+  - first:
+      213: 8939087593132527239
+    second: Crystal Light Tower_emerald_destruction-Sheet_39
+  - first:
+      213: 7346462676073355228
+    second: Crystal Light Tower_emerald_destruction-Sheet_40
+  - first:
+      213: -1989893842638368030
+    second: Crystal Light Tower_emerald_destruction-Sheet_41
+  - first:
+      213: -3962494567187099836
+    second: Crystal Light Tower_emerald_destruction-Sheet_42
+  - first:
+      213: 658588404917310051
+    second: Crystal Light Tower_emerald_destruction-Sheet_43
+  - first:
+      213: 3915668823701351269
+    second: Crystal Light Tower_emerald_destruction-Sheet_44
+  - first:
+      213: -7999259255897385692
+    second: Crystal Light Tower_emerald_destruction-Sheet_45
+  - first:
+      213: -3829518188828843037
+    second: Crystal Light Tower_emerald_destruction-Sheet_46
+  - first:
+      213: 7903418906851736340
+    second: Crystal Light Tower_emerald_destruction-Sheet_47
+  - first:
+      213: 562207318235538364
+    second: Crystal Light Tower_emerald_destruction-Sheet_48
+  - first:
+      213: -8887770721627548918
+    second: Crystal Light Tower_emerald_destruction-Sheet_49
+  - first:
+      213: 8991656673337288671
+    second: Crystal Light Tower_emerald_destruction-Sheet_50
+  - first:
+      213: 8570711600349274884
+    second: Crystal Light Tower_emerald_destruction-Sheet_51
+  - first:
+      213: 4471278230083605669
+    second: Crystal Light Tower_emerald_destruction-Sheet_52
+  - first:
+      213: 5165512849399033812
+    second: Crystal Light Tower_emerald_destruction-Sheet_53
+  - first:
+      213: -2437801239208575335
+    second: Crystal Light Tower_emerald_destruction-Sheet_54
+  - first:
+      213: -8453109680958057001
+    second: Crystal Light Tower_emerald_destruction-Sheet_55
+  - first:
+      213: -4411484600575074769
+    second: Crystal Light Tower_emerald_destruction-Sheet_56
+  - first:
+      213: 2171951695233297999
+    second: Crystal Light Tower_emerald_destruction-Sheet_57
+  - first:
+      213: -4011938273797644404
+    second: Crystal Light Tower_emerald_destruction-Sheet_58
+  - first:
+      213: 4053716188823928777
+    second: Crystal Light Tower_emerald_destruction-Sheet_59
+  - first:
+      213: 2821337255096018701
+    second: Crystal Light Tower_emerald_destruction-Sheet_60
+  - first:
+      213: -5523303567166725289
+    second: Crystal Light Tower_emerald_destruction-Sheet_61
+  - first:
+      213: -5823786571919053006
+    second: Crystal Light Tower_emerald_destruction-Sheet_62
+  - first:
+      213: -1355428128642564796
+    second: Crystal Light Tower_emerald_destruction-Sheet_63
+  - first:
+      213: 4400473917964327157
+    second: Crystal Light Tower_emerald_destruction-Sheet_64
+  - first:
+      213: 61223440404109162
+    second: Crystal Light Tower_emerald_destruction-Sheet_65
+  - first:
+      213: -619108529163526334
+    second: Crystal Light Tower_emerald_destruction-Sheet_66
+  - first:
+      213: -1058922320294555968
+    second: Crystal Light Tower_emerald_destruction-Sheet_67
+  - first:
+      213: 2942246876876649100
+    second: Crystal Light Tower_emerald_destruction-Sheet_68
+  - first:
+      213: 5551413070354309267
+    second: Crystal Light Tower_emerald_destruction-Sheet_69
+  - first:
+      213: 5373780932537206846
+    second: Crystal Light Tower_emerald_destruction-Sheet_70
+  - first:
+      213: 9164377170535836263
+    second: Crystal Light Tower_emerald_destruction-Sheet_71
+  - first:
+      213: -2506424486137936637
+    second: Crystal Light Tower_emerald_destruction-Sheet_72
+  - first:
+      213: -2570054864284912124
+    second: Crystal Light Tower_emerald_destruction-Sheet_73
+  - first:
+      213: 5415496323790220493
+    second: Crystal Light Tower_emerald_destruction-Sheet_74
+  - first:
+      213: -2671941205788241571
+    second: Crystal Light Tower_emerald_destruction-Sheet_75
+  - first:
+      213: -3183291064674953477
+    second: Crystal Light Tower_emerald_destruction-Sheet_76
+  - first:
+      213: 4481378253945621981
+    second: Crystal Light Tower_emerald_destruction-Sheet_77
+  - first:
+      213: 8107668852766116755
+    second: Crystal Light Tower_emerald_destruction-Sheet_78
+  - first:
+      213: -7622447045721529910
+    second: Crystal Light Tower_emerald_destruction-Sheet_79
+  - first:
+      213: 3878357214949400510
+    second: Crystal Light Tower_emerald_destruction-Sheet_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 35
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_destruction-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224db988211bb3c90800000000000000
+      internalID: -7188957687007423454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_destruction-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed07800eaf2e37820800000000000000
+      internalID: 2914922950967193822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_destruction-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e300004253f8f6640800000000000000
+      internalID: 5075432763469856830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_destruction-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83573015a0c566d0800000000000000
+      internalID: -2997778161770998898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_destruction-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd675e3cee3a67190800000000000000
+      internalID: -7964998645074004257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_destruction-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b43f24642d6ed3c0800000000000000
+      internalID: -4332905788416772935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_destruction-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b16e999099ef7f0800000000000000
+      internalID: -576855435741095079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_destruction-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e2073d162b65b00800000000000000
+      internalID: 817036515643239963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_destruction-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16375f504de4168c0800000000000000
+      internalID: -4007835520843025567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_emerald_destruction-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1b2933e7a80e760800000000000000
+      internalID: 7485134855325528554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d6db4f583b9be6a4cb8875e2d45f7c8d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":10.0,"y":1.0},"gridSpriteSize":{"x":192.0,"y":192.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Crystal Light Tower_emerald_destruction-Sheet_0: -7188957687007423454
+      Crystal Light Tower_emerald_destruction-Sheet_1: 2914922950967193822
+      Crystal Light Tower_emerald_destruction-Sheet_2: 5075432763469856830
+      Crystal Light Tower_emerald_destruction-Sheet_3: -2997778161770998898
+      Crystal Light Tower_emerald_destruction-Sheet_4: -7964998645074004257
+      Crystal Light Tower_emerald_destruction-Sheet_5: -4332905788416772935
+      Crystal Light Tower_emerald_destruction-Sheet_6: -576855435741095079
+      Crystal Light Tower_emerald_destruction-Sheet_7: 817036515643239963
+      Crystal Light Tower_emerald_destruction-Sheet_8: -4007835520843025567
+      Crystal Light Tower_emerald_destruction-Sheet_9: 7485134855325528554
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

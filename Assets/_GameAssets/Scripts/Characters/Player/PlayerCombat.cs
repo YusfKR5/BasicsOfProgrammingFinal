@@ -219,7 +219,10 @@ public class PlayerCombat : MonoBehaviour, IDamageable
             ApplyCameraShake(0.25f, 0.15f, source, _impulseShape);
             enemy.GetComponent<IDamageable>().TakeDamage(data.damage, data.postureDamage, gameObject);
             float knockbackDirection = Mathf.Sign(enemy.transform.position.x - transform.position.x);
-            enemy.GetComponent<EnemyCombat>()._knockbackCoroutine = StartCoroutine(enemy.GetComponent<EnemyCombat>().ApplyKnockback(knockbackDirection, data.knockbackForce, data.knockbackDuration));
+            if (enemy.TryGetComponent<EnemyCombat>(out EnemyCombat combat))
+            {
+                enemy.GetComponent<EnemyCombat>()._knockbackCoroutine = StartCoroutine(enemy.GetComponent<EnemyCombat>().ApplyKnockback(knockbackDirection, data.knockbackForce, data.knockbackDuration));
+            }
         }
         StartHitStop(_weaponData.attackDatas[attackDataIndexInWeaponData].hitStop);
     }

@@ -1,0 +1,2236 @@
+fileFormatVersion: 2
+guid: da8e4441eb972144bb8246f265e1b684
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2496270911732556046
+    second: Crystal Light Tower_golden_destruction-Sheet_0
+  - first:
+      213: 2486666123768821980
+    second: Crystal Light Tower_golden_destruction-Sheet_1
+  - first:
+      213: -6625326860412296882
+    second: Crystal Light Tower_golden_destruction-Sheet_2
+  - first:
+      213: -7404754031089755214
+    second: Crystal Light Tower_golden_destruction-Sheet_3
+  - first:
+      213: -3729244680813282972
+    second: Crystal Light Tower_golden_destruction-Sheet_4
+  - first:
+      213: -7723467246792286527
+    second: Crystal Light Tower_golden_destruction-Sheet_5
+  - first:
+      213: -5029334113393215891
+    second: Crystal Light Tower_golden_destruction-Sheet_6
+  - first:
+      213: -3042201733412280456
+    second: Crystal Light Tower_golden_destruction-Sheet_7
+  - first:
+      213: -6011876540972694388
+    second: Crystal Light Tower_golden_destruction-Sheet_8
+  - first:
+      213: 765094065952834092
+    second: Crystal Light Tower_golden_destruction-Sheet_9
+  - first:
+      213: -8279504539902157565
+    second: Crystal Light Tower_golden_destruction-Sheet_10
+  - first:
+      213: 7144964504120902606
+    second: Crystal Light Tower_golden_destruction-Sheet_11
+  - first:
+      213: 8467240112934191560
+    second: Crystal Light Tower_golden_destruction-Sheet_12
+  - first:
+      213: 294227417555525817
+    second: Crystal Light Tower_golden_destruction-Sheet_13
+  - first:
+      213: 6156192803504720590
+    second: Crystal Light Tower_golden_destruction-Sheet_14
+  - first:
+      213: 1113451846144130856
+    second: Crystal Light Tower_golden_destruction-Sheet_15
+  - first:
+      213: -6079716537245062332
+    second: Crystal Light Tower_golden_destruction-Sheet_16
+  - first:
+      213: 8692788088500167221
+    second: Crystal Light Tower_golden_destruction-Sheet_17
+  - first:
+      213: -2280293618413681097
+    second: Crystal Light Tower_golden_destruction-Sheet_18
+  - first:
+      213: 8092713482896552941
+    second: Crystal Light Tower_golden_destruction-Sheet_19
+  - first:
+      213: -1637603523374266672
+    second: Crystal Light Tower_golden_destruction-Sheet_20
+  - first:
+      213: 990290004042081029
+    second: Crystal Light Tower_golden_destruction-Sheet_21
+  - first:
+      213: -13869385734660443
+    second: Crystal Light Tower_golden_destruction-Sheet_22
+  - first:
+      213: -3157682010389965570
+    second: Crystal Light Tower_golden_destruction-Sheet_23
+  - first:
+      213: -4579368138576730906
+    second: Crystal Light Tower_golden_destruction-Sheet_24
+  - first:
+      213: -2219208380055593078
+    second: Crystal Light Tower_golden_destruction-Sheet_25
+  - first:
+      213: -6764639127276760225
+    second: Crystal Light Tower_golden_destruction-Sheet_26
+  - first:
+      213: 4344278181788767352
+    second: Crystal Light Tower_golden_destruction-Sheet_27
+  - first:
+      213: 317275412168941402
+    second: Crystal Light Tower_golden_destruction-Sheet_28
+  - first:
+      213: 3458326354637764252
+    second: Crystal Light Tower_golden_destruction-Sheet_29
+  - first:
+      213: -2017022792362519120
+    second: Crystal Light Tower_golden_destruction-Sheet_30
+  - first:
+      213: 8367944855702568
+    second: Crystal Light Tower_golden_destruction-Sheet_31
+  - first:
+      213: 9161255226404500613
+    second: Crystal Light Tower_golden_destruction-Sheet_32
+  - first:
+      213: 8115676446728601616
+    second: Crystal Light Tower_golden_destruction-Sheet_33
+  - first:
+      213: -2952475304890019489
+    second: Crystal Light Tower_golden_destruction-Sheet_34
+  - first:
+      213: -662052709167308697
+    second: Crystal Light Tower_golden_destruction-Sheet_35
+  - first:
+      213: 4315364757870507370
+    second: Crystal Light Tower_golden_destruction-Sheet_36
+  - first:
+      213: -6761024755317875461
+    second: Crystal Light Tower_golden_destruction-Sheet_37
+  - first:
+      213: -3488521283644901323
+    second: Crystal Light Tower_golden_destruction-Sheet_38
+  - first:
+      213: 5943597830390927752
+    second: Crystal Light Tower_golden_destruction-Sheet_39
+  - first:
+      213: -1537425300729955717
+    second: Crystal Light Tower_golden_destruction-Sheet_40
+  - first:
+      213: -3935623753156634643
+    second: Crystal Light Tower_golden_destruction-Sheet_41
+  - first:
+      213: 4047260804071044054
+    second: Crystal Light Tower_golden_destruction-Sheet_42
+  - first:
+      213: 998977707555370641
+    second: Crystal Light Tower_golden_destruction-Sheet_43
+  - first:
+      213: 4902778980257476151
+    second: Crystal Light Tower_golden_destruction-Sheet_44
+  - first:
+      213: 1713684416030820785
+    second: Crystal Light Tower_golden_destruction-Sheet_45
+  - first:
+      213: -5714275442600400511
+    second: Crystal Light Tower_golden_destruction-Sheet_46
+  - first:
+      213: -2848901221175753281
+    second: Crystal Light Tower_golden_destruction-Sheet_47
+  - first:
+      213: 2745649417142422648
+    second: Crystal Light Tower_golden_destruction-Sheet_48
+  - first:
+      213: -780615632456574357
+    second: Crystal Light Tower_golden_destruction-Sheet_49
+  - first:
+      213: 1385954097988812802
+    second: Crystal Light Tower_golden_destruction-Sheet_50
+  - first:
+      213: -3447300662062562182
+    second: Crystal Light Tower_golden_destruction-Sheet_51
+  - first:
+      213: -3648276901759996655
+    second: Crystal Light Tower_golden_destruction-Sheet_52
+  - first:
+      213: 3647475611460752536
+    second: Crystal Light Tower_golden_destruction-Sheet_53
+  - first:
+      213: 3918830034662630104
+    second: Crystal Light Tower_golden_destruction-Sheet_54
+  - first:
+      213: 8254075131494268130
+    second: Crystal Light Tower_golden_destruction-Sheet_55
+  - first:
+      213: -2305818308264051028
+    second: Crystal Light Tower_golden_destruction-Sheet_56
+  - first:
+      213: 6300047727068320359
+    second: Crystal Light Tower_golden_destruction-Sheet_57
+  - first:
+      213: 1661831451280069027
+    second: Crystal Light Tower_golden_destruction-Sheet_58
+  - first:
+      213: 4981380345089545122
+    second: Crystal Light Tower_golden_destruction-Sheet_59
+  - first:
+      213: 6310342247058040869
+    second: Crystal Light Tower_golden_destruction-Sheet_60
+  - first:
+      213: 1712438736447557687
+    second: Crystal Light Tower_golden_destruction-Sheet_61
+  - first:
+      213: 3193871520824096713
+    second: Crystal Light Tower_golden_destruction-Sheet_62
+  - first:
+      213: -1655347260620517696
+    second: Crystal Light Tower_golden_destruction-Sheet_63
+  - first:
+      213: -391258239442628390
+    second: Crystal Light Tower_golden_destruction-Sheet_64
+  - first:
+      213: -7460528539298507407
+    second: Crystal Light Tower_golden_destruction-Sheet_65
+  - first:
+      213: 6710832636806343860
+    second: Crystal Light Tower_golden_destruction-Sheet_66
+  - first:
+      213: 8019406354658625812
+    second: Crystal Light Tower_golden_destruction-Sheet_67
+  - first:
+      213: 3522230202111550591
+    second: Crystal Light Tower_golden_destruction-Sheet_68
+  - first:
+      213: -1688247133010819527
+    second: Crystal Light Tower_golden_destruction-Sheet_69
+  - first:
+      213: 1759566026061432315
+    second: Crystal Light Tower_golden_destruction-Sheet_70
+  - first:
+      213: 3684248427168612967
+    second: Crystal Light Tower_golden_destruction-Sheet_71
+  - first:
+      213: -3178060407752703639
+    second: Crystal Light Tower_golden_destruction-Sheet_72
+  - first:
+      213: 4395009663924294107
+    second: Crystal Light Tower_golden_destruction-Sheet_73
+  - first:
+      213: 771678573179758405
+    second: Crystal Light Tower_golden_destruction-Sheet_74
+  - first:
+      213: -7078875847810280153
+    second: Crystal Light Tower_golden_destruction-Sheet_75
+  - first:
+      213: -2568907725541333678
+    second: Crystal Light Tower_golden_destruction-Sheet_76
+  - first:
+      213: -5375418484462170695
+    second: Crystal Light Tower_golden_destruction-Sheet_77
+  - first:
+      213: 136725915718025546
+    second: Crystal Light Tower_golden_destruction-Sheet_78
+  - first:
+      213: 8587703776539661800
+    second: Crystal Light Tower_golden_destruction-Sheet_79
+  - first:
+      213: -1193388755687253301
+    second: Crystal Light Tower_golden_destruction-Sheet_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 130
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe5a03e4d67b5dd0800000000000000
+      internalID: -2496270911732556046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 120
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8fc362aa9628220800000000000000
+      internalID: 2486666123768821980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 131
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41654ca25c1e04a0800000000000000
+      internalID: -6625326860412296882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 113
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbd0c7d0770d3990800000000000000
+      internalID: -7404754031089755214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 131
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469fb9f98bf0f3cc0800000000000000
+      internalID: -3729244680813282972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 120
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ced490b57bb0d490800000000000000
+      internalID: -7723467246792286527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 133
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66717a3547343ab0800000000000000
+      internalID: -5029334113393215891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 112
+        width: 74
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87722e844ade7c5d0800000000000000
+      internalID: -3042201733412280456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 111
+        width: 74
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8481d56326819ca0800000000000000
+      internalID: -6011876540972694388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 104
+        width: 74
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22c0e4dff82e9a00800000000000000
+      internalID: 765094065952834092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 132
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30dd5e6dc7a491d80800000000000000
+      internalID: -8279504539902157565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 116
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3c6e06c53082360800000000000000
+      internalID: 7144964504120902606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 127
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c18167750ea18570800000000000000
+      internalID: 8467240112934191560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 110
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0e392074e451400800000000000000
+      internalID: 294227417555525817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 127
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca07b5ecb03f6550800000000000000
+      internalID: 6156192803504720590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 116
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f7ce30e86c37f00800000000000000
+      internalID: 1113451846144130856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 125
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ba076650280aba0800000000000000
+      internalID: -6079716537245062332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 116
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532accac5bcf2a870800000000000000
+      internalID: 8692788088500167221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 115
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736ccda1905ca50e0800000000000000
+      internalID: -2280293618413681097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 116
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3301129081f4070800000000000000
+      internalID: 8092713482896552941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 118
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6495a95401649e0800000000000000
+      internalID: -1637603523374266672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 100
+        width: 36
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5036c8b03873ebd00800000000000000
+      internalID: 990290004042081029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 56
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae580efdd9becff0800000000000000
+      internalID: -13869385734660443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 113
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4901111f8ad24d0800000000000000
+      internalID: -3157682010389965570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 12
+        width: 474
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e46464c0f0d270c0800000000000000
+      internalID: -4579368138576730906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 123
+        width: 24
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f57387cb9c331e0800000000000000
+      internalID: -2219208380055593078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 108
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53d5f8ed8c2f12a0800000000000000
+      internalID: -6764639127276760225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 13
+        width: 26
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874dff64df9f94c30800000000000000
+      internalID: 4344278181788767352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 108
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f9b4e6e40376400800000000000000
+      internalID: 317275412168941402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 107
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c963e8d1f717eff20800000000000000
+      internalID: 3458326354637764252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 13
+        width: 28
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b59d5df4781204e0800000000000000
+      internalID: -2017022792362519120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 107
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ccf9cf99abd1000800000000000000
+      internalID: 8367944855702568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 105
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584f78a0711532f70800000000000000
+      internalID: 9161255226404500613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 13
+        width: 33
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0104347cabca0a070800000000000000
+      internalID: 8115676446728601616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 105
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51dae36a53b607d0800000000000000
+      internalID: -2952475304890019489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 13
+        width: 47
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7606f77919aefc6f0800000000000000
+      internalID: -662052709167308697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 104
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a657c1d226143eb30800000000000000
+      internalID: 4315364757870507370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 58
+        width: 24
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcd7a57ec30c22a0800000000000000
+      internalID: -6761024755317875461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 104
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538b4f02068469fc0800000000000000
+      internalID: -3488521283644901323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 103
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881db387cb6eb7250800000000000000
+      internalID: 5943597830390927752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 100
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7afa49a5d7f9aae0800000000000000
+      internalID: -1537425300729955717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 105
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7528f5c0bd169c0800000000000000
+      internalID: -3935623753156634643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 103
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3340c0242ca2830800000000000000
+      internalID: 4047260804071044054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 112
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1963f55aee41ddd00800000000000000
+      internalID: 998977707555370641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 108
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73eaf7aa18b2a0440800000000000000
+      internalID: 4902778980257476151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 94
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9c3aa95ea38c710800000000000000
+      internalID: 1713684416030820785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 93
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189a01fa2c0d2b0b0800000000000000
+      internalID: -5714275442600400511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 99
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb584a7fe6ba678d0800000000000000
+      internalID: -2848901221175753281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 72
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c488a09918a1620800000000000000
+      internalID: 2745649417142422648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 88
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a1f49d732ba25f0800000000000000
+      internalID: -780615632456574357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 80
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200ce95b8e5eb3310800000000000000
+      internalID: 1385954097988812802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 82
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74cacbff4ab820d0800000000000000
+      internalID: -3447300662062562182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 74
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d255cbc77be5dc0800000000000000
+      internalID: -3648276901759996655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894d4045ebf6e9230800000000000000
+      internalID: 3647475611460752536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 77
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2a237572b726630800000000000000
+      internalID: 3918830034662630104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 78
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecf912a99d5c8270800000000000000
+      internalID: 8254075131494268130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 66
+        width: 28
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae345327761000e0800000000000000
+      internalID: -2305818308264051028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 58
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7621ae757044e6750800000000000000
+      internalID: 6300047727068320359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 55
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1de1276e2001710800000000000000
+      internalID: 1661831451280069027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 66
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3dc28080b612540800000000000000
+      internalID: 4981380345089545122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 64
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528e80f07d6d29750800000000000000
+      internalID: 6310342247058040869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 63
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730539935fdc3c710800000000000000
+      internalID: 1712438736447557687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 54
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7f4f0f939e25c20800000000000000
+      internalID: 3193871520824096713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_63
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 50
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce4cc6df660709e0800000000000000
+      internalID: -1655347260620517696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 52
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0d39644b8f19af0800000000000000
+      internalID: -391258239442628390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 48
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175d27232d0e67890800000000000000
+      internalID: -7460528539298507407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 13
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bca0f74abaa12d50800000000000000
+      internalID: 6710832636806343860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_67
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 37
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41900f64797aa4f60800000000000000
+      internalID: 8019406354658625812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_68
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 46
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74e20e05b971e030800000000000000
+      internalID: 3522230202111550591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_69
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 42
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93681df5d242298e0800000000000000
+      internalID: -1688247133010819527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_70
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 13
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5cc366afb3b6810800000000000000
+      internalID: 1759566026061432315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_71
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 23
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7624dadac64112330800000000000000
+      internalID: 3684248427168612967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 33
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961ca21b5e245e3d0800000000000000
+      internalID: -3178060407752703639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_73
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 31
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1dd9ae0063efc30800000000000000
+      internalID: 4395009663924294107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_74
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 22
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547e823e29d85ba00800000000000000
+      internalID: 771678573179758405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_75
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 29
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7251d220ce7c2cd90800000000000000
+      internalID: -7078875847810280153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_76
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 30
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2552a56c808695cd0800000000000000
+      internalID: -2568907725541333678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_77
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd409a5e5da665b0800000000000000
+      internalID: -5375418484462170695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_78
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 15
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4186f5fe7fb5e100800000000000000
+      internalID: 136725915718025546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_79
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 13
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e55decc517ad2770800000000000000
+      internalID: 8587703776539661800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_golden_destruction-Sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 15
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcad052ef3b307fe0800000000000000
+      internalID: -1193388755687253301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crystal Light Tower_golden_destruction-Sheet_0: -2496270911732556046
+      Crystal Light Tower_golden_destruction-Sheet_1: 2486666123768821980
+      Crystal Light Tower_golden_destruction-Sheet_10: -8279504539902157565
+      Crystal Light Tower_golden_destruction-Sheet_11: 7144964504120902606
+      Crystal Light Tower_golden_destruction-Sheet_12: 8467240112934191560
+      Crystal Light Tower_golden_destruction-Sheet_13: 294227417555525817
+      Crystal Light Tower_golden_destruction-Sheet_14: 6156192803504720590
+      Crystal Light Tower_golden_destruction-Sheet_15: 1113451846144130856
+      Crystal Light Tower_golden_destruction-Sheet_16: -6079716537245062332
+      Crystal Light Tower_golden_destruction-Sheet_17: 8692788088500167221
+      Crystal Light Tower_golden_destruction-Sheet_18: -2280293618413681097
+      Crystal Light Tower_golden_destruction-Sheet_19: 8092713482896552941
+      Crystal Light Tower_golden_destruction-Sheet_2: -6625326860412296882
+      Crystal Light Tower_golden_destruction-Sheet_20: -1637603523374266672
+      Crystal Light Tower_golden_destruction-Sheet_21: 990290004042081029
+      Crystal Light Tower_golden_destruction-Sheet_22: -13869385734660443
+      Crystal Light Tower_golden_destruction-Sheet_23: -3157682010389965570
+      Crystal Light Tower_golden_destruction-Sheet_24: -4579368138576730906
+      Crystal Light Tower_golden_destruction-Sheet_25: -2219208380055593078
+      Crystal Light Tower_golden_destruction-Sheet_26: -6764639127276760225
+      Crystal Light Tower_golden_destruction-Sheet_27: 4344278181788767352
+      Crystal Light Tower_golden_destruction-Sheet_28: 317275412168941402
+      Crystal Light Tower_golden_destruction-Sheet_29: 3458326354637764252
+      Crystal Light Tower_golden_destruction-Sheet_3: -7404754031089755214
+      Crystal Light Tower_golden_destruction-Sheet_30: -2017022792362519120
+      Crystal Light Tower_golden_destruction-Sheet_31: 8367944855702568
+      Crystal Light Tower_golden_destruction-Sheet_32: 9161255226404500613
+      Crystal Light Tower_golden_destruction-Sheet_33: 8115676446728601616
+      Crystal Light Tower_golden_destruction-Sheet_34: -2952475304890019489
+      Crystal Light Tower_golden_destruction-Sheet_35: -662052709167308697
+      Crystal Light Tower_golden_destruction-Sheet_36: 4315364757870507370
+      Crystal Light Tower_golden_destruction-Sheet_37: -6761024755317875461
+      Crystal Light Tower_golden_destruction-Sheet_38: -3488521283644901323
+      Crystal Light Tower_golden_destruction-Sheet_39: 5943597830390927752
+      Crystal Light Tower_golden_destruction-Sheet_4: -3729244680813282972
+      Crystal Light Tower_golden_destruction-Sheet_40: -1537425300729955717
+      Crystal Light Tower_golden_destruction-Sheet_41: -3935623753156634643
+      Crystal Light Tower_golden_destruction-Sheet_42: 4047260804071044054
+      Crystal Light Tower_golden_destruction-Sheet_43: 998977707555370641
+      Crystal Light Tower_golden_destruction-Sheet_44: 4902778980257476151
+      Crystal Light Tower_golden_destruction-Sheet_45: 1713684416030820785
+      Crystal Light Tower_golden_destruction-Sheet_46: -5714275442600400511
+      Crystal Light Tower_golden_destruction-Sheet_47: -2848901221175753281
+      Crystal Light Tower_golden_destruction-Sheet_48: 2745649417142422648
+      Crystal Light Tower_golden_destruction-Sheet_49: -780615632456574357
+      Crystal Light Tower_golden_destruction-Sheet_5: -7723467246792286527
+      Crystal Light Tower_golden_destruction-Sheet_50: 1385954097988812802
+      Crystal Light Tower_golden_destruction-Sheet_51: -3447300662062562182
+      Crystal Light Tower_golden_destruction-Sheet_52: -3648276901759996655
+      Crystal Light Tower_golden_destruction-Sheet_53: 3647475611460752536
+      Crystal Light Tower_golden_destruction-Sheet_54: 3918830034662630104
+      Crystal Light Tower_golden_destruction-Sheet_55: 8254075131494268130
+      Crystal Light Tower_golden_destruction-Sheet_56: -2305818308264051028
+      Crystal Light Tower_golden_destruction-Sheet_57: 6300047727068320359
+      Crystal Light Tower_golden_destruction-Sheet_58: 1661831451280069027
+      Crystal Light Tower_golden_destruction-Sheet_59: 4981380345089545122
+      Crystal Light Tower_golden_destruction-Sheet_6: -5029334113393215891
+      Crystal Light Tower_golden_destruction-Sheet_60: 6310342247058040869
+      Crystal Light Tower_golden_destruction-Sheet_61: 1712438736447557687
+      Crystal Light Tower_golden_destruction-Sheet_62: 3193871520824096713
+      Crystal Light Tower_golden_destruction-Sheet_63: -1655347260620517696
+      Crystal Light Tower_golden_destruction-Sheet_64: -391258239442628390
+      Crystal Light Tower_golden_destruction-Sheet_65: -7460528539298507407
+      Crystal Light Tower_golden_destruction-Sheet_66: 6710832636806343860
+      Crystal Light Tower_golden_destruction-Sheet_67: 8019406354658625812
+      Crystal Light Tower_golden_destruction-Sheet_68: 3522230202111550591
+      Crystal Light Tower_golden_destruction-Sheet_69: -1688247133010819527
+      Crystal Light Tower_golden_destruction-Sheet_7: -3042201733412280456
+      Crystal Light Tower_golden_destruction-Sheet_70: 1759566026061432315
+      Crystal Light Tower_golden_destruction-Sheet_71: 3684248427168612967
+      Crystal Light Tower_golden_destruction-Sheet_72: -3178060407752703639
+      Crystal Light Tower_golden_destruction-Sheet_73: 4395009663924294107
+      Crystal Light Tower_golden_destruction-Sheet_74: 771678573179758405
+      Crystal Light Tower_golden_destruction-Sheet_75: -7078875847810280153
+      Crystal Light Tower_golden_destruction-Sheet_76: -2568907725541333678
+      Crystal Light Tower_golden_destruction-Sheet_77: -5375418484462170695
+      Crystal Light Tower_golden_destruction-Sheet_78: 136725915718025546
+      Crystal Light Tower_golden_destruction-Sheet_79: 8587703776539661800
+      Crystal Light Tower_golden_destruction-Sheet_8: -6011876540972694388
+      Crystal Light Tower_golden_destruction-Sheet_80: -1193388755687253301
+      Crystal Light Tower_golden_destruction-Sheet_9: 765094065952834092
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

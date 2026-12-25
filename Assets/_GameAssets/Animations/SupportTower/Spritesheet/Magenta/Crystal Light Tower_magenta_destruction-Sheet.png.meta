@@ -1,0 +1,2236 @@
+fileFormatVersion: 2
+guid: 2bac4502725fa324d8f82611c33416d2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7823956183174815990
+    second: Crystal Light Tower_magenta_destruction-Sheet_0
+  - first:
+      213: -5096836873958879924
+    second: Crystal Light Tower_magenta_destruction-Sheet_1
+  - first:
+      213: -4436180052193369569
+    second: Crystal Light Tower_magenta_destruction-Sheet_2
+  - first:
+      213: -2434791685256421322
+    second: Crystal Light Tower_magenta_destruction-Sheet_3
+  - first:
+      213: 502688783578990764
+    second: Crystal Light Tower_magenta_destruction-Sheet_4
+  - first:
+      213: 6117896340820123341
+    second: Crystal Light Tower_magenta_destruction-Sheet_5
+  - first:
+      213: 2223818661809760101
+    second: Crystal Light Tower_magenta_destruction-Sheet_6
+  - first:
+      213: -538961970524469207
+    second: Crystal Light Tower_magenta_destruction-Sheet_7
+  - first:
+      213: -5140114181961879608
+    second: Crystal Light Tower_magenta_destruction-Sheet_8
+  - first:
+      213: 3063199426429653542
+    second: Crystal Light Tower_magenta_destruction-Sheet_9
+  - first:
+      213: 8959094857519411022
+    second: Crystal Light Tower_magenta_destruction-Sheet_10
+  - first:
+      213: 1986547803298827338
+    second: Crystal Light Tower_magenta_destruction-Sheet_11
+  - first:
+      213: -2384699680426295142
+    second: Crystal Light Tower_magenta_destruction-Sheet_12
+  - first:
+      213: 8272428843635488563
+    second: Crystal Light Tower_magenta_destruction-Sheet_13
+  - first:
+      213: 5919870947213540451
+    second: Crystal Light Tower_magenta_destruction-Sheet_14
+  - first:
+      213: -8320738868892801002
+    second: Crystal Light Tower_magenta_destruction-Sheet_15
+  - first:
+      213: -15576698384601523
+    second: Crystal Light Tower_magenta_destruction-Sheet_16
+  - first:
+      213: -8216275358230225651
+    second: Crystal Light Tower_magenta_destruction-Sheet_17
+  - first:
+      213: -8347959838665305101
+    second: Crystal Light Tower_magenta_destruction-Sheet_18
+  - first:
+      213: 7768104910878495490
+    second: Crystal Light Tower_magenta_destruction-Sheet_19
+  - first:
+      213: 5108774898010344735
+    second: Crystal Light Tower_magenta_destruction-Sheet_20
+  - first:
+      213: -7900820707240461068
+    second: Crystal Light Tower_magenta_destruction-Sheet_21
+  - first:
+      213: -3802199086320387426
+    second: Crystal Light Tower_magenta_destruction-Sheet_22
+  - first:
+      213: 4739374939069324950
+    second: Crystal Light Tower_magenta_destruction-Sheet_23
+  - first:
+      213: 4843547924718095079
+    second: Crystal Light Tower_magenta_destruction-Sheet_24
+  - first:
+      213: -5752871888896122041
+    second: Crystal Light Tower_magenta_destruction-Sheet_25
+  - first:
+      213: -4000269989363297972
+    second: Crystal Light Tower_magenta_destruction-Sheet_26
+  - first:
+      213: -5360175186630864912
+    second: Crystal Light Tower_magenta_destruction-Sheet_27
+  - first:
+      213: 1977498956088163924
+    second: Crystal Light Tower_magenta_destruction-Sheet_28
+  - first:
+      213: -3534849044225521905
+    second: Crystal Light Tower_magenta_destruction-Sheet_29
+  - first:
+      213: -5256419484999264371
+    second: Crystal Light Tower_magenta_destruction-Sheet_30
+  - first:
+      213: 4920774883282984670
+    second: Crystal Light Tower_magenta_destruction-Sheet_31
+  - first:
+      213: -1650417296761642331
+    second: Crystal Light Tower_magenta_destruction-Sheet_32
+  - first:
+      213: 5650473982467574436
+    second: Crystal Light Tower_magenta_destruction-Sheet_33
+  - first:
+      213: 4825370684213624522
+    second: Crystal Light Tower_magenta_destruction-Sheet_34
+  - first:
+      213: 4203009683109365178
+    second: Crystal Light Tower_magenta_destruction-Sheet_35
+  - first:
+      213: -5111542036011352582
+    second: Crystal Light Tower_magenta_destruction-Sheet_36
+  - first:
+      213: -3445509872014140009
+    second: Crystal Light Tower_magenta_destruction-Sheet_37
+  - first:
+      213: -4752805810005539391
+    second: Crystal Light Tower_magenta_destruction-Sheet_38
+  - first:
+      213: 1441232169372518258
+    second: Crystal Light Tower_magenta_destruction-Sheet_39
+  - first:
+      213: -2662734856991662464
+    second: Crystal Light Tower_magenta_destruction-Sheet_40
+  - first:
+      213: -5978543723307319281
+    second: Crystal Light Tower_magenta_destruction-Sheet_41
+  - first:
+      213: 4670675783516283610
+    second: Crystal Light Tower_magenta_destruction-Sheet_42
+  - first:
+      213: -1622943621931674435
+    second: Crystal Light Tower_magenta_destruction-Sheet_43
+  - first:
+      213: -6604121700300904442
+    second: Crystal Light Tower_magenta_destruction-Sheet_44
+  - first:
+      213: -3774254989400589296
+    second: Crystal Light Tower_magenta_destruction-Sheet_45
+  - first:
+      213: -1395067070347323133
+    second: Crystal Light Tower_magenta_destruction-Sheet_46
+  - first:
+      213: 7377942931192367584
+    second: Crystal Light Tower_magenta_destruction-Sheet_47
+  - first:
+      213: 111404775263293909
+    second: Crystal Light Tower_magenta_destruction-Sheet_48
+  - first:
+      213: -5418046946822399749
+    second: Crystal Light Tower_magenta_destruction-Sheet_49
+  - first:
+      213: 6803827919184700095
+    second: Crystal Light Tower_magenta_destruction-Sheet_50
+  - first:
+      213: -4697719191419219990
+    second: Crystal Light Tower_magenta_destruction-Sheet_51
+  - first:
+      213: -3752519000534975109
+    second: Crystal Light Tower_magenta_destruction-Sheet_52
+  - first:
+      213: 7836317424336017222
+    second: Crystal Light Tower_magenta_destruction-Sheet_53
+  - first:
+      213: -2983047648950313650
+    second: Crystal Light Tower_magenta_destruction-Sheet_54
+  - first:
+      213: 6159043584407693307
+    second: Crystal Light Tower_magenta_destruction-Sheet_55
+  - first:
+      213: 8003885066206049042
+    second: Crystal Light Tower_magenta_destruction-Sheet_56
+  - first:
+      213: -1785488851077221067
+    second: Crystal Light Tower_magenta_destruction-Sheet_57
+  - first:
+      213: 792163926792206117
+    second: Crystal Light Tower_magenta_destruction-Sheet_58
+  - first:
+      213: -5735693983296941557
+    second: Crystal Light Tower_magenta_destruction-Sheet_59
+  - first:
+      213: -5162752982836163521
+    second: Crystal Light Tower_magenta_destruction-Sheet_60
+  - first:
+      213: 4443477409344379739
+    second: Crystal Light Tower_magenta_destruction-Sheet_61
+  - first:
+      213: 8905981734901548908
+    second: Crystal Light Tower_magenta_destruction-Sheet_62
+  - first:
+      213: 1643053975777675190
+    second: Crystal Light Tower_magenta_destruction-Sheet_63
+  - first:
+      213: 7830506591935166931
+    second: Crystal Light Tower_magenta_destruction-Sheet_64
+  - first:
+      213: -5968160776379496953
+    second: Crystal Light Tower_magenta_destruction-Sheet_65
+  - first:
+      213: -6948868503175245621
+    second: Crystal Light Tower_magenta_destruction-Sheet_66
+  - first:
+      213: -929126242805261751
+    second: Crystal Light Tower_magenta_destruction-Sheet_67
+  - first:
+      213: 8863670199998401698
+    second: Crystal Light Tower_magenta_destruction-Sheet_68
+  - first:
+      213: -5002391910022623898
+    second: Crystal Light Tower_magenta_destruction-Sheet_69
+  - first:
+      213: 5760807883682259255
+    second: Crystal Light Tower_magenta_destruction-Sheet_70
+  - first:
+      213: 2107239735002778662
+    second: Crystal Light Tower_magenta_destruction-Sheet_71
+  - first:
+      213: 8981800651929485960
+    second: Crystal Light Tower_magenta_destruction-Sheet_72
+  - first:
+      213: -709317304015743485
+    second: Crystal Light Tower_magenta_destruction-Sheet_73
+  - first:
+      213: -3489593658032099408
+    second: Crystal Light Tower_magenta_destruction-Sheet_74
+  - first:
+      213: 2729344386690604629
+    second: Crystal Light Tower_magenta_destruction-Sheet_75
+  - first:
+      213: -2516677078107192294
+    second: Crystal Light Tower_magenta_destruction-Sheet_76
+  - first:
+      213: -4305332893366889567
+    second: Crystal Light Tower_magenta_destruction-Sheet_77
+  - first:
+      213: -8864638556137577828
+    second: Crystal Light Tower_magenta_destruction-Sheet_78
+  - first:
+      213: -8630349424484269990
+    second: Crystal Light Tower_magenta_destruction-Sheet_79
+  - first:
+      213: 1804897082540843447
+    second: Crystal Light Tower_magenta_destruction-Sheet_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 130
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fd4a3fd49bb6390800000000000000
+      internalID: -7823956183174815990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 120
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d81990ed56449b0800000000000000
+      internalID: -5096836873958879924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 131
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1227551fb58f62c0800000000000000
+      internalID: -4436180052193369569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 113
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6306732ccd1e53ed0800000000000000
+      internalID: -2434791685256421322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 131
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca88cc909c8e9f600800000000000000
+      internalID: 502688783578990764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 120
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcede37de4227e450800000000000000
+      internalID: 6117896340820123341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 133
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5672e066a479cde10800000000000000
+      internalID: 2223818661809760101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 112
+        width: 74
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928c17f71f83588f0800000000000000
+      internalID: -538961970524469207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 111
+        width: 74
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfe63f8265aaa8b0800000000000000
+      internalID: -5140114181961879608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 104
+        width: 74
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622158816aba28a20800000000000000
+      internalID: 3063199426429653542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 132
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f297b3e49155c70800000000000000
+      internalID: 8959094857519411022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 116
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c85f0b3b2a19b10800000000000000
+      internalID: 1986547803298827338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 127
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90043c7648d7eed0800000000000000
+      internalID: -2384699680426295142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 110
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337b69e34329dc270800000000000000
+      internalID: 8272428843635488563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 127
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c71dcf24b972250800000000000000
+      internalID: 5919870947213540451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 116
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618ebda751cc68c80800000000000000
+      internalID: -8320738868892801002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 125
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e230a4319a8cff0800000000000000
+      internalID: -15576698384601523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 116
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d54e7e71de9fd80800000000000000
+      internalID: -8216275358230225651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 115
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3902191c6162c80800000000000000
+      internalID: -8347959838665305101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 116
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20351ee524addcb60800000000000000
+      internalID: 7768104910878495490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 118
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1dc659c3b306e640800000000000000
+      internalID: 5108774898010344735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 100
+        width: 36
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcb1e65d65aa5290800000000000000
+      internalID: -7900820707240461068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 56
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9afe8e6310eb3bc0800000000000000
+      internalID: -3802199086320387426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 113
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e9d949564a5c140800000000000000
+      internalID: 4739374939069324950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 12
+        width: 474
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea0761ec2db73340800000000000000
+      internalID: 4843547924718095079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 123
+        width: 24
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74324004f71b920b0800000000000000
+      internalID: -5752871888896122041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 108
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41585693af2c78c0800000000000000
+      internalID: -4000269989363297972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 13
+        width: 26
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff01033115dc95b0800000000000000
+      internalID: -5360175186630864912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 108
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e3755c2dc717b10800000000000000
+      internalID: 1977498956088163924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 107
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f070f40d581b1fec0800000000000000
+      internalID: -3534849044225521905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 13
+        width: 28
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d875d2ef3527d07b0800000000000000
+      internalID: -5256419484999264371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 107
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede1fb95faa1a4440800000000000000
+      internalID: 4920774883282984670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 105
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2ac5f763a8819e0800000000000000
+      internalID: -1650417296761642331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 13
+        width: 33
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa019946248a6e40800000000000000
+      internalID: 5650473982467574436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 105
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acef226421927f240800000000000000
+      internalID: 4825370684213624522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 13
+        width: 47
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5c24dc907145a30800000000000000
+      internalID: 4203009683109365178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 104
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdf011b9972019b0800000000000000
+      internalID: -5111542036011352582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 58
+        width: 24
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dde78c6071f20d0800000000000000
+      internalID: -3445509872014140009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 104
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c505381c44aa0eb0800000000000000
+      internalID: -4752805810005539391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 103
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2778056a509400410800000000000000
+      internalID: 1441232169372518258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 100
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e16fd51c01c0bd0800000000000000
+      internalID: -2662734856991662464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 105
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00402ac822f70da0800000000000000
+      internalID: -5978543723307319281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 103
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2e189f0e291d040800000000000000
+      internalID: 4670675783516283610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 112
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4d644ef552a79e0800000000000000
+      internalID: -1622943621931674435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 108
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608ad10cd427954a0800000000000000
+      internalID: -6604121700300904442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 94
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c380185172f9bc0800000000000000
+      internalID: -3774254989400589296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 93
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3095a1214e9b3ace0800000000000000
+      internalID: -1395067070347323133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 99
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e943d28108b36660800000000000000
+      internalID: 7377942931192367584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 72
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1d9d78d0acb8100800000000000000
+      internalID: 111404775263293909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 88
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8d246020b3fc4b0800000000000000
+      internalID: -5418046946822399749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 80
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2a3ebb17d0c6e50800000000000000
+      internalID: 6803827919184700095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 82
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef0ce4f8495eceb0800000000000000
+      internalID: -4697719191419219990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 74
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d7538c9df5cebc0800000000000000
+      internalID: -3752519000534975109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64790c8cd2130cc60800000000000000
+      internalID: 7836317424336017222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 77
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d9048d7f51a96d0800000000000000
+      internalID: -2983047648950313650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 78
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7e4cc0281597550800000000000000
+      internalID: 6159043584407693307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 66
+        width: 28
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213f342bf03831f60800000000000000
+      internalID: 8003885066206049042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 58
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5353f11995ba837e0800000000000000
+      internalID: -1785488851077221067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 55
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527f354f4e45efa00800000000000000
+      internalID: 792163926792206117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 66
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b029d3116b8b660b0800000000000000
+      internalID: -5735693983296941557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 64
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c46faf3873a58b0800000000000000
+      internalID: -5162752982836163521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 63
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bd17749276aad30800000000000000
+      internalID: 4443477409344379739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 54
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c678ce4b337689b70800000000000000
+      internalID: 8905981734901548908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_63
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 50
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7850db2ec4dc610800000000000000
+      internalID: 1643053975777675190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 52
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d976afe14c8bac60800000000000000
+      internalID: 7830506591935166931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 48
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7060b710565dc2da0800000000000000
+      internalID: -5968160776379496953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 13
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0d65db9e8a09f90800000000000000
+      internalID: -6948868503175245621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_67
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 37
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a591ada941b13f0800000000000000
+      internalID: -929126242805261751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_68
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 46
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2acce1dc515120b70800000000000000
+      internalID: 8863670199998401698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_69
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 42
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d40d7cf0fe39ab0800000000000000
+      internalID: -5002391910022623898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_70
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 13
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731a6268f3082ff40800000000000000
+      internalID: 5760807883682259255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_71
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 23
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ccd65df5b6e3d10800000000000000
+      internalID: 2107239735002778662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 33
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88201a5fa14c5ac70800000000000000
+      internalID: 8981800651929485960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_73
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 31
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3069a1d8baff726f0800000000000000
+      internalID: -709317304015743485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_74
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 22
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf6a828e09729fc0800000000000000
+      internalID: -3489593658032099408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_75
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 29
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e566e424490e520800000000000000
+      internalID: 2729344386690604629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_76
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 30
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a148d090887f21dd0800000000000000
+      internalID: -2516677078107192294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_77
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 19
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3df0b4b826044c0800000000000000
+      internalID: -4305332893366889567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_78
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 15
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c922037333a7af480800000000000000
+      internalID: -8864638556137577828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_79
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 13
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a504e1a8ce6da3880800000000000000
+      internalID: -8630349424484269990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_magenta_destruction-Sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 15
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b16cf475584c0910800000000000000
+      internalID: 1804897082540843447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crystal Light Tower_magenta_destruction-Sheet_0: -7823956183174815990
+      Crystal Light Tower_magenta_destruction-Sheet_1: -5096836873958879924
+      Crystal Light Tower_magenta_destruction-Sheet_10: 8959094857519411022
+      Crystal Light Tower_magenta_destruction-Sheet_11: 1986547803298827338
+      Crystal Light Tower_magenta_destruction-Sheet_12: -2384699680426295142
+      Crystal Light Tower_magenta_destruction-Sheet_13: 8272428843635488563
+      Crystal Light Tower_magenta_destruction-Sheet_14: 5919870947213540451
+      Crystal Light Tower_magenta_destruction-Sheet_15: -8320738868892801002
+      Crystal Light Tower_magenta_destruction-Sheet_16: -15576698384601523
+      Crystal Light Tower_magenta_destruction-Sheet_17: -8216275358230225651
+      Crystal Light Tower_magenta_destruction-Sheet_18: -8347959838665305101
+      Crystal Light Tower_magenta_destruction-Sheet_19: 7768104910878495490
+      Crystal Light Tower_magenta_destruction-Sheet_2: -4436180052193369569
+      Crystal Light Tower_magenta_destruction-Sheet_20: 5108774898010344735
+      Crystal Light Tower_magenta_destruction-Sheet_21: -7900820707240461068
+      Crystal Light Tower_magenta_destruction-Sheet_22: -3802199086320387426
+      Crystal Light Tower_magenta_destruction-Sheet_23: 4739374939069324950
+      Crystal Light Tower_magenta_destruction-Sheet_24: 4843547924718095079
+      Crystal Light Tower_magenta_destruction-Sheet_25: -5752871888896122041
+      Crystal Light Tower_magenta_destruction-Sheet_26: -4000269989363297972
+      Crystal Light Tower_magenta_destruction-Sheet_27: -5360175186630864912
+      Crystal Light Tower_magenta_destruction-Sheet_28: 1977498956088163924
+      Crystal Light Tower_magenta_destruction-Sheet_29: -3534849044225521905
+      Crystal Light Tower_magenta_destruction-Sheet_3: -2434791685256421322
+      Crystal Light Tower_magenta_destruction-Sheet_30: -5256419484999264371
+      Crystal Light Tower_magenta_destruction-Sheet_31: 4920774883282984670
+      Crystal Light Tower_magenta_destruction-Sheet_32: -1650417296761642331
+      Crystal Light Tower_magenta_destruction-Sheet_33: 5650473982467574436
+      Crystal Light Tower_magenta_destruction-Sheet_34: 4825370684213624522
+      Crystal Light Tower_magenta_destruction-Sheet_35: 4203009683109365178
+      Crystal Light Tower_magenta_destruction-Sheet_36: -5111542036011352582
+      Crystal Light Tower_magenta_destruction-Sheet_37: -3445509872014140009
+      Crystal Light Tower_magenta_destruction-Sheet_38: -4752805810005539391
+      Crystal Light Tower_magenta_destruction-Sheet_39: 1441232169372518258
+      Crystal Light Tower_magenta_destruction-Sheet_4: 502688783578990764
+      Crystal Light Tower_magenta_destruction-Sheet_40: -2662734856991662464
+      Crystal Light Tower_magenta_destruction-Sheet_41: -5978543723307319281
+      Crystal Light Tower_magenta_destruction-Sheet_42: 4670675783516283610
+      Crystal Light Tower_magenta_destruction-Sheet_43: -1622943621931674435
+      Crystal Light Tower_magenta_destruction-Sheet_44: -6604121700300904442
+      Crystal Light Tower_magenta_destruction-Sheet_45: -3774254989400589296
+      Crystal Light Tower_magenta_destruction-Sheet_46: -1395067070347323133
+      Crystal Light Tower_magenta_destruction-Sheet_47: 7377942931192367584
+      Crystal Light Tower_magenta_destruction-Sheet_48: 111404775263293909
+      Crystal Light Tower_magenta_destruction-Sheet_49: -5418046946822399749
+      Crystal Light Tower_magenta_destruction-Sheet_5: 6117896340820123341
+      Crystal Light Tower_magenta_destruction-Sheet_50: 6803827919184700095
+      Crystal Light Tower_magenta_destruction-Sheet_51: -4697719191419219990
+      Crystal Light Tower_magenta_destruction-Sheet_52: -3752519000534975109
+      Crystal Light Tower_magenta_destruction-Sheet_53: 7836317424336017222
+      Crystal Light Tower_magenta_destruction-Sheet_54: -2983047648950313650
+      Crystal Light Tower_magenta_destruction-Sheet_55: 6159043584407693307
+      Crystal Light Tower_magenta_destruction-Sheet_56: 8003885066206049042
+      Crystal Light Tower_magenta_destruction-Sheet_57: -1785488851077221067
+      Crystal Light Tower_magenta_destruction-Sheet_58: 792163926792206117
+      Crystal Light Tower_magenta_destruction-Sheet_59: -5735693983296941557
+      Crystal Light Tower_magenta_destruction-Sheet_6: 2223818661809760101
+      Crystal Light Tower_magenta_destruction-Sheet_60: -5162752982836163521
+      Crystal Light Tower_magenta_destruction-Sheet_61: 4443477409344379739
+      Crystal Light Tower_magenta_destruction-Sheet_62: 8905981734901548908
+      Crystal Light Tower_magenta_destruction-Sheet_63: 1643053975777675190
+      Crystal Light Tower_magenta_destruction-Sheet_64: 7830506591935166931
+      Crystal Light Tower_magenta_destruction-Sheet_65: -5968160776379496953
+      Crystal Light Tower_magenta_destruction-Sheet_66: -6948868503175245621
+      Crystal Light Tower_magenta_destruction-Sheet_67: -929126242805261751
+      Crystal Light Tower_magenta_destruction-Sheet_68: 8863670199998401698
+      Crystal Light Tower_magenta_destruction-Sheet_69: -5002391910022623898
+      Crystal Light Tower_magenta_destruction-Sheet_7: -538961970524469207
+      Crystal Light Tower_magenta_destruction-Sheet_70: 5760807883682259255
+      Crystal Light Tower_magenta_destruction-Sheet_71: 2107239735002778662
+      Crystal Light Tower_magenta_destruction-Sheet_72: 8981800651929485960
+      Crystal Light Tower_magenta_destruction-Sheet_73: -709317304015743485
+      Crystal Light Tower_magenta_destruction-Sheet_74: -3489593658032099408
+      Crystal Light Tower_magenta_destruction-Sheet_75: 2729344386690604629
+      Crystal Light Tower_magenta_destruction-Sheet_76: -2516677078107192294
+      Crystal Light Tower_magenta_destruction-Sheet_77: -4305332893366889567
+      Crystal Light Tower_magenta_destruction-Sheet_78: -8864638556137577828
+      Crystal Light Tower_magenta_destruction-Sheet_79: -8630349424484269990
+      Crystal Light Tower_magenta_destruction-Sheet_8: -5140114181961879608
+      Crystal Light Tower_magenta_destruction-Sheet_80: 1804897082540843447
+      Crystal Light Tower_magenta_destruction-Sheet_9: 3063199426429653542
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

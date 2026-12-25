@@ -38,6 +38,7 @@ public class HealthComponent : MonoBehaviour
     }
     public void UpdateHealthUI()
     {
+        if (healthBarUI == null) return; 
         HPBar.fillAmount = health / maxHealth;
         DelayedHPBar.fillAmount = delayedHealth / maxHealth;
         HPText.text = ((int)targetHealth).ToString();
@@ -47,5 +48,13 @@ public class HealthComponent : MonoBehaviour
         targetHealth += add;
         targetHealth = Mathf.Clamp(targetHealth, 0, maxHealth);
         StartCoroutine(SetHealth());
+    }
+    public void Regenerate(float amount)
+    {
+        float next = Mathf.Min(targetHealth + amount, maxHealth);
+
+        targetHealth = next;
+        health = next;
+        delayedHealth = next;
     }
 }

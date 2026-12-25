@@ -1,0 +1,2730 @@
+fileFormatVersion: 2
+guid: 311783d8cf093b74dbe34983235a9a5f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1244994972842630729
+    second: Crystal Light Tower_blue_idle-Sheet_0
+  - first:
+      213: -295630426756739120
+    second: Crystal Light Tower_blue_idle-Sheet_1
+  - first:
+      213: 8021836478018873229
+    second: Crystal Light Tower_blue_idle-Sheet_2
+  - first:
+      213: 1637981643572613312
+    second: Crystal Light Tower_blue_idle-Sheet_3
+  - first:
+      213: -3225615842330065937
+    second: Crystal Light Tower_blue_idle-Sheet_4
+  - first:
+      213: -4141388194610982803
+    second: Crystal Light Tower_blue_idle-Sheet_5
+  - first:
+      213: -8131467199969204535
+    second: Crystal Light Tower_blue_idle-Sheet_6
+  - first:
+      213: -5094478762939310736
+    second: Crystal Light Tower_blue_idle-Sheet_7
+  - first:
+      213: -3990457788759199047
+    second: Crystal Light Tower_blue_idle-Sheet_8
+  - first:
+      213: 5320369052022153683
+    second: Crystal Light Tower_blue_idle-Sheet_9
+  - first:
+      213: 7365146406042390680
+    second: Crystal Light Tower_blue_idle-Sheet_10
+  - first:
+      213: 8222213262204856849
+    second: Crystal Light Tower_blue_idle-Sheet_11
+  - first:
+      213: -1127002756988772210
+    second: Crystal Light Tower_blue_idle-Sheet_12
+  - first:
+      213: -8791616550007392348
+    second: Crystal Light Tower_blue_idle-Sheet_13
+  - first:
+      213: 1215218660404441897
+    second: Crystal Light Tower_blue_idle-Sheet_14
+  - first:
+      213: -5331461904624542190
+    second: Crystal Light Tower_blue_idle-Sheet_15
+  - first:
+      213: 969344764890313382
+    second: Crystal Light Tower_blue_idle-Sheet_16
+  - first:
+      213: 1555236429032616311
+    second: Crystal Light Tower_blue_idle-Sheet_17
+  - first:
+      213: -7155781533213266187
+    second: Crystal Light Tower_blue_idle-Sheet_18
+  - first:
+      213: 5612773786382247344
+    second: Crystal Light Tower_blue_idle-Sheet_19
+  - first:
+      213: 8314406158620303581
+    second: Crystal Light Tower_blue_idle-Sheet_20
+  - first:
+      213: -8361315459471899986
+    second: Crystal Light Tower_blue_idle-Sheet_21
+  - first:
+      213: 21525128235950969
+    second: Crystal Light Tower_blue_idle-Sheet_22
+  - first:
+      213: -5565734954521035700
+    second: Crystal Light Tower_blue_idle-Sheet_23
+  - first:
+      213: 453334779238199005
+    second: Crystal Light Tower_blue_idle-Sheet_24
+  - first:
+      213: 6713374910707215062
+    second: Crystal Light Tower_blue_idle-Sheet_25
+  - first:
+      213: 2484867662869729920
+    second: Crystal Light Tower_blue_idle-Sheet_26
+  - first:
+      213: 7345572290101873194
+    second: Crystal Light Tower_blue_idle-Sheet_27
+  - first:
+      213: -9220556777112510332
+    second: Crystal Light Tower_blue_idle-Sheet_28
+  - first:
+      213: 1629600600511081663
+    second: Crystal Light Tower_blue_idle-Sheet_29
+  - first:
+      213: 7408202560797468437
+    second: Crystal Light Tower_blue_idle-Sheet_30
+  - first:
+      213: -7238901016527697728
+    second: Crystal Light Tower_blue_idle-Sheet_31
+  - first:
+      213: 1227782410608812389
+    second: Crystal Light Tower_blue_idle-Sheet_32
+  - first:
+      213: 4396173436300974562
+    second: Crystal Light Tower_blue_idle-Sheet_33
+  - first:
+      213: -3885775138965954212
+    second: Crystal Light Tower_blue_idle-Sheet_34
+  - first:
+      213: 5945134532722087690
+    second: Crystal Light Tower_blue_idle-Sheet_35
+  - first:
+      213: -1619493247098767433
+    second: Crystal Light Tower_blue_idle-Sheet_36
+  - first:
+      213: -1509229735297007281
+    second: Crystal Light Tower_blue_idle-Sheet_37
+  - first:
+      213: -2737625289425689598
+    second: Crystal Light Tower_blue_idle-Sheet_38
+  - first:
+      213: -6713457753176851042
+    second: Crystal Light Tower_blue_idle-Sheet_39
+  - first:
+      213: 5062031422549099658
+    second: Crystal Light Tower_blue_idle-Sheet_40
+  - first:
+      213: 3602220989535707189
+    second: Crystal Light Tower_blue_idle-Sheet_41
+  - first:
+      213: -1292853837443058079
+    second: Crystal Light Tower_blue_idle-Sheet_42
+  - first:
+      213: 6493758352752809726
+    second: Crystal Light Tower_blue_idle-Sheet_43
+  - first:
+      213: -5384290843948932209
+    second: Crystal Light Tower_blue_idle-Sheet_44
+  - first:
+      213: -1420790391797797399
+    second: Crystal Light Tower_blue_idle-Sheet_45
+  - first:
+      213: -7078417484042824913
+    second: Crystal Light Tower_blue_idle-Sheet_46
+  - first:
+      213: -7424091880843640412
+    second: Crystal Light Tower_blue_idle-Sheet_47
+  - first:
+      213: -4588924369484333029
+    second: Crystal Light Tower_blue_idle-Sheet_48
+  - first:
+      213: 4065028251589380757
+    second: Crystal Light Tower_blue_idle-Sheet_49
+  - first:
+      213: -986888788008409899
+    second: Crystal Light Tower_blue_idle-Sheet_50
+  - first:
+      213: -8316000637947364773
+    second: Crystal Light Tower_blue_idle-Sheet_51
+  - first:
+      213: -6290555213272577894
+    second: Crystal Light Tower_blue_idle-Sheet_52
+  - first:
+      213: 4860463987421687446
+    second: Crystal Light Tower_blue_idle-Sheet_53
+  - first:
+      213: 5952563753527708106
+    second: Crystal Light Tower_blue_idle-Sheet_54
+  - first:
+      213: -3152552614911275950
+    second: Crystal Light Tower_blue_idle-Sheet_55
+  - first:
+      213: 1760951379894239378
+    second: Crystal Light Tower_blue_idle-Sheet_56
+  - first:
+      213: -3084295018668310106
+    second: Crystal Light Tower_blue_idle-Sheet_57
+  - first:
+      213: 1709825950068657065
+    second: Crystal Light Tower_blue_idle-Sheet_58
+  - first:
+      213: 629459793362862920
+    second: Crystal Light Tower_blue_idle-Sheet_59
+  - first:
+      213: 1990091136429108661
+    second: Crystal Light Tower_blue_idle-Sheet_60
+  - first:
+      213: 5363767109980120926
+    second: Crystal Light Tower_blue_idle-Sheet_61
+  - first:
+      213: 637828527283715992
+    second: Crystal Light Tower_blue_idle-Sheet_62
+  - first:
+      213: -4658543469615210741
+    second: Crystal Light Tower_blue_idle-Sheet_63
+  - first:
+      213: -8244534135981852333
+    second: Crystal Light Tower_blue_idle-Sheet_64
+  - first:
+      213: -8513934568172011578
+    second: Crystal Light Tower_blue_idle-Sheet_65
+  - first:
+      213: -1542476089768958283
+    second: Crystal Light Tower_blue_idle-Sheet_66
+  - first:
+      213: 6371897328169600927
+    second: Crystal Light Tower_blue_idle-Sheet_67
+  - first:
+      213: -4408651615596185277
+    second: Crystal Light Tower_blue_idle-Sheet_68
+  - first:
+      213: -7870049011822795110
+    second: Crystal Light Tower_blue_idle-Sheet_69
+  - first:
+      213: 7656884482203698672
+    second: Crystal Light Tower_blue_idle-Sheet_70
+  - first:
+      213: 2690188144452110496
+    second: Crystal Light Tower_blue_idle-Sheet_71
+  - first:
+      213: 2787823230334620632
+    second: Crystal Light Tower_blue_idle-Sheet_72
+  - first:
+      213: 4184395807683419384
+    second: Crystal Light Tower_blue_idle-Sheet_73
+  - first:
+      213: -2998920266349678587
+    second: Crystal Light Tower_blue_idle-Sheet_74
+  - first:
+      213: -1749614730369069792
+    second: Crystal Light Tower_blue_idle-Sheet_75
+  - first:
+      213: 6619933801837007682
+    second: Crystal Light Tower_blue_idle-Sheet_76
+  - first:
+      213: 328085339843357773
+    second: Crystal Light Tower_blue_idle-Sheet_77
+  - first:
+      213: 4965610598652861170
+    second: Crystal Light Tower_blue_idle-Sheet_78
+  - first:
+      213: -6073154202675262762
+    second: Crystal Light Tower_blue_idle-Sheet_79
+  - first:
+      213: 5634117972088022933
+    second: Crystal Light Tower_blue_idle-Sheet_80
+  - first:
+      213: 4415823313146596625
+    second: Crystal Light Tower_blue_idle-Sheet_81
+  - first:
+      213: -6286017251773950224
+    second: Crystal Light Tower_blue_idle-Sheet_82
+  - first:
+      213: -6965050400982626697
+    second: Crystal Light Tower_blue_idle-Sheet_83
+  - first:
+      213: -6535388304801232436
+    second: Crystal Light Tower_blue_idle-Sheet_84
+  - first:
+      213: 7477846087818122035
+    second: Crystal Light Tower_blue_idle-Sheet_85
+  - first:
+      213: 6550011798619722468
+    second: Crystal Light Tower_blue_idle-Sheet_86
+  - first:
+      213: 196961257518407745
+    second: Crystal Light Tower_blue_idle-Sheet_87
+  - first:
+      213: -5040061844561364931
+    second: Crystal Light Tower_blue_idle-Sheet_88
+  - first:
+      213: -6195433496956693312
+    second: Crystal Light Tower_blue_idle-Sheet_89
+  - first:
+      213: -8073722656136417575
+    second: Crystal Light Tower_blue_idle-Sheet_90
+  - first:
+      213: 5947822009384579540
+    second: Crystal Light Tower_blue_idle-Sheet_91
+  - first:
+      213: 7462253269172970039
+    second: Crystal Light Tower_blue_idle-Sheet_92
+  - first:
+      213: 1572281769913209433
+    second: Crystal Light Tower_blue_idle-Sheet_93
+  - first:
+      213: 5947168587118370000
+    second: Crystal Light Tower_blue_idle-Sheet_94
+  - first:
+      213: 3224591529599984649
+    second: Crystal Light Tower_blue_idle-Sheet_95
+  - first:
+      213: -8719415594832859429
+    second: Crystal Light Tower_blue_idle-Sheet_96
+  - first:
+      213: -3644879358609863866
+    second: Crystal Light Tower_blue_idle-Sheet_97
+  - first:
+      213: 5670937612499916838
+    second: Crystal Light Tower_blue_idle-Sheet_98
+  - first:
+      213: -2690787259459617447
+    second: Crystal Light Tower_blue_idle-Sheet_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 322
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e9e6fd45c174110800000000000000
+      internalID: 1244994972842630729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 323
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df0e5471b5b5ebf0800000000000000
+      internalID: -295630426756739120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 305
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87e59676c9435f60800000000000000
+      internalID: 8021836478018873229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 323
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c091cd50a74bb610800000000000000
+      internalID: 1637981643572613312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 325
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe34b004b7f4c33d0800000000000000
+      internalID: -3225615842330065937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 311
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6057370165d686c0800000000000000
+      internalID: -4141388194610982803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 304
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6681bf9a9372f80800000000000000
+      internalID: -8131467199969204535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 322
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d1b3b8e86cc49b0800000000000000
+      internalID: -5094478762939310736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 311
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b231d198cb0f98c0800000000000000
+      internalID: -3990457788759199047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 325
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d123cbd67fb5d940800000000000000
+      internalID: 5320369052022153683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 320
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890d6e252a1463660800000000000000
+      internalID: 7365146406042390680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 303
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ae939166b2b1270800000000000000
+      internalID: 8222213262204856849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 320
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e806cc0b6f41c50f0800000000000000
+      internalID: -1127002756988772210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 322
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a73d57e357edf580800000000000000
+      internalID: -8791616550007392348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 308
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92335d1eee25dd010800000000000000
+      internalID: 1215218660404441897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 302
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e935125a7d206b0800000000000000
+      internalID: -5331461904624542190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 308
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2fb288dedc37d00800000000000000
+      internalID: 969344764890313382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 324
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7717c3eca4f459510800000000000000
+      internalID: 1555236429032616311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 318
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fee586cb9e81bc90800000000000000
+      internalID: -7155781533213266187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 301
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b520fd550494ed40800000000000000
+      internalID: 5612773786382247344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 318
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd022e28954b26370800000000000000
+      internalID: 8314406158620303581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 307
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea20237c3e3a6fb80800000000000000
+      internalID: -8361315459471899986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 300
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973af367df87c4000800000000000000
+      internalID: 21525128235950969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 307
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c7cc12c8982c2b0800000000000000
+      internalID: -5565734954521035700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 312
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddea2d074919a4600800000000000000
+      internalID: 453334779238199005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 312
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da29bc89e2ba2d50800000000000000
+      internalID: 6713374910707215062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 309
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082943759f50c7220800000000000000
+      internalID: 2484867662869729920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 309
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a897f4417b0f560800000000000000
+      internalID: 7345572290101873194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 307
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48063ecb6700a0080800000000000000
+      internalID: -9220556777112510332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 307
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbce937bc118d9610800000000000000
+      internalID: 1629600600511081663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 317
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517e87c8af83fc660800000000000000
+      internalID: 7408202560797468437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 300
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c807a9f0e14a8b90800000000000000
+      internalID: -7238901016527697728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 205
+        width: 26
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561afcde895f90110800000000000000
+      internalID: 1227782410608812389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 300
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e95ab9c278520d30800000000000000
+      internalID: 4396173436300974562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 299
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51e3ec4914f21ac0800000000000000
+      internalID: -3885775138965954212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 253
+        width: 24
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07deccdb5c518250800000000000000
+      internalID: 5945134532722087690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 299
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7b882e8776689e0800000000000000
+      internalID: -1619493247098767433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 297
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f414a2f4d832e0be0800000000000000
+      internalID: -1509229735297007281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 205
+        width: 26
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204e7a7cd40020ad0800000000000000
+      internalID: -2737625289425689598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 297
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d3d4f2eb105d2a0800000000000000
+      internalID: -6713457753176851042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 296
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8487ee42c2ff3640800000000000000
+      internalID: 5062031422549099658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 250
+        width: 24
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5306bb397e8adf130800000000000000
+      internalID: 3602220989535707189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 296
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166b4b0e84cde0ee0800000000000000
+      internalID: -1292853837443058079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 295
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef69e0101d67e1a50800000000000000
+      internalID: 6493758352752809726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 205
+        width: 26
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83290f21082745b0800000000000000
+      internalID: -5384290843948932209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 295
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edaa949aa6584ce0800000000000000
+      internalID: -1420790391797797399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 295
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2396b32dc864cd90800000000000000
+      internalID: -7078417484042824913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 249
+        width: 24
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a10476d4c358f890800000000000000
+      internalID: -7424091880843640412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 295
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10c0cf599dd050c0800000000000000
+      internalID: -4588924369484333029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 205
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a89e948a1e96830800000000000000
+      internalID: 4065028251589380757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 205
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d461f540eddd42f0800000000000000
+      internalID: -986888788008409899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 205
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ab937da71a79c80800000000000000
+      internalID: -8316000637947364773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 127
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9808e0cc5573b8a0800000000000000
+      internalID: -6290555213272577894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 127
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e29d5ae36d37340800000000000000
+      internalID: 4860463987421687446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 108
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac982ef1231cb9250800000000000000
+      internalID: 5952563753527708106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 127
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c0c748912ef34d0800000000000000
+      internalID: -3152552614911275950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 106
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290845933f7207810800000000000000
+      internalID: 1760951379894239378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 129
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1c4c595026235d0800000000000000
+      internalID: -3084295018668310106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 60
+        width: 24
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab469d74a58ab710800000000000000
+      internalID: 1709825950068657065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 118
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843c8c7d85a4cb800800000000000000
+      internalID: 629459793362862920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 130
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bda28938593e9b10800000000000000
+      internalID: 1990091136429108661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 13
+        width: 26
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57e940a4cdef6a40800000000000000
+      internalID: 5363767109980120926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 130
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f3b5c8aa50ad800800000000000000
+      internalID: 637828527283715992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_63
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 127
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f9eda7567895fb0800000000000000
+      internalID: -4658543469615210741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_64
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 131
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359383e72e7859d80800000000000000
+      internalID: -8244534135981852333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_65
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 62
+        width: 24
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf30377e9d68d980800000000000000
+      internalID: -8513934568172011578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_66
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 120
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6a9c23b26089ae0800000000000000
+      internalID: -1542476089768958283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_67
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 125
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f974fc63cd68d6850800000000000000
+      internalID: 6371897328169600927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_68
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 121
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349ffe1b6b251d2c0800000000000000
+      internalID: -4408651615596185277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_69
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 132
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96636dfe18f7c290800000000000000
+      internalID: -7870049011822795110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_70
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 13
+        width: 26
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5c3ff5ed7b24a60800000000000000
+      internalID: 7656884482203698672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_71
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 132
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a809093dd7755520800000000000000
+      internalID: 2690188144452110496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_72
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 121
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d35dac157650b620800000000000000
+      internalID: 2787823230334620632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_73
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 132
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc9a9431d5f11a30800000000000000
+      internalID: 4184395807683419384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_74
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 109
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500f18e18e1b166d0800000000000000
+      internalID: -2998920266349678587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_75
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 132
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d8f8e2cae18b7e0800000000000000
+      internalID: -1749614730369069792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_76
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 113
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243981708babedb50800000000000000
+      internalID: 6619933801837007682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_77
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 132
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c6069d0e79d8400800000000000000
+      internalID: 328085339843357773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_78
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 121
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa5e91d78469e440800000000000000
+      internalID: 4965610598652861170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_79
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 116
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dace5bfd62d7bba0800000000000000
+      internalID: -6073154202675262762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_80
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 116
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59763fcd178603e40800000000000000
+      internalID: 5634117972088022933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_81
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 124
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dcdf248e7284d30800000000000000
+      internalID: 4415823313146596625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_82
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 124
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f659004d9493c8a0800000000000000
+      internalID: -6286017251773950224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_83
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 119
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e0dbe009b275f90800000000000000
+      internalID: -6965050400982626697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_84
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 119
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9841776f2ad45a0800000000000000
+      internalID: -6535388304801232436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_85
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 108
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3339175c565a6c760800000000000000
+      internalID: 7477846087818122035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_86
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 104
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e29853070156ea50800000000000000
+      internalID: 6550011798619722468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_87
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 13
+        width: 26
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14026ec583fbbb200800000000000000
+      internalID: 196961257518407745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_88
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 104
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d387beca47a1e0ab0800000000000000
+      internalID: -5040061844561364931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_89
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 106
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c417503f06650aa0800000000000000
+      internalID: -6195433496956693312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_90
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 107
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de27f9450064ff80800000000000000
+      internalID: -8073722656136417575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_91
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 107
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d13e98ca98ea8250800000000000000
+      internalID: 5947822009384579540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_92
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 108
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7326d05cfcf3f8760800000000000000
+      internalID: 7462253269172970039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_93
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 109
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952df7e70fdd1d510800000000000000
+      internalID: 1572281769913209433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_94
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 109
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc5d8e0256988250800000000000000
+      internalID: 5947168587118370000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_95
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 63
+        width: 24
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9046a8b59ec00cc20800000000000000
+      internalID: 3224591529599984649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_96
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 109
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde6cf4c6b96ef680800000000000000
+      internalID: -8719415594832859429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_97
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 13
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bc7e4e889ca6dc0800000000000000
+      internalID: -3644879358609863866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_98
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 13
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628957076b733be40800000000000000
+      internalID: 5670937612499916838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal Light Tower_blue_idle-Sheet_99
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 13
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d33c17e3768aad0800000000000000
+      internalID: -2690787259459617447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crystal Light Tower_blue_idle-Sheet_0: 1244994972842630729
+      Crystal Light Tower_blue_idle-Sheet_1: -295630426756739120
+      Crystal Light Tower_blue_idle-Sheet_10: 7365146406042390680
+      Crystal Light Tower_blue_idle-Sheet_11: 8222213262204856849
+      Crystal Light Tower_blue_idle-Sheet_12: -1127002756988772210
+      Crystal Light Tower_blue_idle-Sheet_13: -8791616550007392348
+      Crystal Light Tower_blue_idle-Sheet_14: 1215218660404441897
+      Crystal Light Tower_blue_idle-Sheet_15: -5331461904624542190
+      Crystal Light Tower_blue_idle-Sheet_16: 969344764890313382
+      Crystal Light Tower_blue_idle-Sheet_17: 1555236429032616311
+      Crystal Light Tower_blue_idle-Sheet_18: -7155781533213266187
+      Crystal Light Tower_blue_idle-Sheet_19: 5612773786382247344
+      Crystal Light Tower_blue_idle-Sheet_2: 8021836478018873229
+      Crystal Light Tower_blue_idle-Sheet_20: 8314406158620303581
+      Crystal Light Tower_blue_idle-Sheet_21: -8361315459471899986
+      Crystal Light Tower_blue_idle-Sheet_22: 21525128235950969
+      Crystal Light Tower_blue_idle-Sheet_23: -5565734954521035700
+      Crystal Light Tower_blue_idle-Sheet_24: 453334779238199005
+      Crystal Light Tower_blue_idle-Sheet_25: 6713374910707215062
+      Crystal Light Tower_blue_idle-Sheet_26: 2484867662869729920
+      Crystal Light Tower_blue_idle-Sheet_27: 7345572290101873194
+      Crystal Light Tower_blue_idle-Sheet_28: -9220556777112510332
+      Crystal Light Tower_blue_idle-Sheet_29: 1629600600511081663
+      Crystal Light Tower_blue_idle-Sheet_3: 1637981643572613312
+      Crystal Light Tower_blue_idle-Sheet_30: 7408202560797468437
+      Crystal Light Tower_blue_idle-Sheet_31: -7238901016527697728
+      Crystal Light Tower_blue_idle-Sheet_32: 1227782410608812389
+      Crystal Light Tower_blue_idle-Sheet_33: 4396173436300974562
+      Crystal Light Tower_blue_idle-Sheet_34: -3885775138965954212
+      Crystal Light Tower_blue_idle-Sheet_35: 5945134532722087690
+      Crystal Light Tower_blue_idle-Sheet_36: -1619493247098767433
+      Crystal Light Tower_blue_idle-Sheet_37: -1509229735297007281
+      Crystal Light Tower_blue_idle-Sheet_38: -2737625289425689598
+      Crystal Light Tower_blue_idle-Sheet_39: -6713457753176851042
+      Crystal Light Tower_blue_idle-Sheet_4: -3225615842330065937
+      Crystal Light Tower_blue_idle-Sheet_40: 5062031422549099658
+      Crystal Light Tower_blue_idle-Sheet_41: 3602220989535707189
+      Crystal Light Tower_blue_idle-Sheet_42: -1292853837443058079
+      Crystal Light Tower_blue_idle-Sheet_43: 6493758352752809726
+      Crystal Light Tower_blue_idle-Sheet_44: -5384290843948932209
+      Crystal Light Tower_blue_idle-Sheet_45: -1420790391797797399
+      Crystal Light Tower_blue_idle-Sheet_46: -7078417484042824913
+      Crystal Light Tower_blue_idle-Sheet_47: -7424091880843640412
+      Crystal Light Tower_blue_idle-Sheet_48: -4588924369484333029
+      Crystal Light Tower_blue_idle-Sheet_49: 4065028251589380757
+      Crystal Light Tower_blue_idle-Sheet_5: -4141388194610982803
+      Crystal Light Tower_blue_idle-Sheet_50: -986888788008409899
+      Crystal Light Tower_blue_idle-Sheet_51: -8316000637947364773
+      Crystal Light Tower_blue_idle-Sheet_52: -6290555213272577894
+      Crystal Light Tower_blue_idle-Sheet_53: 4860463987421687446
+      Crystal Light Tower_blue_idle-Sheet_54: 5952563753527708106
+      Crystal Light Tower_blue_idle-Sheet_55: -3152552614911275950
+      Crystal Light Tower_blue_idle-Sheet_56: 1760951379894239378
+      Crystal Light Tower_blue_idle-Sheet_57: -3084295018668310106
+      Crystal Light Tower_blue_idle-Sheet_58: 1709825950068657065
+      Crystal Light Tower_blue_idle-Sheet_59: 629459793362862920
+      Crystal Light Tower_blue_idle-Sheet_6: -8131467199969204535
+      Crystal Light Tower_blue_idle-Sheet_60: 1990091136429108661
+      Crystal Light Tower_blue_idle-Sheet_61: 5363767109980120926
+      Crystal Light Tower_blue_idle-Sheet_62: 637828527283715992
+      Crystal Light Tower_blue_idle-Sheet_63: -4658543469615210741
+      Crystal Light Tower_blue_idle-Sheet_64: -8244534135981852333
+      Crystal Light Tower_blue_idle-Sheet_65: -8513934568172011578
+      Crystal Light Tower_blue_idle-Sheet_66: -1542476089768958283
+      Crystal Light Tower_blue_idle-Sheet_67: 6371897328169600927
+      Crystal Light Tower_blue_idle-Sheet_68: -4408651615596185277
+      Crystal Light Tower_blue_idle-Sheet_69: -7870049011822795110
+      Crystal Light Tower_blue_idle-Sheet_7: -5094478762939310736
+      Crystal Light Tower_blue_idle-Sheet_70: 7656884482203698672
+      Crystal Light Tower_blue_idle-Sheet_71: 2690188144452110496
+      Crystal Light Tower_blue_idle-Sheet_72: 2787823230334620632
+      Crystal Light Tower_blue_idle-Sheet_73: 4184395807683419384
+      Crystal Light Tower_blue_idle-Sheet_74: -2998920266349678587
+      Crystal Light Tower_blue_idle-Sheet_75: -1749614730369069792
+      Crystal Light Tower_blue_idle-Sheet_76: 6619933801837007682
+      Crystal Light Tower_blue_idle-Sheet_77: 328085339843357773
+      Crystal Light Tower_blue_idle-Sheet_78: 4965610598652861170
+      Crystal Light Tower_blue_idle-Sheet_79: -6073154202675262762
+      Crystal Light Tower_blue_idle-Sheet_8: -3990457788759199047
+      Crystal Light Tower_blue_idle-Sheet_80: 5634117972088022933
+      Crystal Light Tower_blue_idle-Sheet_81: 4415823313146596625
+      Crystal Light Tower_blue_idle-Sheet_82: -6286017251773950224
+      Crystal Light Tower_blue_idle-Sheet_83: -6965050400982626697
+      Crystal Light Tower_blue_idle-Sheet_84: -6535388304801232436
+      Crystal Light Tower_blue_idle-Sheet_85: 7477846087818122035
+      Crystal Light Tower_blue_idle-Sheet_86: 6550011798619722468
+      Crystal Light Tower_blue_idle-Sheet_87: 196961257518407745
+      Crystal Light Tower_blue_idle-Sheet_88: -5040061844561364931
+      Crystal Light Tower_blue_idle-Sheet_89: -6195433496956693312
+      Crystal Light Tower_blue_idle-Sheet_9: 5320369052022153683
+      Crystal Light Tower_blue_idle-Sheet_90: -8073722656136417575
+      Crystal Light Tower_blue_idle-Sheet_91: 5947822009384579540
+      Crystal Light Tower_blue_idle-Sheet_92: 7462253269172970039
+      Crystal Light Tower_blue_idle-Sheet_93: 1572281769913209433
+      Crystal Light Tower_blue_idle-Sheet_94: 5947168587118370000
+      Crystal Light Tower_blue_idle-Sheet_95: 3224591529599984649
+      Crystal Light Tower_blue_idle-Sheet_96: -8719415594832859429
+      Crystal Light Tower_blue_idle-Sheet_97: -3644879358609863866
+      Crystal Light Tower_blue_idle-Sheet_98: 5670937612499916838
+      Crystal Light Tower_blue_idle-Sheet_99: -2690787259459617447
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
