@@ -10,7 +10,7 @@ public class LightningGenerator : MonoBehaviour
     public float frequency = 6f;      // ne kadar kývrýmlý
     public float speed = 8f;          // ne kadar hýzlý deðiþecek
 
-    LineRenderer _line;
+    public LineRenderer _line;
     float _seed;
 
     public HealthComponent bossHealth;
@@ -23,25 +23,28 @@ public class LightningGenerator : MonoBehaviour
     }
     void LateUpdate()
     {
-        if (!GetComponent<SupportTower>()._isDead)
+        if (GetComponent<SupportTower>()._isDead)
         {
-            _line.positionCount = pointCount;
-            Vector3 dir = end.position - start.position;
-            Vector3 side = Vector3.Cross(dir, Vector3.forward).normalized;
-
-            for (int i = 0; i < pointCount; i++)
-            {
-                float t = i / (pointCount - 1f);
-                float time = Time.time * speed;
-
-                float big = Mathf.PerlinNoise(t * frequency + _seed, time) - 0.5f;
-                float small = Mathf.PerlinNoise(t * frequency * 5f, time * 2f + _seed) - 0.5f;
-                float taper = Mathf.Sin(t * Mathf.PI);   // uçlar sabit kalsýn
-
-                float offset = (big * 2f + small * 0.5f) * amplitude * taper;
-                _line.SetPosition(i, start.position + dir * t + side * offset);
-            }
-            bossHealth.Regenerate(Time.deltaTime * 2f);
+            _line.enabled = false;
+            return;
         }
+
+        _line.positionCount = pointCount;
+        Vector3 dir = end.position - start.position;
+        Vector3 side = Vector3.Cross(dir, Vector3.forward).normalized;
+
+        for (int i = 0; i < pointCount; i++)
+        {
+            float t = i / (pointCount - 1f);
+            float time = Time.time * speed;
+
+            float big = Mathf.PerlinNoise(t * frequency + _seed, time) - 0.5f;
+            float small = Mathf.PerlinNoise(t * frequency * 5f, time * 2f + _seed) - 0.5f;
+            float taper = Mathf.Sin(t * Mathf.PI);   // uçlar sabit kalsýn
+
+            float offset = (big * 2f + small * 0.5f) * amplitude * taper;
+            _line.SetPosition(i, start.position + dir * t + side * offset);
+        }
+        bossHealth.Regenerate(Time.deltaTime * 2f);
     }
 }

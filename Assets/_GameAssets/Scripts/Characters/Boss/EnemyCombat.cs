@@ -87,7 +87,7 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
 
         StartCoroutine(_healthComponent.SetHealth());
 
-        if (_healthComponent.targetHealth <= 0f)
+        if (_healthComponent.targetHealth < 1f)
         {
             _enemyController.ChangeState(_enemyController._deathState);
             return;
@@ -135,6 +135,13 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
 
         yield return new WaitForSeconds(0.1f);
 
+        LightningGenerator[] supports = FindObjectsByType<LightningGenerator>(FindObjectsSortMode.None);
+
+        foreach (LightningGenerator generator in supports)
+        {
+            generator._line.enabled = true;
+        }
+
         _enemyController._cutscene.Play();
 
         yield return null;
@@ -158,6 +165,12 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
     }
     public void OnDeath()
     {
+        LightningGenerator[] supports = FindObjectsByType<LightningGenerator>(FindObjectsSortMode.None);
+
+        foreach (LightningGenerator generator in supports)
+        {
+            generator._line.enabled = false;
+        }
         _victoryPanel.SetActive(true);
         Destroy(gameObject, 1f);
     }

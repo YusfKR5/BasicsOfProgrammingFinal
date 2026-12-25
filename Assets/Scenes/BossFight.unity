@@ -1985,6 +1985,7 @@ GameObject:
   - component: {fileID: 409992061}
   - component: {fileID: 409992062}
   - component: {fileID: 409992063}
+  - component: {fileID: 409992064}
   m_Layer: 6
   m_Name: SupportTower
   m_TagString: Untagged
@@ -2125,6 +2126,8 @@ MonoBehaviour:
   _healthComponent: {fileID: 409992059}
   _animator: {fileID: 409992058}
   _isDead: 0
+  _audioSource: {fileID: 409992064}
+  _damageSFX: {fileID: 8300000, guid: ae4d1a9ca3b1cbe4eb0fd7742cf00723, type: 3}
 --- !u!120 &409992061
 LineRenderer:
   serializedVersion: 3
@@ -2253,6 +2256,7 @@ MonoBehaviour:
   amplitude: 0.6
   frequency: 3
   speed: 4
+  _line: {fileID: 0}
   bossHealth: {fileID: 0}
 --- !u!61 &409992063
 BoxCollider2D:
@@ -2300,6 +2304,103 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.477747, y: 3.8217573}
   m_EdgeRadius: 0
+--- !u!82 &409992064
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 409992055}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &428488214
 GameObject:
   m_ObjectHideFlags: 0
@@ -3010,7 +3111,7 @@ Transform:
   m_GameObject: {fileID: 481354991}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.0799999, y: -0.1088101, z: 0}
+  m_LocalPosition: {x: 1.53, y: -0.1088101, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5019,7 +5120,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.5283019, g: 0.5283019, b: 0.5283019, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -6340,7 +6441,7 @@ MonoBehaviour:
   _phase1AttackData: {fileID: 11400000, guid: c2ec98af920464a4d97828d4dc978840, type: 2}
   _phase2AttackData: {fileID: 11400000, guid: f295ada77c5c756448892f755db1cc64, type: 2}
   _attackTransform: {fileID: 481354992}
-  _attackSize: {x: 3.7, y: 2}
+  _attackSize: {x: 3.3, y: 2}
   _isParryable: 0
 --- !u!114 &969898838
 MonoBehaviour:
@@ -6624,7 +6725,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.5283019, g: 0.5283019, b: 0.5283019, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -8728,6 +8829,7 @@ GameObject:
   - component: {fileID: 1364016579}
   - component: {fileID: 1364016578}
   - component: {fileID: 1364016585}
+  - component: {fileID: 1364016586}
   m_Layer: 6
   m_Name: SupportTower (1)
   m_TagString: Untagged
@@ -8753,6 +8855,7 @@ MonoBehaviour:
   amplitude: 0.6
   frequency: 3
   speed: 4
+  _line: {fileID: 0}
   bossHealth: {fileID: 0}
 --- !u!120 &1364016579
 LineRenderer:
@@ -8879,6 +8982,8 @@ MonoBehaviour:
   _healthComponent: {fileID: 1364016581}
   _animator: {fileID: 1364016582}
   _isDead: 0
+  _audioSource: {fileID: 1364016586}
+  _damageSFX: {fileID: 8300000, guid: ae4d1a9ca3b1cbe4eb0fd7742cf00723, type: 3}
 --- !u!114 &1364016581
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9043,6 +9148,103 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.3863411, y: 3.8775678}
   m_EdgeRadius: 0
+--- !u!82 &1364016586
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1364016577}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1374297485
 GameObject:
   m_ObjectHideFlags: 0
@@ -12293,6 +12495,8 @@ MonoBehaviour:
   _behindOfPlayer: {fileID: 658086258}
   _hpPotUI: {fileID: 655048113}
   _potText: {fileID: 1059811584}
+  _hpPotBGImage: {fileID: 972213071}
+  _hpPotImage: {fileID: 847136878}
   _defaultFadeTime: 0.1
   _rigidbody: {fileID: 2104611655}
   _animator: {fileID: 2104611653}

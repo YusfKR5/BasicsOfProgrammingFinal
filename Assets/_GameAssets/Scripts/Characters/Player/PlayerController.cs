@@ -4,6 +4,7 @@ using System.Collections;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PlayerController : MonoBehaviour
 {
@@ -38,6 +39,8 @@ public class PlayerController : MonoBehaviour
     public Transform _behindOfPlayer;
     public Transform _hpPotUI;
     public TMP_Text _potText;
+    public Image _hpPotBGImage;
+    public Image _hpPotImage;
 
     [Header("Animation")]
     public float _defaultFadeTime = 0.1f;
@@ -107,6 +110,18 @@ public class PlayerController : MonoBehaviour
         _stateMachine.Update(this);
         MoveInputHandler();
         UsePot();
+        if (_healthPotCount == 0)
+        {
+            _hpPotBGImage.color = new Color32(135, 135, 135, 255);
+            _hpPotImage.color = new Color32(135, 135, 135, 255);
+            _potText.color = new Color32(135, 135, 135, 255);
+        }
+        else
+        {
+            _hpPotImage.color = Color.white;
+            _hpPotBGImage.color = Color.white;
+            _potText.color = Color.white;
+        }
     }
     private void FixedUpdate()
     {
