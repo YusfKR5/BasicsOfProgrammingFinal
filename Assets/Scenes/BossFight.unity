@@ -12490,6 +12490,8 @@ MonoBehaviour:
   _isStunning: 0
   _isDead: 0
   _onWall: 0
+  _estusSFX: {fileID: 8300000, guid: 61e530d76f7c7e84aacaf9b0dc24bf24, type: 3}
+  _cantUseSFX: {fileID: 8300000, guid: 01d156cf336ce9746a094800ba19663d, type: 3}
   _groundCheckTransform: {fileID: 2092898312}
   _frontOfPlayer: {fileID: 631301723}
   _behindOfPlayer: {fileID: 658086258}

@@ -33,6 +33,10 @@ public class PlayerController : MonoBehaviour
     public bool _isDead = false;
     public bool _onWall;
 
+    [Header("SFX")]
+    public AudioClip _estusSFX;
+    public AudioClip _cantUseSFX;
+
     [Header("Transforms")]
     public Transform _groundCheckTransform;
     public Transform _frontOfPlayer;
@@ -138,18 +142,18 @@ public class PlayerController : MonoBehaviour
     {
         if (!_playerInput.Player.UsePot.WasPressedThisFrame()) return;
 
-        bool canUse = _isGrounded
-            && _healthPotCount > 0
-            && _healthComponent.targetHealth < _healthComponent.maxHealth;
+        bool canUse = _isGrounded && _healthPotCount > 0 && _healthComponent.targetHealth < _healthComponent.maxHealth;
 
         if (canUse)
         {
+            _playerCombat.PlaySFX(_estusSFX);
             _healthComponent.RecoverHealth(50f);
             _healthPotCount--;
             _potText.text = _healthPotCount.ToString();
         }
         else
         {
+            _playerCombat.PlaySFX(_cantUseSFX);
             _hpPotUI.DOComplete();
             _hpPotUI.DOShakePosition(0.2f, 40f, 120, 90f, false, true);
         }

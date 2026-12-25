@@ -258,6 +258,18 @@ public class EnemyController : MonoBehaviour
         ChangeState(_moveState);
         while (Vector2.Distance(_rigidbody.position, target.position) > 0.6f)
         {
+            if (target.TryGetComponent<BorderCheck>(out BorderCheck check))
+            {
+                if (target == _enemyCombat._frontOfPlayer && check.isInBorder)
+                {
+                    target = _enemyCombat._behindOfPlayer;
+                }
+                else if (target == _enemyCombat._behindOfPlayer && check.isInBorder)
+                {
+                    target = _enemyCombat._frontOfPlayer;
+                }
+            }
+
             Vector2 nextPosition = Vector2.MoveTowards(transform.position, target.position, _speed);
             _rigidbody.MovePosition(nextPosition);
             yield return new WaitForFixedUpdate();
