@@ -1,5 +1,7 @@
+using DG.Tweening;
 using System;
 using System.Collections;
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -12,6 +14,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float _groundCheckRadius = 0.15f;
     [SerializeField] private float _coyoteTime = 0.1f;
     private float _coyoteTimer;
+    public int _healthPotCount = 1;
 
     [Header("Managers")]
     public SpawnManager _spawnManager;
@@ -33,6 +36,8 @@ public class PlayerController : MonoBehaviour
     public Transform _groundCheckTransform;
     public Transform _frontOfPlayer;
     public Transform _behindOfPlayer;
+    public Transform _hpPotUI;
+    public TMP_Text _potText;
 
     [Header("Animation")]
     public float _defaultFadeTime = 0.1f;
@@ -101,6 +106,7 @@ public class PlayerController : MonoBehaviour
         _isCrouching = _playerInput.Player.Crouch.IsPressed();
         _stateMachine.Update(this);
         MoveInputHandler();
+        UsePot();
     }
     private void FixedUpdate()
     {
@@ -111,6 +117,26 @@ public class PlayerController : MonoBehaviour
             Move(moveVector);
             _frontOfPlayer.position = new Vector3(transform.position.x + 2.35f, transform.position.y, transform.position.z);
             _behindOfPlayer.position = new Vector3(transform.position.x - 2.35f, transform.position.y, transform.position.z);
+        }
+    }
+    public void UsePot()
+    {
+        if (!_playerInput.Player.UsePot.WasPressedThisFrame()) return;
+
+        bool canUse = _isGrounded
+            && _healthPotCount > 0
+            && _healthComponent.targetHealth < _healthComponent.maxHealth;
+
+        if (canUse)
+        {
+            _healthComponent.RecoverHealth(50f);
+            _healthPotCount--;
+            _potText.text = _healthPotCount.ToString();
+        }
+        else
+        {
+            _hpPotUI.DOComplete();
+            _hpPotUI.DOShakePosition(0.2f, 40f, 120, 90f, false, true);
         }
     }
     public void ReturnToIdle()

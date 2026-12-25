@@ -120,7 +120,7 @@ AnimationClip:
     floatParameter: 0
     intParameter: 0
     messageOptions: 0
-  - time: 0.8666667
+  - time: 0.85
     functionName: Attack
     data: 
     objectReferenceParameter: {fileID: 0}
