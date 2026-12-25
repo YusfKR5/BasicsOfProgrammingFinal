@@ -176,6 +176,8 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
     }
     public void PlaySFX(AudioClip audio)
     {
+        float pitch = Random.Range(0.8f, 1.25f);
+        _audioSource.pitch = pitch;
         _audioSource.PlayOneShot(audio);
     }
     public void SpawnVFX(GameObject VFX, Transform transform)

@@ -1,4 +1,3 @@
-using JetBrains.Annotations;
 using System;
 using System.Collections;
 using Unity.Cinemachine;
@@ -236,6 +235,8 @@ public class PlayerCombat : MonoBehaviour, IDamageable
     }
     public void PlaySFX(AudioClip audio)
     {
+        float pitch = UnityEngine.Random.Range(0.8f, 1.25f);
+        _audioSource.pitch = pitch;
         _audioSource.PlayOneShot(audio);
     }
     public void SpawnVFX(GameObject VFX, Transform transform)
