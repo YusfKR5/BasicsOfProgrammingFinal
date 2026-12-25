@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
@@ -7,9 +8,14 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
     public EnemyController _enemyController;
     public HealthComponent _healthComponent;
     public PostureComponent _postureComponent;
+    public MusicManager _musicManager;
+    public SpawnManager _spawnManager;
+    public AudioSource _audioSource;
+    public DamagePopupGenerator _damagePopupGenerator;
 
     [Header("GameObjects")]
     public PlayerCombat _player;
+    public GameObject _victoryPanel;
 
     [Header("Transforms")]
     public Transform _secondPhaseStart;
@@ -19,6 +25,9 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
 
     [Header("Timings")]
     public float _durationBefore2ndPhase;
+
+    [Header("VFX")]
+    public GameObject _bloodVFX;
 
     [Header("Props")]
     public float _secondPhaseMaxHealth;
@@ -45,6 +54,7 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
     }
     private void OnEnable()
     {
+        _victoryPanel.SetActive(false);
         originalColor = GetComponent<SpriteRenderer>().color;
         _attackData = _phase1AttackData;
     }
@@ -65,6 +75,11 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
     public void TakeDamage(float damage, float postureDamage, GameObject damageGiver)
     {
         if (_enemyController._isDead) return;
+
+        PlaySFX(_player._weaponData.attackDatas[_player._attackIndex].AttackSFX);
+        SpawnVFX(_player._weaponData.attackDatas[_player._attackIndex].AttackVFX, _player._attackOrigin);
+        SpawnVFX(_bloodVFX, transform);
+        _damagePopupGenerator.CreatePupUp(transform.position, damage.ToString());
 
         _enemyController._postureComponent.AddToPosture(postureDamage);
         _healthComponent.targetHealth = _healthComponent.health - damage;
@@ -113,6 +128,7 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
 
         _enemyController._player._playerInput.Disable();
         SetPropsTo2ndPhase();
+        yield return new WaitForSeconds(0.4f);
         _healthComponent.RecoverHealth(_healthComponent.maxHealth);
         _postureComponent.RecoverPosture(0f);
         StartCoroutine(_enemyController.GoMoveState(_midScreen));
@@ -131,9 +147,28 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
     }
     public void Death()
     {
+        _musicManager.StartFadeOut();
         _enemyController._isDead = true;
         _enemyController.PlayAnim("Death");
         _enemyController.StopAllCoroutines();
+        if (_enemyController._isPhase2)
+        {
+            OnDeath();
+        }
+    }
+    public void OnDeath()
+    {
+        _victoryPanel.SetActive(true);
+        Destroy(gameObject, 1f);
+    }
+    public void PlaySFX(AudioClip audio)
+    {
+        _audioSource.PlayOneShot(audio);
+    }
+    public void SpawnVFX(GameObject VFX, Transform transform)
+    {
+        if(VFX == null || transform == null) return;
+        _spawnManager.SpawnGameObject(VFX, transform);
     }
 
     public void SetParryable(IsParryableState isParryable)

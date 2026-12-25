@@ -10,9 +10,9 @@ public class BlockData : ComponentData
 
     [Header("Prefabs")]
     public GameObject _blockVFXPrefab;
-    public GameObject _blockSFXPrefab;
+    public AudioClip _blockSFXPrefab;
     public GameObject _parryVFXPrefab;
-    public GameObject _parrySFXPrefab;
+    public AudioClip _parrySFXPrefab;
 
     public List<BlockDirection> _blockDirections;
 
@@ -26,8 +26,8 @@ public class BlockData : ComponentData
 public class BlockDirection
 {
     [Header("Block Angles")]
-    [Range(-180f, 0f)] public float _minBlockAngle;
-    [Range(0f, 180f)] public float _maxBlockAngle;
+    [Range(-180f, 180f)] public float _minBlockAngle;
+    [Range(-180f, 180f)] public float _maxBlockAngle;
 
     [Header("Block Specs")]
     [Range(0f, 100f)] public float _damageAbsorption;

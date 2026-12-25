@@ -175,7 +175,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2f8ea024beac0e4486d26ec940abc3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
-  speed: 20
+  speed: 28
   damage: 20
   disableDelay: 4
 --- !u!50 &5200880851072214506

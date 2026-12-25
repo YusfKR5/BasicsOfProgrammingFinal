@@ -7,6 +7,7 @@ TagManager:
   - Parry
   - Projectile
   - Wall
+  - FxTemporaire
   layers:
   - Default
   - TransparentFX
@@ -43,6 +44,12 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: UIPopup
+    uniqueID: 1742723169
+    locked: 0
+  - name: VFX
+    uniqueID: 3803492049
     locked: 0
   m_RenderingLayers:
   - Default

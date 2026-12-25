@@ -13,7 +13,7 @@ public class Projectile : MonoBehaviour, IParryable
     }
     private void OnEnable()
     {
-        speed = 12f;
+        speed = 15f;
         StartCoroutine(SetDisabled(disableDelay));
         transform.position = SetPosition();
         SetRotation();

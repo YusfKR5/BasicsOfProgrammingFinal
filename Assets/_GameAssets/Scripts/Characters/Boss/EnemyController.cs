@@ -33,6 +33,9 @@ public class EnemyController : MonoBehaviour
     public PostureComponent _postureComponent;
     public EnemyMoveControl _enemyMoveControl;
 
+    [Header("Transforms")]
+    public Transform _projectileSpawnPoint;
+
     [Header("Projectile")]
     public List<GameObject> _spawnedProjectiles = new List<GameObject>();
     public float _projectileLimit = 5f;
@@ -114,6 +117,7 @@ public class EnemyController : MonoBehaviour
     }
     public IEnumerator EnemyAIRoutine()
     {
+        yield return new WaitForSeconds(0.3f);
         while (true)
         {
             if (_isDead)
@@ -179,7 +183,7 @@ public class EnemyController : MonoBehaviour
         //Called on animation event.
         if (_spawnedProjectiles.Count < _projectileLimit)
         {
-            _spawnedProjectiles.Add(_spawnManager.SpawnGameObject(_projectilePrefab));
+            _spawnedProjectiles.Add(_spawnManager.SpawnGameObject(_projectilePrefab, _projectileSpawnPoint));
         }
         else
         {
@@ -206,6 +210,7 @@ public class EnemyController : MonoBehaviour
         {
             PlayAnim("Idle");
             PlayAnim("SpawnProjectile");
+            return;
         }
         ReturnToIdle();
     }

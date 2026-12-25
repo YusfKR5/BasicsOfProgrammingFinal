@@ -16,25 +16,25 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 35b263aa3526b2f4bab93b3c5c4304fe, type: 2}
   - {fileID: 11400000, guid: b43f80b48667dec4d8075017ba0316de, type: 2}
   componentDatas:
-  - rid: 96443072506232967
+  - rid: 96443126445768800
   references:
     version: 2
     RefIds:
-    - rid: 96443072506232967
+    - rid: 96443126445768800
       type: {class: BlockData, ns: , asm: Assembly-CSharp}
       data:
         _name: Block Data
-        _blockVFXPrefab: {fileID: 0}
-        _blockSFXPrefab: {fileID: 0}
-        _parryVFXPrefab: {fileID: 0}
-        _parrySFXPrefab: {fileID: 0}
+        _blockVFXPrefab: {fileID: 3042519775331041172, guid: 841004c4c6a39e244abe2257394de913, type: 3}
+        _blockSFXPrefab: {fileID: 8300000, guid: afcc6ce21709b0d4f95679219fac3292, type: 3}
+        _parryVFXPrefab: {fileID: 3022102558446658867, guid: cd3d579a2d65b3241a1812f639db37ec, type: 3}
+        _parrySFXPrefab: {fileID: 8300000, guid: 5387d1fa666932e4aad791fcb84ac041, type: 3}
         _blockDirections:
         - _minBlockAngle: -45
           _maxBlockAngle: 45
           _damageAbsorption: 40
-          _knockbackAbsorption: 30
+          _knockbackAbsorption: 60
           _blockStaminaCost: 30
         _parryStaminaReduce: 40
         _parryWindowStart: 0.05
-        _parryWindowEnd: 0.25
-        _parryCameraShakeForce: 0.25
+        _parryWindowEnd: 0.225
+        _parryCameraShakeForce: 0.4

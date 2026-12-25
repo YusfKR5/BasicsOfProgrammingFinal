@@ -19,4 +19,6 @@ MonoBehaviour:
   hitStop: 0.1
   staminaCost: 0
   postureDamage: 10
+  cameraShakeForce: 0
   AttackVFX: {fileID: 0}
+  AttackSFX: {fileID: 8300000, guid: f2f35c38d5fface47aea115b186d4831, type: 3}

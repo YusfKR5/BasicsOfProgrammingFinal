@@ -13,4 +13,5 @@ public class AttackData : ScriptableObject
     public float cameraShakeForce;
 
     public GameObject AttackVFX;
+    public AudioClip AttackSFX;
 }
