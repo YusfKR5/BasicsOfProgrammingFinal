@@ -1,13 +1,13 @@
 using UnityEngine;
 
-public class EnemyMoveState : IState<EnemyController>
+public class EnemyHurtState : IState<EnemyController>
 {
     public void EnterState(EnemyController context)
     {
-        context.PlayAnim("Move");
+        context._animManager.PlayAnim("Hurt");
     }
     public void UpdateState(EnemyController context)
-    {
+    { 
     }
     public void FixedUpdateState(EnemyController context)
     {

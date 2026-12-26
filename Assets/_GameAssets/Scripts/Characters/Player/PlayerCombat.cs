@@ -6,7 +6,7 @@ using UnityEngine;
 public class PlayerCombat : MonoBehaviour, IDamageable
 {
     [Header("GameObjects")]
-    public GameObject enemy;
+    public EnemyCombat enemy;
     public GameObject _defeatPanel;
 
     [Header("Components")]
@@ -16,12 +16,8 @@ public class PlayerCombat : MonoBehaviour, IDamageable
     public CinemachineImpulseSource _impulseSource;
     public CinemachineImpulseDefinition.ImpulseShapes _impulseShape;
 
-    [Header("Managers")]
-    public SpawnManager _spawnManager;
-    public CameraEffectsManager _cameraEffectsManager;
-    public DamagePopupGenerator _damagePopupGenerator;
-
     [Header("Datas")]
+    public AttackData currentAttackData;
     public WeaponData _weaponData;
     public BlockData _blockData;
 
@@ -31,6 +27,8 @@ public class PlayerCombat : MonoBehaviour, IDamageable
     [Header("VFX")]
     public GameObject _bloodVFX;
 
+
+    [Header("Parry")]
     public bool _isParried;
     public float _parryTimer;
 
@@ -84,27 +82,31 @@ public class PlayerCombat : MonoBehaviour, IDamageable
             parry?.Invoke(_blockData._parryStaminaReduce);
             _impulseShape = CinemachineImpulseDefinition.ImpulseShapes.Recoil;
             ApplyImpactEffects(_weaponData.attackDatas[_attackIndex].hitStop, _blockData._parryCameraShakeForce, 0.2f, _impulseSource, _impulseShape);
-            PlaySFX(_blockData._parrySFXPrefab);
+            SFXManager.instance.PlaySFX(_blockData._parrySFXPrefab, _audioSource);
             SpawnVFX(_blockData._blockVFXPrefab, _attackOrigin);
-            _damagePopupGenerator.CreatePupUp(_attackOrigin.position, "DEFLECT");
+            DamagePopupGenerator.instance.CreatePupUp(_attackOrigin.position, "DEFLECT");
 
-            Debug.Log("Parried");
-            parry -= parryAble.GetParried;
+            if (parryAble != null)
+            {
+                parry -= parryAble.GetParried;
+            }
             return;
         }
         if (IsBlockSuccesful())
         {
             _impulseShape = CinemachineImpulseDefinition.ImpulseShapes.Bump;
             damage *= ((100 - _blockData._blockDirections[blockDirectionIndex]._damageAbsorption) / 100);
-            PlaySFX(_blockData._blockSFXPrefab);
+            SFXManager.instance.PlaySFX(_blockData._blockSFXPrefab, _audioSource);
             SpawnVFX(_blockData._blockVFXPrefab, _attackOrigin);
         }
         else
         {
             _impulseShape = CinemachineImpulseDefinition.ImpulseShapes.Rumble;
-            PlaySFX(enemy.GetComponent<EnemyCombat>()._attackData.AttackSFX);
-            PlaySFX(_takeDamageSFX);
+            SFXManager.instance.PlaySFX(_takeDamageSFX, _audioSource);
             SpawnVFX(_bloodVFX, transform);
+
+            float knockbackDirection = Mathf.Sign(transform.position.x - enemy.transform.position.x);
+            _knockbackCoroutine = StartCoroutine(ApplyKnockback(knockbackDirection, enemy._attackData.knockbackForce, enemy._attackData.knockbackDuration));
         }
         ApplyCameraShake(0.2f, 0.2f, _impulseSource, _impulseShape);
         _healthComponent.targetHealth = _healthComponent.health - damage;
@@ -119,10 +121,6 @@ public class PlayerCombat : MonoBehaviour, IDamageable
     }
     public void Death()
     {
-        _playerController._playerInput.Disable();
-        _playerController._isDead = true;
-        _playerController.PlayAnim("Death", 0.1f);
-
         PlayerDeath.Invoke();
 
         _defeatPanel.SetActive(true);
@@ -209,19 +207,15 @@ public class PlayerCombat : MonoBehaviour, IDamageable
     }
     public void Attack(int attackDataIndexInWeaponData)
     {
-        AttackData data = _weaponData.attackDatas[attackDataIndexInWeaponData]; // 0 is standard, 1 is dashattack.
+        currentAttackData = _weaponData.attackDatas[attackDataIndexInWeaponData]; // 0 is standard, 1 is dashattack.
         Collider2D[] affectedEnemies = Physics2D.OverlapCircleAll(_attackOrigin.position, _attackRadius, _enemyLayer);
         foreach (Collider2D enemy in affectedEnemies)
         {
             _impulseShape = CinemachineImpulseDefinition.ImpulseShapes.Explosion;
             enemy.TryGetComponent<CinemachineImpulseSource>(out CinemachineImpulseSource source);
             ApplyCameraShake(0.25f, 0.15f, source, _impulseShape);
-            enemy.GetComponent<IDamageable>().TakeDamage(data.damage, data.postureDamage, gameObject);
-            float knockbackDirection = Mathf.Sign(enemy.transform.position.x - transform.position.x);
-            if (enemy.TryGetComponent<EnemyCombat>(out EnemyCombat combat))
-            {
-                enemy.GetComponent<EnemyCombat>()._knockbackCoroutine = StartCoroutine(enemy.GetComponent<EnemyCombat>().ApplyKnockback(knockbackDirection, data.knockbackForce, data.knockbackDuration));
-            }
+            enemy.GetComponent<IDamageable>().TakeDamage(currentAttackData.damage, currentAttackData.postureDamage, gameObject);
+            SFXManager.instance.PlaySFX(_weaponData.attackDatas[_attackIndex].AttackSFX, _audioSource); 
         }
         StartHitStop(_weaponData.attackDatas[attackDataIndexInWeaponData].hitStop);
     }
@@ -233,20 +227,19 @@ public class PlayerCombat : MonoBehaviour, IDamageable
         yield return new WaitUntil(() => _playerController._stateMachine._currentState != current);
         _audioSource.Stop();
     }
-    public void PlaySFX(AudioClip audio)
+    public void PlaySFXOnAnimation(AudioClip audio)
     {
-        float pitch = UnityEngine.Random.Range(0.8f, 1.25f);
-        _audioSource.pitch = pitch;
-        _audioSource.PlayOneShot(audio);
+        //Called on animation event.
+        SFXManager.instance.PlaySFX(audio, _audioSource);
     }
     public void SpawnVFX(GameObject VFX, Transform transform)
     {
         if (VFX == null || transform == null) return;
-        _spawnManager.SpawnGameObject(VFX, transform);
+        SpawnManager.instance.SpawnGameObject(VFX, transform);
     }
     public void ApplyCameraShake(float force, float duration, CinemachineImpulseSource source, CinemachineImpulseDefinition.ImpulseShapes shakeType)
     {
-        _cameraEffectsManager.ShakeCamera(force, duration, source, shakeType);
+        CameraEffectsManager.instance.ShakeCamera(force, duration, source, shakeType);
     }
     public void StartHitStop(float duration)
     {

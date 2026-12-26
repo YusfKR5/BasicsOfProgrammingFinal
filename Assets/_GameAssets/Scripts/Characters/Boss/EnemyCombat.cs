@@ -12,31 +12,24 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
     public SpawnManager _spawnManager;
     public AudioSource _audioSource;
     public DamagePopupGenerator _damagePopupGenerator;
+    public PhaseTransition _phaseTransition;
+    public EnemyAI _enemyAI;
 
     [Header("GameObjects")]
     public PlayerCombat _player;
     public GameObject _victoryPanel;
 
     [Header("Transforms")]
-    public Transform _secondPhaseStart;
     public Transform _midScreen;
     public Transform _frontOfPlayer;
     public Transform _behindOfPlayer;
 
-    [Header("Timings")]
-    public float _durationBefore2ndPhase;
-
     [Header("VFX")]
     public GameObject _bloodVFX;
-
-    [Header("Props")]
-    public float _secondPhaseMaxHealth;
-    public float _secondPhasePostureLimit;
 
     [Header("Datas")]
     public AttackData _attackData;
     public AttackData _phase1AttackData;
-    public AttackData _phase2AttackData;
 
     public Coroutine _knockbackCoroutine;
 
@@ -68,18 +61,19 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
         if (player != null)
         {
             player.GetComponent<IDamageable>().TakeDamage(_attackData.damage, _attackData.postureDamage, gameObject);
-            float knockbackDirection = Mathf.Sign(player.transform.position.x - transform.position.x);
-            player.GetComponent<PlayerCombat>()._knockbackCoroutine = StartCoroutine(player.GetComponent<PlayerCombat>().ApplyKnockback(knockbackDirection, _attackData.knockbackForce, _attackData.knockbackDuration));
+            SFXManager.instance.PlaySFX(_attackData.AttackSFX, _audioSource);
         }
     }
     public void TakeDamage(float damage, float postureDamage, GameObject damageGiver)
     {
         if (_enemyController._isDead) return;
 
-        PlaySFX(_player._weaponData.attackDatas[_player._attackIndex].AttackSFX);
         SpawnVFX(_player._weaponData.attackDatas[_player._attackIndex].AttackVFX, _player._attackOrigin);
         SpawnVFX(_bloodVFX, transform);
         _damagePopupGenerator.CreatePupUp(transform.position, damage.ToString());
+
+        float knockbackDirection = Mathf.Sign(transform.position.x - _player.transform.position.x);
+        _knockbackCoroutine = StartCoroutine(ApplyKnockback(knockbackDirection, _player.currentAttackData.knockbackForce, _player.currentAttackData.knockbackDuration));
 
         _enemyController._postureComponent.AddToPosture(postureDamage);
         _healthComponent.targetHealth = _healthComponent.health - damage;
@@ -115,49 +109,12 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
 
         _knockbackCoroutine = null;
     }
-    public IEnumerator TranslateToPhase2()
-    {
-        _enemyController._isDead = false;
-        _enemyController._spriteRenderer.enabled = false;
-        transform.position = _secondPhaseStart.position;
-        _enemyController._spriteRenderer.enabled = true;
-        _enemyController._stateMachine.Initialize(_enemyController, _enemyController._idleState);
-        _enemyController._currentState = _enemyController._idleState;
-
-        yield return new WaitForSeconds(_durationBefore2ndPhase);
-
-        _enemyController._player._playerInput.Disable();
-        SetPropsTo2ndPhase();
-        yield return new WaitForSeconds(0.4f);
-        _healthComponent.RecoverHealth(_healthComponent.maxHealth);
-        _postureComponent.RecoverPosture(0f);
-        StartCoroutine(_enemyController.GoMoveState(_midScreen));
-
-        yield return new WaitForSeconds(0.1f);
-
-        LightningGenerator[] supports = FindObjectsByType<LightningGenerator>(FindObjectsSortMode.None);
-
-        foreach (LightningGenerator generator in supports)
-        {
-            generator._line.enabled = true;
-        }
-
-        _enemyController._cutscene.Play();
-
-        yield return null;
-    }
-    public void SetPropsTo2ndPhase()
-    {
-        _healthComponent.maxHealth = _secondPhaseMaxHealth;
-        _postureComponent._postureLimit = _secondPhasePostureLimit;
-        _attackData = _phase2AttackData;
-    }
     public void Death()
     {
         _musicManager.StartFadeOut();
         _enemyController._isDead = true;
-        _enemyController.PlayAnim("Death");
-        _enemyController.StopAllCoroutines();
+        _enemyController._animManager.PlayAnim("Death");
+        _enemyAI.StopAI();
         if (_enemyController._isPhase2)
         {
             OnDeath();
@@ -174,16 +131,15 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
         _victoryPanel.SetActive(true);
         Destroy(gameObject, 1f);
     }
-    public void PlaySFX(AudioClip audio)
-    {
-        float pitch = Random.Range(0.8f, 1.25f);
-        _audioSource.pitch = pitch;
-        _audioSource.PlayOneShot(audio);
-    }
     public void SpawnVFX(GameObject VFX, Transform transform)
     {
         if(VFX == null || transform == null) return;
-        _spawnManager.SpawnGameObject(VFX, transform);
+        SpawnManager.instance.SpawnGameObject(VFX, transform);
+    }
+    public void PlaySFXOnAnimation(AudioClip audio)
+    {
+        //Called on animation event.
+        SFXManager.instance.PlaySFX(audio, _audioSource);
     }
 
     public void SetParryable(IsParryableState isParryable)

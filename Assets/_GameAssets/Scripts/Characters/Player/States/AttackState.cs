@@ -7,7 +7,7 @@ public class AttackState : IState<PlayerController>
         context._rigidbody.linearVelocityX = 0f;
         context._isDashing = false;
         context._isAttacking = true;
-        context.PlayAnim(context.GetComponent<PlayerCombat>()._weaponData.attackDatas[context.GetComponent<PlayerCombat>()._attackIndex].animation, 0.1f);
+        context._animManager.PlayAnim(context.GetComponent<PlayerCombat>()._weaponData.attackDatas[context.GetComponent<PlayerCombat>()._attackIndex].animation, 0.1f);
     }
 
     public void ExitState(PlayerController context)

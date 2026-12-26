@@ -15,12 +15,7 @@ public class EnemyController : MonoBehaviour
     [Header("Props")]
     public float _speed;
 
-    [Header("Managers")]
-    public SpawnManager _spawnManager;
-
     [Header("Animation")]
-    public float _defaultFadeTime = 0.1f;
-    private string _currentAnim;
     [SerializeField] private RuntimeAnimatorController _secondPhaseAnimationController;
     [SerializeField] private RuntimeAnimatorController _firstPhaseAnimationController;
 
@@ -32,9 +27,13 @@ public class EnemyController : MonoBehaviour
     public HealthComponent _healthComponent;
     public PostureComponent _postureComponent;
     public EnemyMoveControl _enemyMoveControl;
+    public AnimationManager _animManager;
+    public PhaseTransition _phaseTransition;
+    public EnemyAI _enemyAI;
 
     [Header("Transforms")]
     public Transform _projectileSpawnPoint;
+    public Transform _randomPoint;
 
     [Header("Projectile")]
     public List<GameObject> _spawnedProjectiles = new List<GameObject>();
@@ -44,9 +43,6 @@ public class EnemyController : MonoBehaviour
     [Header("Player")]
     public PlayerController _player;
 
-    [Header("Cutscene")]
-    public PlayableDirector _cutscene;
-
     [Header("StateMachine")]
     public StateMachine<EnemyController> _stateMachine { get; private set; }
     public EnemyIdleState _idleState;
@@ -55,16 +51,6 @@ public class EnemyController : MonoBehaviour
     public EnemyDeathState _deathState;
     public EnemyAttackState _attackState;
     public EnemyProjectileState _projectileState;
-
-    public List<IState<EnemyController>> States = new List<IState<EnemyController>>();
-
-    public IState<EnemyController> _currentState;
-    public IState<EnemyController> _nextState;
-
-    public Coroutine AIState;
-    public Coroutine AILoop;
-
-    public Transform _randomPoint;
     private void Awake()
     {
         _randomPoint = new GameObject().transform;
@@ -75,115 +61,36 @@ public class EnemyController : MonoBehaviour
         _stateMachine = new StateMachine<EnemyController>();
 
         _idleState = new EnemyIdleState();
-        States.Add(_idleState);
 
         _moveState = new EnemyMoveState();
-        States.Add(_moveState);
 
         _hurtState = new EnemyHurtState();
-        States.Add(_hurtState);
 
         _deathState = new EnemyDeathState();
-        States.Add(_deathState);
 
         _attackState = new EnemyAttackState();
-        States.Add(_attackState);
 
         _projectileState = new EnemyProjectileState();
-        States.Add(_projectileState);
 
         _stateMachine.Initialize(this, _idleState);
-        _currentState = _idleState;
-    }
-    private void OnEnable()
-    {
-        _player.GetComponent<PlayerCombat>().PlayerDeath += StopAI;
-    }
-    private void OnDisable()
-    {
-        //When i stop the game it was throwing an unneccesary error, so i made a nullcheck. 
-        if (_player != null)
-        {
-            _player.GetComponent<PlayerCombat>().PlayerDeath -= StopAI;
-        }
-    }
-    private void Start()
-    {
-        AILoop = StartCoroutine(EnemyAIRoutine());
-        StartCoroutine(CheckFlip());
     }
     private void Update()
     {
     }
-    public IEnumerator EnemyAIRoutine()
-    {
-        yield return new WaitForSeconds(0.3f);
-        while (true)
-        {
-            if (_isDead)
-            {
-                break;
-            }
-            if (_player._isDead)
-            {
-                ChangeState(_idleState);
-                break;
-            }
-            float coolDown = Random.Range(0.3f, 0.6f);
-            #region DecideAttackType
-            int attackTypeDice = Random.Range(1, 3);
-            if (_isStunning)
-            {
-                //I dont wanna it to change projectile state while it stunned.
-                attackTypeDice = 2;
-            }
-            _nextState = attackTypeDice == 1 ? _projectileState : _attackState;
-
-            if (_nextState == _stateMachine._previousState && _stateMachine._previousState == _projectileState)
-            {
-                //I dont wanna let it loop the projectile state. But it can loop attack state.
-                yield return null;
-                continue;
-            }
-
-            if (attackTypeDice == 1)
-            {
-                yield return AIState = StartCoroutine(GoProjectileState());
-                _nextState = _projectileState;
-                AIState = null;
-                yield return null;
-            }
-            else if (attackTypeDice == 2)
-            {
-                yield return AIState = StartCoroutine(GoAttackState());
-                _nextState = _attackState;
-                AIState = null;
-                yield return null;
-            }
-            #endregion
-            yield return new WaitForSeconds(coolDown);
-
-            if (_currentState != _idleState)
-            {
-                yield return new WaitUntil(() => _currentState == _idleState);
-            }
-        }
-    }
     #region Projectile Scope
     public IEnumerator GoProjectileState()
     {
-        //Gonna change it a random upper position instead of midscreen.
         yield return StartCoroutine(GoMoveState(ChooseRandomTransform()));
         FaceToPlayer();
         ChangeState(_projectileState);
-        yield return new WaitUntil(() => _currentState == _idleState);
+        yield return new WaitUntil(() => _stateMachine._currentState == _idleState);
     }
     public void SpawnProjectile()
     {
         //Called on animation event.
         if (_spawnedProjectiles.Count < _projectileLimit)
         {
-            _spawnedProjectiles.Add(_spawnManager.SpawnGameObject(_projectilePrefab, _projectileSpawnPoint));
+            _spawnedProjectiles.Add(SpawnManager.instance.SpawnGameObject(_projectilePrefab, _projectileSpawnPoint));
         }
         else
         {
@@ -208,8 +115,8 @@ public class EnemyController : MonoBehaviour
         }
         if (dice == 0)
         {
-            PlayAnim("Idle");
-            PlayAnim("SpawnProjectile");
+            _animManager.PlayAnim("Idle");
+            _animManager.PlayAnim("SpawnProjectile");
             return;
         }
         ReturnToIdle();
@@ -224,7 +131,7 @@ public class EnemyController : MonoBehaviour
         }
         if (targetTransform.GetComponent<BorderCheck>().isInBorder)
         {
-            if (_nextState == _attackState)
+            if (_enemyAI._nextState == _attackState)
             {
                 targetTransform = DecideMoveTransform();
             }
@@ -297,19 +204,7 @@ public class EnemyController : MonoBehaviour
         yield return StartCoroutine(GoMoveState(DecideMoveTransform()));
         FaceToPlayer();
         ChangeState(_attackState);
-        yield return new WaitUntil(() => _currentState == _idleState);
-    }
-    public IEnumerator AttackTestCoroutine()
-    {
-        while (!_player._isDead)
-        {
-            ChangeState(_attackState);
-            if (_currentState != _idleState)
-            {
-                yield return new WaitUntil(() => _currentState == _idleState);
-            }
-            yield return new WaitForSeconds(1f);
-        }
+        yield return new WaitUntil(() => _stateMachine._currentState == _idleState);
     }
     public Transform ChooseRandomTransform()
     {
@@ -333,10 +228,6 @@ public class EnemyController : MonoBehaviour
         //Called on animation event.
         ChangeState(_idleState);
     }
-    public void StopAI()
-    {
-        StopCoroutine(AILoop);
-    }
     #region Others
     public void ChangeState(IState<EnemyController> newState)
     {
@@ -346,18 +237,6 @@ public class EnemyController : MonoBehaviour
         }
 
         _stateMachine.ChangeState(this, newState);
-        _currentState = newState;
-    }
-    public void PlayAnim(string stateName, float fade = -1f)
-    {
-        //This function has written by ai, just to add fade time to the animations which called by code.
-
-        if (_currentAnim == stateName) return;
-        _currentAnim = stateName;
-
-        float f = fade < 0f ? _defaultFadeTime : fade;
-        if (f <= 0f) _animator.Play(stateName, 0);
-        else _animator.CrossFadeInFixedTime(stateName, f, 0);
     }
     public void Flip()
     {
@@ -370,12 +249,12 @@ public class EnemyController : MonoBehaviour
     {
         while (true)
         {
-            if (_currentState == _moveState)
+            if (_stateMachine._currentState == _moveState)
             {
-                yield return new WaitUntil(() => _currentState == _idleState);
+                yield return new WaitUntil(() => _stateMachine._currentState == _idleState);
                 continue;
             }
-            if (_currentState != _attackState && _currentState != _hurtState)
+            if (_stateMachine._currentState != _attackState && _stateMachine._currentState != _hurtState)
             {
                 float neededFacingDirection = _player.transform.position.x - transform.position.x;
                 if (neededFacingDirection > 0 && !_isFacingRight)
@@ -412,18 +291,16 @@ public class EnemyController : MonoBehaviour
         if (_isPhase2)
         {
             Object.Destroy(gameObject, 0.1f);
+            return;
         }
-        else
-        {
-            _animator.runtimeAnimatorController = _secondPhaseAnimationController;
-            StartCoroutine(_enemyCombat.TranslateToPhase2());
-            _isPhase2 = true;
-        }
+        _animator.runtimeAnimatorController = _secondPhaseAnimationController;
+        StartCoroutine(_phaseTransition.TranslateToPhase2());
+        _isPhase2 = true;
     }
     public void OnCutsceneEnd()
     {
-        _player._playerInput.Enable();
-        AILoop = StartCoroutine(EnemyAIRoutine());
+        _player.SetInputHandler(true);
+        _enemyAI.StartAI();
     }
 #endregion
 }

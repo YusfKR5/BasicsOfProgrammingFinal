@@ -9,10 +9,24 @@ public class MusicManager : MonoBehaviour
 
     public AudioClip phase1Music;
     public AudioClip phase2Music;
+
+    public static MusicManager instance;
     private void Awake()
     {
         source1.enabled = true;
         source2.enabled = false;
+
+        #region Singleton
+        if (instance == null)
+        {
+            instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+        #endregion
     }
     public void StartFadeOut()
     {

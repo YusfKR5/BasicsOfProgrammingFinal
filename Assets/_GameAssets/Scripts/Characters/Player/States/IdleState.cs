@@ -5,7 +5,7 @@ public class IdleState : IState<PlayerController>
     public void EnterState(PlayerController context)
     {
         context._rigidbody.linearVelocity = Vector2.zero;
-        context.PlayAnim("Idle", 0.1f);
+        context._animManager.PlayAnim("Idle", 0.1f);
     }
 
     public void ExitState(PlayerController context)

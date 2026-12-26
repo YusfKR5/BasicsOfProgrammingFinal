@@ -6,7 +6,7 @@ public class CrouchState : IState<PlayerController>
     {
         context._collider.offset = new Vector2(context._collider.offset.x, context._colliderOffsetYWhileCrouching);
         context._collider.size = new Vector2(context._collider.size.x, context._colliderSizeYWhileCrouching);
-        context.PlayAnim("Crouch", 0.1f);
+        context._animManager.PlayAnim("Crouch", 0.1f);
     }
     public void ExitState(PlayerController context)
     {

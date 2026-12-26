@@ -2,7 +2,7 @@ public class JumpState : IState<PlayerController>
 {
     public void EnterState(PlayerController context)
     {
-        context.PlayAnim("Jump", 0.1f);
+        context._animManager.PlayAnim("Jump", 0.1f);
         context.Jump();
     }
 

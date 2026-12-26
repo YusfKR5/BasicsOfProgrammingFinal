@@ -17,9 +17,6 @@ public class PlayerController : MonoBehaviour
     private float _coyoteTimer;
     public int _healthPotCount = 1;
 
-    [Header("Managers")]
-    public SpawnManager _spawnManager;
-
     [Header("Checks")]
     public bool _isMoving;
     public bool _facingRight = true;
@@ -46,16 +43,14 @@ public class PlayerController : MonoBehaviour
     public Image _hpPotBGImage;
     public Image _hpPotImage;
 
-    [Header("Animation")]
-    public float _defaultFadeTime = 0.1f;
-    private string _currentAnim;
-
     [Header("Components")]
     public Rigidbody2D _rigidbody;
     public Animator _animator;
     public BoxCollider2D _collider;
     public HealthComponent _healthComponent;
     public PlayerCombat _playerCombat;
+    public AudioSource _audioSource;
+    public AnimationManager _animManager;
 
     [Header("StateMachine")]
     public StateMachine<PlayerController> _stateMachine { get; private set; }
@@ -74,7 +69,7 @@ public class PlayerController : MonoBehaviour
     public PhysicsMaterial2D _physicsMaterialOnWall;
 
     [Header("NotVisibleInInspector")]
-    public PlayerInput _playerInput;
+    public PlayerInput _playerInput { get; private set; }
     [HideInInspector] public float _standardColliderOffsetY = -0.3334965f;
     [HideInInspector] public float _standardColliderSizeY = 2.553758f;
     [HideInInspector] public float _colliderOffsetYWhileCrouching = -0.85f;
@@ -102,11 +97,13 @@ public class PlayerController : MonoBehaviour
     }
     private void OnEnable()
     {
-        _playerInput.Enable();
+        SetInputHandler(true);
+        _playerCombat.PlayerDeath += OnPlayerDeath;
     }
     private void OnDisable()
     {
-        _playerInput.Disable();
+        SetInputHandler(false);
+        _playerCombat.PlayerDeath -= OnPlayerDeath;
     }
     private void Update()
     {
@@ -114,18 +111,7 @@ public class PlayerController : MonoBehaviour
         _stateMachine.Update(this);
         MoveInputHandler();
         UsePot();
-        if (_healthPotCount == 0)
-        {
-            _hpPotBGImage.color = new Color32(135, 135, 135, 255);
-            _hpPotImage.color = new Color32(135, 135, 135, 255);
-            _potText.color = new Color32(135, 135, 135, 255);
-        }
-        else
-        {
-            _hpPotImage.color = Color.white;
-            _hpPotBGImage.color = Color.white;
-            _potText.color = Color.white;
-        }
+        UpdatePotUI();
     }
     private void FixedUpdate()
     {
@@ -146,16 +132,31 @@ public class PlayerController : MonoBehaviour
 
         if (canUse)
         {
-            _playerCombat.PlaySFX(_estusSFX);
+            SFXManager.instance.PlaySFX(_estusSFX, _audioSource);
             _healthComponent.RecoverHealth(50f);
             _healthPotCount--;
             _potText.text = _healthPotCount.ToString();
         }
         else
         {
-            _playerCombat.PlaySFX(_cantUseSFX);
+            SFXManager.instance.PlaySFX(_cantUseSFX, _audioSource);
             _hpPotUI.DOComplete();
             _hpPotUI.DOShakePosition(0.2f, 40f, 120, 90f, false, true);
+        }
+    }
+    public void UpdatePotUI()
+    {
+        if (_healthPotCount == 0)
+        {
+            _hpPotBGImage.color = UIManager.instace.ChangeColor(135, 135, 135, 225);
+            _hpPotImage.color = UIManager.instace.ChangeColor(135, 135, 135, 225);
+            _potText.color = UIManager.instace.ChangeColor(135, 135, 135, 225);
+        }
+        else
+        {
+            _hpPotImage.color = Color.white;
+            _hpPotBGImage.color = Color.white;
+            _potText.color = Color.white;
         }
     }
     public void ReturnToIdle()
@@ -168,7 +169,7 @@ public class PlayerController : MonoBehaviour
         //Called on animation event.
         if (_playerInput.Player.Crouch.IsPressed())
         {
-            PlayAnim("CrouchLoop", 0.1f);
+            _animManager.PlayAnim("CrouchLoop", 0.1f);
         }
     }
     public void BlockLoop()
@@ -178,17 +179,8 @@ public class PlayerController : MonoBehaviour
 
         if (_playerInput.Player.Block.IsPressed())
         {
-            PlayAnim("BlockLoop" ,0.1f);
+            _animManager.PlayAnim("BlockLoop", 0.1f);
         }
-    }
-    public void PlayAnim(string stateName, float fade = -1f)
-    {
-        if (_currentAnim == stateName) return;
-        _currentAnim = stateName;
-
-        float f = fade < 0f ? _defaultFadeTime : fade;
-        if (f <= 0f) _animator.Play(stateName, 0);
-        else _animator.CrossFadeInFixedTime(stateName, f, 0);
     }
     public void MoveInputHandler()
     {
@@ -271,7 +263,7 @@ public class PlayerController : MonoBehaviour
         }
     }
     public bool CanCoyoteJump()
-    { 
+    {
         return _coyoteTimer > 0f;
     }
     public void Move(Vector2 moveVector)
@@ -302,6 +294,17 @@ public class PlayerController : MonoBehaviour
             _facingRight = !_facingRight;
             transform.localScale = new Vector3(scaleX, transform.localScale.y, transform.localScale.z);
         }
+    }
+    public void OnPlayerDeath()
+    {
+        _playerInput.Disable();
+        _isDead = true;
+        _animManager.PlayAnim("Death", 0.1f);
+    }
+    public void SetInputHandler(bool enabled)
+    {
+        if (enabled) _playerInput.Enable();
+        else _playerInput.Disable();
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {

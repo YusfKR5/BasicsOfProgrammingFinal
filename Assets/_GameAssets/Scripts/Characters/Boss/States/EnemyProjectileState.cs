@@ -1,10 +1,10 @@
 using UnityEngine;
 
-public class EnemyAttackState : IState<EnemyController>
+public class EnemyProjectileState : IState<EnemyController>
 {
     public void EnterState(EnemyController context)
     {
-        context.PlayAnim("Attack");
+        context._animManager.PlayAnim("SpawnProjectile", 0.1f);
     }
     public void UpdateState(EnemyController context)
     {

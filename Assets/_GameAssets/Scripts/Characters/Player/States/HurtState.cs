@@ -8,7 +8,7 @@ public class HurtState : IState<PlayerController>
         context._isDashing = false;
         context._isJumping = false;
         context.moveVector = Vector2.zero;
-        context.PlayAnim("Hurt");
+        context._animManager.PlayAnim("Hurt");
     }
 
     public void ExitState(PlayerController context)

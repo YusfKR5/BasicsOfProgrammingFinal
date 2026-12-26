@@ -5,7 +5,7 @@ public class MoveState : IState<PlayerController>
 {
     public void EnterState(PlayerController context)
     {
-        context.PlayAnim("Run", 0.1f);
+        context._animManager.PlayAnim("Run", 0.1f);
     }
 
     public void ExitState(PlayerController context)

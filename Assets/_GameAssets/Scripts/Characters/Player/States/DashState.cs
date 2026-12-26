@@ -3,7 +3,7 @@ public class DashState : IState<PlayerController>
     private bool isAttacked;
     public void EnterState(PlayerController context)
     {
-        context.PlayAnim("Dash", 0.1f);
+        context._animManager.PlayAnim("Dash", 0.1f);
         context.Dash();
     }
 

@@ -350,7 +350,7 @@ AnimationClip:
   m_HasMotionFloatCurves: 0
   m_Events:
   - time: 0.5
-    functionName: PlaySFX
+    functionName: PlaySFXOnAnimation
     data: 
     objectReferenceParameter: {fileID: 8300000, guid: 42a3495c7fd00a64fb15d71294c602b1, type: 3}
     floatParameter: 0
@@ -364,7 +364,7 @@ AnimationClip:
     intParameter: 0
     messageOptions: 0
   - time: 0.9
-    functionName: PlaySFX
+    functionName: PlaySFXOnAnimation
     data: 
     objectReferenceParameter: {fileID: 8300000, guid: 42a3495c7fd00a64fb15d71294c602b1, type: 3}
     floatParameter: 0

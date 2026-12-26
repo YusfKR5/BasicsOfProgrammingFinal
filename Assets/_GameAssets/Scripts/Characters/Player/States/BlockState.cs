@@ -9,7 +9,7 @@ public class BlockState : IState<PlayerController>
         playerCombat.StartParryWindow();
         context.moveVector = Vector3.zero;
         context._rigidbody.linearVelocityX = 0;
-        context.PlayAnim("Block", 0.1f);
+        context._animManager.PlayAnim("Block", 0.1f);
     }
     public void ExitState(PlayerController context)
     {
