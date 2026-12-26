@@ -7,7 +7,7 @@ namespace BloodlinesUI
     /// <summary>
     /// Component for playing button sound effects
     /// </summary>
-    public class ButtonSFX : MonoBehaviour, IPointerEnterHandler, IPointerDownHandler
+    public class ButtonSFX : MonoBehaviour, IPointerEnterHandler, IPointerDownHandler, ISelectHandler, ISubmitHandler
     {
         [Header("Sound Effects")]
         [SerializeField] private AudioClip hoverSound;
@@ -19,41 +19,23 @@ namespace BloodlinesUI
         
         private Button button;
         
-        private void Start()
+        private void Awake()
         {
             button = GetComponent<Button>();
         }
-        
-        /// <summary>
-        /// Button hover event handler
-        /// </summary>
-        /// <param name="eventData">Event data</param>
+
         public void OnPointerEnter(PointerEventData eventData)
         {
-            if (playHoverSound && hoverSound != null && button != null && button.interactable)
-            {
-                if (SoundManager.Instance != null && SoundManager.Instance.IsSoundEnabled())
-                {
-                    SoundManager.Instance.PlayHoverSound(hoverSound);
-                }
-            }
+            // mouse da seçsin, ses OnSelect'ten gelsin
+            if (button != null && button.interactable)
+                EventSystem.current.SetSelectedGameObject(gameObject);
         }
-        
-        /// <summary>
-        /// Button click event handler
-        /// </summary>
-        /// <param name="eventData">Event data</param>
+
         public void OnPointerDown(PointerEventData eventData)
         {
-            if (playClickSound && clickSound != null && button != null && button.interactable)
-            {
-                if (SoundManager.Instance != null && SoundManager.Instance.IsSoundEnabled())
-                {
-                    SoundManager.Instance.PlayClickSound(clickSound);
-                }
-            }
+            if (button != null && button.interactable) PlayClickSound();
         }
-        
+
         /// <summary>
         /// Set hover sound
         /// </summary>
@@ -116,6 +98,16 @@ namespace BloodlinesUI
                     SoundManager.Instance.PlayClickSound(clickSound);
                 }
             }
+        }
+
+        public void OnSelect(BaseEventData eventData)
+        {
+            if (button != null && button.interactable) PlayHoverSound();
+        }
+
+        public void OnSubmit(BaseEventData eventData)
+        {
+            if (button != null && button.interactable) PlayClickSound();
         }
     }
 }

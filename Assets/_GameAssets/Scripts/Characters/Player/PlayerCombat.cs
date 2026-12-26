@@ -85,7 +85,7 @@ public class PlayerCombat : MonoBehaviour, IDamageable
             _impulseShape = CinemachineImpulseDefinition.ImpulseShapes.Recoil;
             ApplyImpactEffects(_weaponData.attackDatas[_attackIndex].hitStop, _blockData._parryCameraShakeForce, 0.2f, _impulseSource, _impulseShape);
             PlaySFX(_blockData._parrySFXPrefab);
-            SpawnVFX(_blockData._parryVFXPrefab, _attackOrigin);
+            SpawnVFX(_blockData._blockVFXPrefab, _attackOrigin);
             _damagePopupGenerator.CreatePupUp(_attackOrigin.position, "DEFLECT");
 
             Debug.Log("Parried");

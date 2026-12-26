@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using System.Collections;
+using UnityEngine.EventSystems;
 
 namespace BloodlinesUI
 {
@@ -21,6 +22,12 @@ namespace BloodlinesUI
         
         [Header("Text Settings")]
         [SerializeField] private string loadingTextFormat = "{0}%";
+
+        [Header("EventSystemFirstSelected")]
+        public GameObject mainMenu;
+        public EventSystem eventSystem;
+        public GameObject mainMenuFirstSelected;
+
         
         private Coroutine loadingCoroutine;
         private Coroutine hideCoroutine;

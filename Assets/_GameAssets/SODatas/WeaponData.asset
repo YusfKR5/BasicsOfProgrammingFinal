@@ -36,5 +36,5 @@ MonoBehaviour:
           _blockStaminaCost: 30
         _parryStaminaReduce: 40
         _parryWindowStart: 0.05
-        _parryWindowEnd: 0.225
+        _parryWindowEnd: 0.18
         _parryCameraShakeForce: 0.4

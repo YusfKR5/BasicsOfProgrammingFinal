@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace BloodlinesUI
 {
@@ -20,17 +21,18 @@ namespace BloodlinesUI
         /// </summary>
         /// <param name="sceneId">Scene ID in array</param>
         public void LoadScene(int sceneId)
-        {
-            if (sceneId < 0 || sceneId >= scenes.Length)
-            {
-                return;
-            }
-            
+        {   
             if (loadingScene != null)
             {
                 loadingScene.SetActive(true);
             }
-            
+
+            if (sceneId == 1)
+            {
+                SceneManager.LoadScene("BossFight");
+                return;
+
+            }
             if (currentSceneIndex >= 0 && currentSceneIndex < scenes.Length)
             {
                 scenes[currentSceneIndex].SetActive(false);
