@@ -12792,6 +12792,9 @@ MonoBehaviour:
   _playerCombat: {fileID: 2104611657}
   _audioSource: {fileID: 2104611660}
   _animManager: {fileID: 2104611661}
+  _groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
   _physicsMaterial: {fileID: 6200000, guid: c219948b84d63d84db06e2d8756dfee7, type: 2}
   _physicsMaterialOnWall: {fileID: 6200000, guid: 5ee49a2f9a1a3ac48b4d1917d339ee06, type: 2}
   _standardColliderOffsetY: -0.3334965

@@ -4,6 +4,7 @@ using System.Collections;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.UI;
 
 public class PlayerController : MonoBehaviour
@@ -48,6 +49,7 @@ public class PlayerController : MonoBehaviour
     public PlayerCombat _playerCombat;
     public AudioSource _audioSource;
     public AnimationManager _animManager;
+    private AudioSource _footAudioSource;
 
     [Header("StateMachine")]
     public StateMachine<PlayerController> _stateMachine { get; private set; }
@@ -60,6 +62,9 @@ public class PlayerController : MonoBehaviour
     public HurtState _hurtState;
     public BlockState _blockState;
     public DeathState _deathState;
+
+    [Header("LayerMask")]
+    public LayerMask _groundLayer;
 
     [Header("Others")]
     public PhysicsMaterial2D _physicsMaterial;
@@ -92,6 +97,8 @@ public class PlayerController : MonoBehaviour
         _deathState = new DeathState();
 
         _stateMachine.Initialize(this, _idleState);
+
+        _footAudioSource = _groundCheckTransform.GetComponent<AudioSource>();
     }
     private void OnEnable()
     {
@@ -234,7 +241,7 @@ public class PlayerController : MonoBehaviour
     }
     public void GroundCheck()
     {
-        _isGrounded = Physics2D.OverlapCircle(_groundCheckTransform.position, _groundCheckRadius, LayerMask.GetMask("Ground"));
+        _isGrounded = Physics2D.OverlapCircle(_groundCheckTransform.position, _groundCheckRadius, _groundLayer);
 
         if (_isGrounded)
         {
@@ -291,17 +298,14 @@ public class PlayerController : MonoBehaviour
     }
     public IEnumerator PlayStateSFX(AudioClip audio)
     {
-        AudioSource audioSource = _groundCheckTransform.GetComponent<AudioSource>();
         IState<PlayerController> current = _stateMachine._currentState;
-        audioSource.volume = 1f;
-        SFXManager.instance.PlaySFX(audio, audioSource);
+        _footAudioSource.volume = 1f;
+        SFXManager.instance.PlaySFX(audio, _footAudioSource);
         yield return new WaitUntil(() => _stateMachine._currentState != current);
-        audioSource.Stop();
+        _footAudioSource.Stop();
     }
     public void PlaySFXOnState(AudioClip audio)
     {
-        Debug.Log($"SFX event: {audio}, state: {_stateMachine._currentState}");
-
         if (_stateSfxRoutine != null) StopCoroutine(_stateSfxRoutine);
         _stateSfxRoutine = StartCoroutine(PlayStateSFX(audio));
     }
