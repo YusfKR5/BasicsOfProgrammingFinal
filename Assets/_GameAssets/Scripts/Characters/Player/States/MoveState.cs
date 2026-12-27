@@ -3,6 +3,9 @@ using UnityEngine;
 
 public class MoveState : IState<PlayerController>
 {
+    public bool allowsMovement => true;
+    public bool IsFinished { get; set; }
+    public void Finish() => IsFinished = true;
     public void EnterState(PlayerController context)
     {
         context._animManager.PlayAnim("Run", 0.1f);

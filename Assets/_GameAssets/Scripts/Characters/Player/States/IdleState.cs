@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class IdleState : IState<PlayerController>
 {
+    public bool allowsMovement => true;
+    public bool IsFinished { get; set; }
+    public void Finish() => IsFinished = true;
     public void EnterState(PlayerController context)
     {
         context._rigidbody.linearVelocity = Vector2.zero;

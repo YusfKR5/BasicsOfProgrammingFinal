@@ -8,6 +8,7 @@ TagManager:
   - Projectile
   - Wall
   - FxTemporaire
+  - Enemy
   layers:
   - Default
   - TransparentFX

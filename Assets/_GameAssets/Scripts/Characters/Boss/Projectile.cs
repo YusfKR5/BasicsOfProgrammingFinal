@@ -1,19 +1,23 @@
 using System.Collections;
+using Unity.Cinemachine;
 using UnityEngine;
 
 public class Projectile : MonoBehaviour, IParryable
 {
-    private GameObject player;
+    private PlayerCombat player;
     public float speed;
     public float damage;
     public float disableDelay = 4f;
+    public string targetTag;
     private void Awake()
     {
-        player = GameObject.FindGameObjectWithTag("Player");
+        player = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerCombat>();
     }
     private void OnEnable()
     {
+        targetTag = "Player";
         speed = 15f;
+        damage = 20f;
         StartCoroutine(SetDisabled(disableDelay));
         transform.position = SetPosition();
         SetRotation();
@@ -54,16 +58,26 @@ public class Projectile : MonoBehaviour, IParryable
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
+        if (collision.CompareTag(targetTag))
         {
-            player.GetComponent<IDamageable>().TakeDamage(damage, 0f, gameObject);
+            collision.GetComponent<IDamageable>().TakeDamage(damage, 0f, gameObject);
+            if(collision.TryGetComponent<PostureComponent>(out PostureComponent posture))
+            {
+                posture.AddToPosture(30f);
+                CameraEffectsManager.instance.ShakeCamera(0.5f, 0.2f, collision.GetComponent<CinemachineImpulseSource>(), CinemachineImpulseDefinition.ImpulseShapes.Explosion);
+                StartCoroutine(player.HitStop(0.15f));
+            }
         }
     }
 
     public void GetParried(float postureDamage)
     {
-        speed = 20f;
-        GetComponent<BoxCollider2D>().enabled = false;
-        transform.up = -transform.up;
+        if (player.IsBlockSuccesful(transform))
+        {
+            speed = 20f;
+            damage = 40f;
+            targetTag = "Enemy";
+            transform.up = -transform.up;
+        }
     }
 }

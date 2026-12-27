@@ -2,11 +2,14 @@ using UnityEngine;
 
 public class HurtState : IState<PlayerController>
 {
+    public bool allowsMovement => false;
+    public bool IsFinished { get; set; }
+    public void Finish() => IsFinished = true;
     public void EnterState(PlayerController context)
     {
-        context._isAttacking = false;
-        context._isDashing = false;
-        context._isJumping = false;
+        context._attackState.Finish();
+        context._dashState.Finish();
+        context._jumpState.Finish();
         context.moveVector = Vector2.zero;
         context._animManager.PlayAnim("Hurt");
     }

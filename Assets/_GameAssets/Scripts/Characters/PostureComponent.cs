@@ -23,6 +23,7 @@ public class PostureComponent : MonoBehaviour
         enemyController = GetComponent<EnemyController>();
         SetPosture(0f);
         StartCoroutine(SetPostureRoutine());
+        StartCoroutine(RecoverPosture());
     }
     private void Update()
     {
@@ -66,8 +67,16 @@ public class PostureComponent : MonoBehaviour
         _targetPosture = 0f;
         enemyController._isStunning = false;
     }
-    public void RecoverPosture(float targetPosture)
+    public IEnumerator RecoverPosture()
     {
-        SetPosture(targetPosture);
+        while (!enemyController._isDead)
+        {
+            if (_posture > 0f)
+            {
+                SetPosture(_posture - 0.075f);
+                _posture = Mathf.Clamp(_posture, 0f, _postureLimit);
+            }
+            yield return new WaitForFixedUpdate();
+        }
     }
 }

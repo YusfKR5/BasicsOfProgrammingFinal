@@ -34,7 +34,7 @@ MonoBehaviour:
           _damageAbsorption: 40
           _knockbackAbsorption: 60
           _blockStaminaCost: 30
-        _parryStaminaReduce: 40
+        _parryStaminaReduce: 50
         _parryWindowStart: 0.05
-        _parryWindowEnd: 0.18
+        _parryWindowEnd: 0.15
         _parryCameraShakeForce: 0.4

@@ -21,9 +21,6 @@ public class PlayerController : MonoBehaviour
     public bool _isMoving;
     public bool _facingRight = true;
     public bool _isGrounded;
-    public bool _isJumping;
-    public bool _isDashing;
-    public bool _isAttacking;
     public bool _canJump = true;
     public bool _isCrouching = false;
     public bool _isStunning = false;
@@ -75,6 +72,7 @@ public class PlayerController : MonoBehaviour
     [HideInInspector] public float _colliderOffsetYWhileCrouching = -0.85f;
     [HideInInspector] public float _colliderSizeYWhileCrouching = 1.4f;
     [HideInInspector] public Vector2 moveVector;
+    private Coroutine _stateSfxRoutine;
     private void Awake()
     {
         _rigidbody.sharedMaterial = _physicsMaterial;
@@ -117,7 +115,7 @@ public class PlayerController : MonoBehaviour
     {
         _stateMachine.FixedUpdate(this);
         GroundCheck();
-        if (!_isDashing && !_isAttacking && !_isCrouching && !_playerCombat._isBlocking && !_isStunning)
+        if (_stateMachine._currentState.allowsMovement)
         {
             Move(moveVector);
             _frontOfPlayer.position = new Vector3(transform.position.x + 2.35f, transform.position.y, transform.position.z);
@@ -135,7 +133,6 @@ public class PlayerController : MonoBehaviour
             SFXManager.instance.PlaySFX(_estusSFX, _audioSource);
             _healthComponent.RecoverHealth(50f);
             _healthPotCount--;
-            _potText.text = _healthPotCount.ToString();
         }
         else
         {
@@ -146,6 +143,7 @@ public class PlayerController : MonoBehaviour
     }
     public void UpdatePotUI()
     {
+        _potText.text = _healthPotCount.ToString();
         if (_healthPotCount == 0)
         {
             _hpPotBGImage.color = UIManager.instace.ChangeColor(135, 135, 135, 225);
@@ -198,34 +196,21 @@ public class PlayerController : MonoBehaviour
         Vector2 dashDirection = _facingRight ? Vector2.right : Vector2.left;
         _rigidbody.linearVelocity = dashDirection * _dashSpeed;
     }
-    public IEnumerator EndJump()
-    {
-        //Called on animation event.
-        while (_isJumping)
-        {
-            if (_isJumping && _isGrounded)
-            {
-                _isJumping = false;
-            }
-            yield return null;
-        }
-    }
     public void EndDash()
     {
         //Called on animation event.
         _rigidbody.linearVelocity = new Vector2(0f, _rigidbody.linearVelocity.y);
-        _isDashing = false;
+        _dashState.Finish();
     }
     public void EndAttack()
     {
         //Called on animation event.
-        _isAttacking = false;
+        _attackState.Finish();
     }
     public bool IsJumpTriggered()
     {
-        if (CanCoyoteJump() && _isGrounded && _playerInput.Player.Jump.WasPressedThisFrame())
+        if (CanCoyoteJump() && _playerInput.Player.Jump.WasPressedThisFrame())
         {
-            _isJumping = true;
             _coyoteTimer = 0f;
             return true;
         }
@@ -235,7 +220,6 @@ public class PlayerController : MonoBehaviour
     {
         if (_playerInput.Player.Dash.WasPressedThisFrame())
         {
-            _isDashing = true;
             return true;
         }
         return false;
@@ -244,7 +228,6 @@ public class PlayerController : MonoBehaviour
     {
         if (_playerInput.Player.Attack.WasPressedThisFrame())
         {
-            _isAttacking = true;
             return true;
         }
         return false;
@@ -287,7 +270,7 @@ public class PlayerController : MonoBehaviour
     }
     public void Flip()
     {
-        if (!_isAttacking && !_isDashing)
+        if (_stateMachine._currentState != _attackState && _stateMachine._currentState != _dashState)
         {
             float scaleX = transform.localScale.x;
             scaleX *= -1f;
@@ -305,6 +288,22 @@ public class PlayerController : MonoBehaviour
     {
         if (enabled) _playerInput.Enable();
         else _playerInput.Disable();
+    }
+    public IEnumerator PlayStateSFX(AudioClip audio)
+    {
+        AudioSource audioSource = _groundCheckTransform.GetComponent<AudioSource>();
+        IState<PlayerController> current = _stateMachine._currentState;
+        audioSource.volume = 1f;
+        SFXManager.instance.PlaySFX(audio, audioSource);
+        yield return new WaitUntil(() => _stateMachine._currentState != current);
+        audioSource.Stop();
+    }
+    public void PlaySFXOnState(AudioClip audio)
+    {
+        Debug.Log($"SFX event: {audio}, state: {_stateMachine._currentState}");
+
+        if (_stateSfxRoutine != null) StopCoroutine(_stateSfxRoutine);
+        _stateSfxRoutine = StartCoroutine(PlayStateSFX(audio));
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {

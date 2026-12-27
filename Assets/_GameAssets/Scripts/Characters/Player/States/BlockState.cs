@@ -3,6 +3,9 @@ using UnityEngine;
 public class BlockState : IState<PlayerController>
 {
     public PlayerCombat playerCombat;
+    public bool allowsMovement => false;
+    public bool IsFinished { get; set; }
+    public void Finish() => IsFinished = true;
     public void EnterState(PlayerController context)
     {
         playerCombat = context._playerCombat;

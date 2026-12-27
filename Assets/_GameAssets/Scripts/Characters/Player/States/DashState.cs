@@ -1,8 +1,12 @@
 public class DashState : IState<PlayerController>
 {
     private bool isAttacked;
+    public bool allowsMovement => false;
+    public bool IsFinished { get; set; }
+    public void Finish() => IsFinished = true;
     public void EnterState(PlayerController context)
     {
+        IsFinished = false;
         context._animManager.PlayAnim("Dash", 0.1f);
         context.Dash();
     }
@@ -18,22 +22,23 @@ public class DashState : IState<PlayerController>
 
     public void UpdateState(PlayerController context)
     {
-        if (context.IsAttackTriggered() && context._isDashing)
+
+        if (context.IsAttackTriggered() && !IsFinished)
         {
             isAttacked = true;
         }
-        if (isAttacked && !context._isDashing)
+        if (isAttacked && IsFinished)
         {
             context.GetComponent<PlayerCombat>()._attackIndex = 1;
             context.ChangeState(context._attackState);
             return;
         }
-        if (!context._isDashing && !context._isMoving)
+        if (IsFinished && !context._isMoving)
         {
             context.ChangeState(context._idleState);
             return;
         }
-        else if (!context._isDashing && context._isMoving)
+        else if (IsFinished && context._isMoving)
         {
             context.ChangeState(context._moveState);
             return;

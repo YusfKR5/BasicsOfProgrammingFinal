@@ -73,7 +73,7 @@ public class PlayerCombat : MonoBehaviour, IDamageable
     {
         if (_playerController._isDead) return;
 
-        if (IsParrySuccesful())
+        if (IsParrySuccesful(damageGiver))
         {
             if (damageGiver.TryGetComponent<IParryable>(out IParryable parryAble))
             {
@@ -92,7 +92,7 @@ public class PlayerCombat : MonoBehaviour, IDamageable
             }
             return;
         }
-        if (IsBlockSuccesful())
+        if (IsBlockSuccesful(damageGiver.transform))
         {
             _impulseShape = CinemachineImpulseDefinition.ImpulseShapes.Bump;
             damage *= ((100 - _blockData._blockDirections[blockDirectionIndex]._damageAbsorption) / 100);
@@ -106,12 +106,16 @@ public class PlayerCombat : MonoBehaviour, IDamageable
             SpawnVFX(_bloodVFX, transform);
 
             float knockbackDirection = Mathf.Sign(transform.position.x - enemy.transform.position.x);
-            _knockbackCoroutine = StartCoroutine(ApplyKnockback(knockbackDirection, enemy._attackData.knockbackForce, enemy._attackData.knockbackDuration));
+            _knockbackCoroutine = StartCoroutine(ApplyKnockback(knockbackDirection, enemy._attackData.knockbackForce, enemy._attackData.knockbackDuration, damageGiver));
         }
         ApplyCameraShake(0.2f, 0.2f, _impulseSource, _impulseShape);
         _healthComponent.targetHealth = _healthComponent.health - damage;
         _healthComponent.targetHealth = Mathf.Clamp(_healthComponent.targetHealth, 0, _healthComponent.maxHealth);
         StartCoroutine(_healthComponent.SetHealth());
+        if (IsBlockSuccesful(damageGiver.transform) && _blockData._blockDirections[blockDirectionIndex]._damageAbsorption == 100)
+        {
+            return;
+        }
         if (_healthComponent.targetHealth <= 0f)
         {
             _playerController.ChangeState(_playerController._deathState);
@@ -125,13 +129,13 @@ public class PlayerCombat : MonoBehaviour, IDamageable
 
         _defeatPanel.SetActive(true);
     }
-    public IEnumerator ApplyKnockback(float direction, float force, float duration)
+    public IEnumerator ApplyKnockback(float direction, float force, float duration, GameObject damageGiver)
     {
-        if (IsParrySuccesful())
+        if (IsParrySuccesful(damageGiver))
         {
             yield break;
         }
-        if (IsBlockSuccesful())
+        if (IsBlockSuccesful(damageGiver.transform))
         {
             force *= ((100 - _blockData._blockDirections[blockDirectionIndex]._knockbackAbsorption) / 100);
         }
@@ -151,16 +155,16 @@ public class PlayerCombat : MonoBehaviour, IDamageable
 
         _knockbackCoroutine = null;
     }
-    public float GetTheAngleBetweenPlayerAndEnemy()
+    public float GetTheAngleBetweenPlayerAndTranfom(Transform target)
     {
         bool facingRight = GetComponent<PlayerController>()._facingRight;
         if (facingRight)
         {
-            return Vector2.SignedAngle(transform.right, enemy.transform.position - transform.position);
+            return Vector2.SignedAngle(transform.right, target.transform.position - transform.position);
         }
         else
         {
-            return - Vector2.SignedAngle(-transform.right, enemy.transform.position - transform.position);
+            return - Vector2.SignedAngle(-transform.right, target.transform.position - transform.position);
         }
     }
     public IEnumerator ParryWindow(float parryWindowStart)
@@ -175,11 +179,11 @@ public class PlayerCombat : MonoBehaviour, IDamageable
             yield return null;
         }
     }
-    public bool IsParrySuccesful()
+    public bool IsParrySuccesful(GameObject damageGiver)
     {
         _isParried = false;
 
-        _isParried = IsBlockSuccesful() &&_isBlocking && _parryTimer < _blockData._parryWindowEnd;
+        _isParried = IsBlockSuccesful(damageGiver.transform) &&_isBlocking && _parryTimer < _blockData._parryWindowEnd;
 
         return _isParried;
     }
@@ -188,7 +192,7 @@ public class PlayerCombat : MonoBehaviour, IDamageable
         if (_parryCoroutine != null) StopCoroutine(_parryCoroutine);
         _parryCoroutine = StartCoroutine(ParryWindow(_blockData._parryWindowStart));
     }
-    public bool IsBlockSuccesful()
+    public bool IsBlockSuccesful(Transform blockTarget)
     {
         bool isBlocked = false;
         blockDirectionIndex = 0;
@@ -196,7 +200,7 @@ public class PlayerCombat : MonoBehaviour, IDamageable
         {
             float minAngle = blockDirection._minBlockAngle;
             float maxAngle = blockDirection._maxBlockAngle;
-            if (GetTheAngleBetweenPlayerAndEnemy() >= minAngle && GetTheAngleBetweenPlayerAndEnemy() <= maxAngle && _isBlocking)
+            if (GetTheAngleBetweenPlayerAndTranfom(blockTarget) >= minAngle && GetTheAngleBetweenPlayerAndTranfom(blockTarget) <= maxAngle && _isBlocking)
             {
                 isBlocked = true; break;
             }
@@ -218,14 +222,6 @@ public class PlayerCombat : MonoBehaviour, IDamageable
             SFXManager.instance.PlaySFX(_weaponData.attackDatas[_attackIndex].AttackSFX, _audioSource); 
         }
         StartHitStop(_weaponData.attackDatas[attackDataIndexInWeaponData].hitStop);
-    }
-    public IEnumerator PlaySFXOnState(AudioClip audio)
-    {
-        IState<PlayerController> current = _playerController._stateMachine._currentState;
-        _audioSource.volume = 0.7f;
-        _audioSource.PlayOneShot(audio);
-        yield return new WaitUntil(() => _playerController._stateMachine._currentState != current);
-        _audioSource.Stop();
     }
     public void PlaySFXOnAnimation(AudioClip audio)
     {

@@ -2,6 +2,10 @@ using UnityEngine;
 
 public class EnemyIdleState : IState<EnemyController>
 {
+    public bool allowsMovement => true;
+    public bool IsFinished { get; set; }
+    public void Finish() => IsFinished = true;
+
     public void EnterState(EnemyController context)
     {
         context._rigidbody.linearVelocity = Vector2.zero;
