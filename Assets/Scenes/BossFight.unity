@@ -2026,8 +2026,8 @@ GameObject:
   - component: {fileID: 409992058}
   - component: {fileID: 409992059}
   - component: {fileID: 409992060}
-  - component: {fileID: 409992061}
   - component: {fileID: 409992062}
+  - component: {fileID: 409992061}
   - component: {fileID: 409992063}
   - component: {fileID: 409992064}
   m_Layer: 6

@@ -104,11 +104,14 @@ public class EnemyAI : MonoBehaviour
     {
         StopAI();
         AILoop = StartCoroutine(EnemyAIRoutine());
+        _enemyController._postureComponent._postureRecoverRoutine = StartCoroutine(_enemyController._postureComponent.RecoverPosture());
     }
 
     public void StopAI()
     {
+        AILoop = null;
         StopAllCoroutines();
+        _enemyController._postureComponent.StopAllCoroutines();
         _enemyController.StopAllCoroutines();
 
         if (_enemyController._isDead) return;

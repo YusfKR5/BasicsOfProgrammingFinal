@@ -37,6 +37,7 @@ public class PhaseTransition : MonoBehaviour
         yield return new WaitForSeconds(0.4f);
         _healthComponent.RecoverHealth(_healthComponent.maxHealth);
         _postureComponent.SetPosture(0f);
+        StartCoroutine(_postureComponent.RecoverPosture());
         StartCoroutine(_enemyController.GoMoveState(_midScreen));
 
         yield return new WaitForSeconds(0.1f);

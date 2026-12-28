@@ -18,12 +18,14 @@ public class PostureComponent : MonoBehaviour
     public Image _postureImage2;
     public GameObject _postureBar;
 
+    public Coroutine _postureRecoverRoutine;
+
     private void Awake()
     {
         enemyController = GetComponent<EnemyController>();
         SetPosture(0f);
         StartCoroutine(SetPostureRoutine());
-        StartCoroutine(RecoverPosture());
+        _postureRecoverRoutine = StartCoroutine(RecoverPosture());
     }
     private void Update()
     {
