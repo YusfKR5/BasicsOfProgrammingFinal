@@ -13,6 +13,7 @@ public class StateMachine<TContext>
     }
     public void ChangeState(TContext context, IState<TContext> newState)
     {
+        Debug.Log($"[{Time.frameCount}] {_currentState.GetType().Name} -> {newState.GetType().Name}");
         _currentState.ExitState(context);
         _previousState = _currentState;
         _currentState = newState;

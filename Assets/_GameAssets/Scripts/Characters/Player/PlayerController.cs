@@ -2,6 +2,7 @@ using DG.Tweening;
 using System;
 using System.Collections;
 using TMPro;
+using Unity.Cinemachine;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Audio;
@@ -17,9 +18,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float _coyoteTime = 0.1f;
     private float _coyoteTimer;
     public int _healthPotCount = 1;
-    [SerializeField] private float _wallJumpForceX = 6f;
-    [SerializeField] private float _edgeGrabLockTime = 0.2f;
+    [SerializeField] private float _wallJumpForceX;
+    public float _edgeGrabLockTime = 0.2f;
     public float _edgeGrabLockTimer;
+    [SerializeField] private float _climbDuration = 1.2f;
 
     [Header("Checks")]
     public bool _isMoving;
@@ -31,6 +33,8 @@ public class PlayerController : MonoBehaviour
     public bool _isDead = false;
     public bool _onWall;
     public bool _edgeGrabLock;
+    public bool _isClimbing;
+    public bool _isWallJumpLocked;
 
     [Header("SFX")]
     public AudioClip _estusSFX;
@@ -43,6 +47,7 @@ public class PlayerController : MonoBehaviour
     public Transform _hpPotUI;
     public Transform _grabbedEdge;
     public Transform _hand;
+    public CinemachineCamera _camera;
 
     public TMP_Text _potText;
     public Image _hpPotBGImage;
@@ -70,6 +75,7 @@ public class PlayerController : MonoBehaviour
     public BlockState _blockState;
     public DeathState _deathState;
     public OnWallState _onWallState;
+    public WallJumpState _wallJumpState;
 
     [Header("LayerMask")]
     public LayerMask _groundLayer;
@@ -86,6 +92,7 @@ public class PlayerController : MonoBehaviour
     [HideInInspector] public float _colliderSizeYWhileCrouching = 1.4f;
     [HideInInspector] public Vector2 moveVector;
     private Coroutine _stateSfxRoutine;
+    private RigidbodyInterpolation2D _oldInterpolation;
     private void Awake()
     {
         _rigidbody.sharedMaterial = _physicsMaterial;
@@ -104,6 +111,7 @@ public class PlayerController : MonoBehaviour
         _blockState = new BlockState();
         _deathState = new DeathState();
         _onWallState = new OnWallState();
+        _wallJumpState = new WallJumpState();
 
         _stateMachine.Initialize(this, _idleState);
 
@@ -213,22 +221,85 @@ public class PlayerController : MonoBehaviour
     }
     public void WallJump()
     {
+        ResetClimb();
 
-        if (_facingRight && _playerInput.Player.Move.ReadValue<Vector2>().x < 0f || !_facingRight && _playerInput.Player.Move.ReadValue<Vector2>().x > 0f)
-        {
-            float direction = _facingRight ? -1f : 1f;
-            Flip();
-            _rigidbody.AddForce(new Vector2(direction * _wallJumpForceX, _jumpForce * 1.2f), ForceMode2D.Impulse);
-            _edgeGrabLockTimer = _edgeGrabLockTime;
-            LeaveWall();
-        }
-        else
-        {
-            ChangeState(_idleState);
-            _edgeGrabLockTimer = _edgeGrabLockTime;
-            LeaveWall();
-        }
+        float direction = _facingRight ? -1f : 1f;
+        Flip();
+
+        _rigidbody.position += new Vector2(direction * 0.15f, 0f); // duvardan ayýr
+        _rigidbody.linearVelocity = Vector2.zero;
+        _rigidbody.AddForce(new Vector2(direction * _wallJumpForceX, _jumpForce * 1.2f), ForceMode2D.Impulse);
+
+        _edgeGrabLockTimer = _edgeGrabLockTime;
+
+        Bounds b = _collider.bounds;
+        RaycastHit2D ceiling = Physics2D.BoxCast(b.center, b.size * 0.9f, 0f, Vector2.up, 0.5f, _groundLayer);
+
+        if (ceiling.collider != null)
+            StartCoroutine(IgnoreWall(ceiling.collider));
+
+        LeaveWall();
     }
+    private IEnumerator IgnoreWall(Collider2D wall)
+    {
+        Physics2D.IgnoreCollision(_collider, wall, true);
+        yield return new WaitForSeconds(0.2f);
+        Physics2D.IgnoreCollision(_collider, wall, false);
+    }
+
+    public void ClimbWall()
+    {
+        if (_isClimbing || _grabbedEdge == null || _onWallState.onWallTimer <= 0.25f) return;
+        if (!_grabbedEdge.GetComponent<ClimpableCheck>().isClimpable) return;
+        _isClimbing = true;
+
+        _rigidbody.DOKill();
+        _rigidbody.linearVelocity = Vector2.zero;
+        _rigidbody.bodyType = RigidbodyType2D.Kinematic;
+        _oldInterpolation = _rigidbody.interpolation;
+        _rigidbody.interpolation = RigidbodyInterpolation2D.None; // ýþýnlanma yumuþatýlmasýn
+
+        _animManager.PlayAnim("Climb");
+    }
+
+    // Animation event
+    public void ClimbStep(int frame)
+    {
+        if (!_isClimbing) return;
+
+        Vector2 step = frame switch
+        {
+            2 or 3 => new Vector2(0f, 1.3f / 3f + 0.1f),
+            4 => new Vector2(0f, 1.3f / 3f + 0.5f),
+            5 => new Vector2(0.65f, 0.15f),  // sadece x
+            7 => new Vector2(0f, 0.81f),  // sadece y
+            _ => Vector2.zero
+        };
+
+        step.x *= _facingRight ? 1f : -1f;
+        transform.position += (Vector3)step;
+    }
+
+    // Animation event
+    public void EndClimb()
+    {
+        if (!_isClimbing) return;
+        _isClimbing = false;
+
+        _rigidbody.bodyType = RigidbodyType2D.Dynamic;
+        _rigidbody.interpolation = _oldInterpolation;
+        _edgeGrabLockTimer = _edgeGrabLockTime;
+        LeaveWall();
+        ChangeState(_idleState);
+    }
+    public void ResetClimb()
+{
+    if (!_isClimbing) return;
+    _isClimbing = false;
+
+    _rigidbody.bodyType = RigidbodyType2D.Dynamic;
+    _rigidbody.interpolation = _oldInterpolation;
+}
     public void Dash()
     {
         Vector2 dashDirection = _facingRight ? Vector2.right : Vector2.left;
@@ -350,19 +421,27 @@ public class PlayerController : MonoBehaviour
     public void PlayEdgeIdleAnim()
     {
         //Called on animation event.
+        if (_stateMachine._currentState != _onWallState || _isClimbing) return;
         _animManager.PlayAnim("Edge-Idle");
     }
     public void LeaveWall()
     {
-        _onWall = false;
         _grabbedEdge = null;
         _rigidbody.sharedMaterial = _physicsMaterial;
         _collider.sharedMaterial = _physicsMaterial;
+        _onWall = false;
+    }
+    private void OnCollisionEnter2D(Collision2D c)
+    {
+        Debug.Log($"çarptý: {c.collider.name} normal={c.GetContact(0).normal}");
     }
     private void OnCollisionStay2D(Collision2D collision)
     {
+
         if (collision.gameObject.CompareTag("Wall"))
         {
+            if (_isClimbing || _stateMachine._currentState == _onWallState) return;
+
             Transform edge1 = collision.transform.Find("Edge");
             Transform edge2 = collision.transform.Find("Edge1");
 
@@ -371,11 +450,16 @@ public class PlayerController : MonoBehaviour
 
             Transform edge = d1 < d2 ? edge1 : edge2;
 
-            if (Mathf.Min(d1, d2) <= 1f && _edgeGrabLockTimer <= 0f)
+            if (Mathf.Min(d1, d2) <= 1.3f && _edgeGrabLockTimer <= 0f)
             {
-                _grabbedEdge = edge;
-                ChangeState(_onWallState);
-                return;
+                float toEdge = edge.position.x - transform.position.x;
+
+                if (_facingRight ? toEdge > 0f : toEdge < 0f) // sadece köþeye bakýyorsa tutun
+                {
+                    _grabbedEdge = edge;
+                    ChangeState(_onWallState);
+                    return;
+                }
             }
 
             _rigidbody.sharedMaterial = _physicsMaterialOnWall;

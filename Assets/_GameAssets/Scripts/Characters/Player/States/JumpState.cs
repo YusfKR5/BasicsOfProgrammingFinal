@@ -1,3 +1,5 @@
+using UnityEngine;
+
 public class JumpState : IState<PlayerController>
 {
     public bool allowsMovement => true;
@@ -7,14 +9,7 @@ public class JumpState : IState<PlayerController>
     {
         IsFinished = false;
         context._animManager.PlayAnim("Jump", 0.1f);
-        if (context._onWall)
-        {
-            context.WallJump();
-        }
-        else
-        {
-            context.Jump();
-        }
+        context.Jump();
     }
 
     public void ExitState(PlayerController context)

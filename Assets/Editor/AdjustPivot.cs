@@ -21,7 +21,7 @@ public static class AdjustPivot
             foreach (var r in rects)
             {
                 r.alignment = SpriteAlignment.Custom;
-                r.pivot = new Vector2(0.4961632f, 0.519549f);
+                r.pivot = new Vector2(0.5564178f, 0.5752124f);
             }
 
             data.SetSpriteRects(rects);
