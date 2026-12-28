@@ -11,7 +11,6 @@ public class UIManager : MonoBehaviour
         if (instace == null)
         {
             instace = this;
-            DontDestroyOnLoad(gameObject);
         }
         else
         {

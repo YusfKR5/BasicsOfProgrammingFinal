@@ -17,6 +17,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float _coyoteTime = 0.1f;
     private float _coyoteTimer;
     public int _healthPotCount = 1;
+    [SerializeField] private float _wallJumpForceX = 6f;
+    [SerializeField] private float _edgeGrabLockTime = 0.2f;
+    public float _edgeGrabLockTimer;
 
     [Header("Checks")]
     public bool _isMoving;
@@ -27,6 +30,7 @@ public class PlayerController : MonoBehaviour
     public bool _isStunning = false;
     public bool _isDead = false;
     public bool _onWall;
+    public bool _edgeGrabLock;
 
     [Header("SFX")]
     public AudioClip _estusSFX;
@@ -37,6 +41,9 @@ public class PlayerController : MonoBehaviour
     public Transform _frontOfPlayer;
     public Transform _behindOfPlayer;
     public Transform _hpPotUI;
+    public Transform _grabbedEdge;
+    public Transform _hand;
+
     public TMP_Text _potText;
     public Image _hpPotBGImage;
     public Image _hpPotImage;
@@ -62,6 +69,7 @@ public class PlayerController : MonoBehaviour
     public HurtState _hurtState;
     public BlockState _blockState;
     public DeathState _deathState;
+    public OnWallState _onWallState;
 
     [Header("LayerMask")]
     public LayerMask _groundLayer;
@@ -95,6 +103,7 @@ public class PlayerController : MonoBehaviour
         _hurtState = new HurtState();
         _blockState = new BlockState();
         _deathState = new DeathState();
+        _onWallState = new OnWallState();
 
         _stateMachine.Initialize(this, _idleState);
 
@@ -117,6 +126,10 @@ public class PlayerController : MonoBehaviour
         MoveInputHandler();
         UsePot();
         UpdatePotUI();
+        _edgeGrabLockTimer -= Time.deltaTime;
+        _edgeGrabLockTimer = Mathf.Clamp(_edgeGrabLockTimer, 0f, _edgeGrabLockTime);
+
+        _edgeGrabLock = _edgeGrabLockTimer != 0f;
     }
     private void FixedUpdate()
     {
@@ -198,6 +211,24 @@ public class PlayerController : MonoBehaviour
         _rigidbody.AddForce(Vector2.up * _jumpForce, ForceMode2D.Impulse);
         float timer = _coyoteTime;
     }
+    public void WallJump()
+    {
+
+        if (_facingRight && _playerInput.Player.Move.ReadValue<Vector2>().x < 0f || !_facingRight && _playerInput.Player.Move.ReadValue<Vector2>().x > 0f)
+        {
+            float direction = _facingRight ? -1f : 1f;
+            Flip();
+            _rigidbody.AddForce(new Vector2(direction * _wallJumpForceX, _jumpForce * 1.2f), ForceMode2D.Impulse);
+            _edgeGrabLockTimer = _edgeGrabLockTime;
+            LeaveWall();
+        }
+        else
+        {
+            ChangeState(_idleState);
+            _edgeGrabLockTimer = _edgeGrabLockTime;
+            LeaveWall();
+        }
+    }
     public void Dash()
     {
         Vector2 dashDirection = _facingRight ? Vector2.right : Vector2.left;
@@ -277,7 +308,7 @@ public class PlayerController : MonoBehaviour
     }
     public void Flip()
     {
-        if (_stateMachine._currentState != _attackState && _stateMachine._currentState != _dashState)
+        if (_stateMachine._currentState != _attackState && _stateMachine._currentState != _dashState && _stateMachine._currentState != _onWallState)
         {
             float scaleX = transform.localScale.x;
             scaleX *= -1f;
@@ -309,11 +340,44 @@ public class PlayerController : MonoBehaviour
         if (_stateSfxRoutine != null) StopCoroutine(_stateSfxRoutine);
         _stateSfxRoutine = StartCoroutine(PlayStateSFX(audio));
     }
-    private void OnCollisionEnter2D(Collision2D collision)
+    public void MoveHandToEdge()
+    {
+        if (_grabbedEdge == null) return;
+
+        Vector3 distance = _grabbedEdge.position - _hand.position;
+        _rigidbody.DOMove(_rigidbody.position + (Vector2)distance, 0.2f).SetUpdate(UpdateType.Fixed).WaitForCompletion();
+    }
+    public void PlayEdgeIdleAnim()
+    {
+        //Called on animation event.
+        _animManager.PlayAnim("Edge-Idle");
+    }
+    public void LeaveWall()
+    {
+        _onWall = false;
+        _grabbedEdge = null;
+        _rigidbody.sharedMaterial = _physicsMaterial;
+        _collider.sharedMaterial = _physicsMaterial;
+    }
+    private void OnCollisionStay2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Wall"))
         {
-            _onWall = true;
+            Transform edge1 = collision.transform.Find("Edge");
+            Transform edge2 = collision.transform.Find("Edge1");
+
+            float d1 = edge1 != null ? Vector2.Distance(transform.position, edge1.position) : float.MaxValue;
+            float d2 = edge2 != null ? Vector2.Distance(transform.position, edge2.position) : float.MaxValue;
+
+            Transform edge = d1 < d2 ? edge1 : edge2;
+
+            if (Mathf.Min(d1, d2) <= 1f && _edgeGrabLockTimer <= 0f)
+            {
+                _grabbedEdge = edge;
+                ChangeState(_onWallState);
+                return;
+            }
+
             _rigidbody.sharedMaterial = _physicsMaterialOnWall;
             _collider.sharedMaterial = _physicsMaterialOnWall;
         }
@@ -322,7 +386,6 @@ public class PlayerController : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Wall"))
         {
-            _onWall = false;
             _rigidbody.sharedMaterial = _physicsMaterial;
             _collider.sharedMaterial = _physicsMaterial;
         }

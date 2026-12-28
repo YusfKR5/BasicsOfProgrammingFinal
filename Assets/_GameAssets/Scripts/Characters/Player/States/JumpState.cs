@@ -7,7 +7,14 @@ public class JumpState : IState<PlayerController>
     {
         IsFinished = false;
         context._animManager.PlayAnim("Jump", 0.1f);
-        context.Jump();
+        if (context._onWall)
+        {
+            context.WallJump();
+        }
+        else
+        {
+            context.Jump();
+        }
     }
 
     public void ExitState(PlayerController context)
@@ -20,10 +27,17 @@ public class JumpState : IState<PlayerController>
 
     public void UpdateState(PlayerController context)
     {
+        if (context._onWall && !context._edgeGrabLock)
+        {
+            context.ChangeState(context._onWallState);
+            Finish();
+            return;
+        }
+
         bool landed = context._isGrounded && context._rigidbody.linearVelocityY <= 0.01f;
         if (!landed) return;
 
-        IsFinished = true;
+        Finish();
 
         if (IsFinished && !context._isMoving)
         {
