@@ -196,7 +196,7 @@ AnimationClip:
   - time: 0
     functionName: PlaySFXOnState
     data: 
-    objectReferenceParameter: {fileID: 8300000, guid: 6f41f870aa502c646a28781c63b5b9af, type: 3}
+    objectReferenceParameter: {fileID: 8300000, guid: 2b1d8d845c794e5499a20d3668e0bc42, type: 3}
     floatParameter: 0
     intParameter: 0
     messageOptions: 0
