@@ -4,9 +4,9 @@ using UnityEngine;
 
 public class Projectile : MonoBehaviour, IParryable
 {
+    public AttackData _attackData;
     private PlayerCombat player;
     public float speed;
-    public float damage;
     public float disableDelay = 4f;
     public string targetTag;
     private void Awake()
@@ -17,7 +17,7 @@ public class Projectile : MonoBehaviour, IParryable
     {
         targetTag = "Player";
         speed = 15f;
-        damage = 20f;
+        _attackData.damage = 20f;
         StartCoroutine(SetDisabled(disableDelay));
         transform.position = SetPosition();
         SetRotation();
@@ -60,11 +60,11 @@ public class Projectile : MonoBehaviour, IParryable
     {
         if (collision.CompareTag(targetTag))
         {
-            collision.GetComponent<IDamageable>().TakeDamage(damage, 0f, gameObject);
+            collision.GetComponent<IDamageable>().TakeDamage(gameObject, _attackData);
             if(collision.TryGetComponent<PostureComponent>(out PostureComponent posture))
             {
                 posture.AddToPosture(30f);
-                CameraEffectsManager.instance.ShakeCamera(0.5f, 0.2f, collision.GetComponent<CinemachineImpulseSource>(), CinemachineImpulseDefinition.ImpulseShapes.Explosion);
+                CameraEffectsManager.instance.ShakeCamera(_attackData.cameraShakeForce, 0.3f, collision.GetComponent<CinemachineImpulseSource>(), CinemachineImpulseDefinition.ImpulseShapes.Explosion);
                 StartCoroutine(player.HitStop(0.15f));
             }
         }
@@ -75,7 +75,7 @@ public class Projectile : MonoBehaviour, IParryable
         if (player.IsBlockSuccesful(transform))
         {
             speed = 20f;
-            damage = 40f;
+            _attackData.damage = 40f;
             targetTag = "Enemy";
             transform.up = -transform.up;
         }

@@ -20,5 +20,5 @@ MonoBehaviour:
   staminaCost: 30
   postureDamage: 20
   cameraShakeForce: 0
-  AttackVFX: {fileID: 0}
+  AttackVFX: {fileID: 3042519775331041172, guid: 841004c4c6a39e244abe2257394de913, type: 3}
   AttackSFX: {fileID: 8300000, guid: 28a6de096496ec14ca447c259eb9f1be, type: 3}

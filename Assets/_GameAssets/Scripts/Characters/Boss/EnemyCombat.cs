@@ -1,23 +1,21 @@
+using System;
 using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 
-public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
+public class EnemyCombat : DeathDifferantier, IDamageable, IParryable
 {
     [Header("Components")]
-    public EnemyController _enemyController;
+    [SerializeField] private EnemyController _enemyController;
     public HealthComponent _healthComponent;
     public PostureComponent _postureComponent;
     public MusicManager _musicManager;
     public SpawnManager _spawnManager;
     public AudioSource _audioSource;
     public DamagePopupGenerator _damagePopupGenerator;
-    public PhaseTransition _phaseTransition;
-    public EnemyAI _enemyAI;
 
     [Header("GameObjects")]
     public PlayerCombat _player;
-    public GameObject _victoryPanel;
 
     [Header("Transforms")]
     public Transform _midScreen;
@@ -28,8 +26,8 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
     public GameObject _bloodVFX;
 
     [Header("Datas")]
-    public AttackData _attackData;
-    public AttackData _phase1AttackData;
+    public AttackData[] _attackDatas;
+    public int _currentAttackIndex;
 
     public Coroutine _knockbackCoroutine;
 
@@ -38,7 +36,9 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
 
     public bool _isParryable = false;
 
-    private Color originalColor;
+    protected Color originalColor;
+
+    public event Action EnemyDeath;
 
     public enum IsParryableState
     {
@@ -47,36 +47,36 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
     }
     private void OnEnable()
     {
-        _victoryPanel.SetActive(false);
         originalColor = GetComponent<SpriteRenderer>().color;
-        _attackData = _phase1AttackData;
     }
     private void OnDisable()
     {
     }
-    public void Attack()
+    public void Attack(int index)
     {
         //Called on animation event.
+        _currentAttackIndex = index;
         Collider2D player = Physics2D.OverlapBox(_attackTransform.position, _attackSize, 0f, LayerMask.GetMask("Player"));
+        AttackData currentAttackData = _attackDatas[index];
         if (player != null)
         {
-            player.GetComponent<IDamageable>().TakeDamage(_attackData.damage, _attackData.postureDamage, gameObject);
-            SFXManager.instance.PlaySFX(_attackData.AttackSFX, _audioSource);
+            player.GetComponent<IDamageable>().TakeDamage(gameObject, currentAttackData);
+            SFXManager.instance.PlaySFX(currentAttackData.AttackSFX, _audioSource);
         }
     }
-    public void TakeDamage(float damage, float postureDamage, GameObject damageGiver)
+    public void TakeDamage(GameObject damageGiver, AttackData attackData)
     {
         if (_enemyController._isDead) return;
 
         SpawnVFX(_player._weaponData.attackDatas[_player._attackIndex].AttackVFX, _player._attackOrigin);
         SpawnVFX(_bloodVFX, transform);
-        _damagePopupGenerator.CreatePupUp(transform.position, damage.ToString());
+        _damagePopupGenerator.CreatePupUp(transform.position, attackData.damage.ToString());
 
         float knockbackDirection = Mathf.Sign(transform.position.x - _player.transform.position.x);
         _knockbackCoroutine = StartCoroutine(ApplyKnockback(knockbackDirection, _player.currentAttackData.knockbackForce, _player.currentAttackData.knockbackDuration));
 
-        _enemyController._postureComponent.AddToPosture(postureDamage);
-        _healthComponent.targetHealth = _healthComponent.health - damage;
+        _enemyController._postureComponent.AddToPosture(attackData.postureDamage);
+        _healthComponent.targetHealth = _healthComponent.health - attackData.damage;
         _healthComponent.targetHealth = Mathf.Clamp(_healthComponent.targetHealth, 0, _healthComponent.maxHealth);
 
         StartCoroutine(_healthComponent.SetHealth());
@@ -109,31 +109,17 @@ public class EnemyCombat : MonoBehaviour, IDamageable, IParryable
 
         _knockbackCoroutine = null;
     }
-    public void Death()
+    public override void Death()
     {
         _musicManager.StartFadeOut();
         _enemyController._isDead = true;
         _enemyController._animManager.PlayAnim("Death");
-        _enemyAI.StopAI();
-        if (_enemyController._isPhase2)
-        {
-            OnDeath();
-        }
-    }
-    public void OnDeath()
-    {
-        LightningGenerator[] supports = FindObjectsByType<LightningGenerator>(FindObjectsSortMode.None);
-
-        foreach (LightningGenerator generator in supports)
-        {
-            generator._line.enabled = false;
-        }
-        _victoryPanel.SetActive(true);
+        EnemyDeath?.Invoke();
         Destroy(gameObject, 1f);
     }
     public void SpawnVFX(GameObject VFX, Transform transform)
     {
-        if(VFX == null || transform == null) return;
+        if (VFX == null || transform == null) return;
         SpawnManager.instance.SpawnGameObject(VFX, transform);
     }
     public void PlaySFXOnAnimation(AudioClip audio)

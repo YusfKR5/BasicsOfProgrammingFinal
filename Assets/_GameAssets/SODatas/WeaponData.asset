@@ -26,7 +26,7 @@ MonoBehaviour:
         _name: Block Data
         _blockVFXPrefab: {fileID: 3042519775331041172, guid: 841004c4c6a39e244abe2257394de913, type: 3}
         _blockSFXPrefab: {fileID: 8300000, guid: afcc6ce21709b0d4f95679219fac3292, type: 3}
-        _parryVFXPrefab: {fileID: 3022102558446658867, guid: cd3d579a2d65b3241a1812f639db37ec, type: 3}
+        _parryVFXPrefab: {fileID: 1226031520979461127, guid: 9c692d73cd82e0d409bec909e987a5b8, type: 3}
         _parrySFXPrefab: {fileID: 8300000, guid: 5387d1fa666932e4aad791fcb84ac041, type: 3}
         _blockDirections:
         - _minBlockAngle: -45
@@ -34,7 +34,7 @@ MonoBehaviour:
           _damageAbsorption: 40
           _knockbackAbsorption: 60
           _blockStaminaCost: 30
-        _parryStaminaReduce: 50
+        _parryStaminaReduce: 40
         _parryWindowStart: 0.05
         _parryWindowEnd: 0.15
         _parryCameraShakeForce: 0.4

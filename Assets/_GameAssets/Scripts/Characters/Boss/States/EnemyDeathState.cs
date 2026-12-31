@@ -8,7 +8,7 @@ public class EnemyDeathState : IState<EnemyController>
     public void Finish() => IsFinished = true;
     public void EnterState(EnemyController context)
     {
-        context.GetComponent<IDamageable>().Death();
+        context.GetComponent<IKillable>().Death();
     }
     public void UpdateState(EnemyController context)
     {

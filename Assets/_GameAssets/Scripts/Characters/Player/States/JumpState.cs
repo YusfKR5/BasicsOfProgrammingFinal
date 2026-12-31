@@ -29,6 +29,13 @@ public class JumpState : IState<PlayerController>
             return;
         }
 
+        if (context.IsDashTriggered())
+        {
+            context.ChangeState(context._dashState);
+            Finish();
+            return;
+        }
+
         bool landed = context._isGrounded && context._rigidbody.linearVelocityY <= 0.01f;
         if (!landed) return;
 

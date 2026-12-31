@@ -16,11 +16,11 @@ public class SupportTower : MonoBehaviour, IDamageable
         Destroy(gameObject, 1.5f);
     }
 
-    public void TakeDamage(float damagefloat,float postureDamage, GameObject damageGiver)
+    public void TakeDamage(GameObject damageGiver, AttackData attackData)
     {
         SFXManager.instance.PlaySFX(_damageSFX, _audioSource);
         StartCoroutine(DamageEffect());
-        _healthComponent.health -= damagefloat;
+        _healthComponent.health -= attackData.damage;
         if (_healthComponent.health <= 0)
         {
             _healthComponent.health = 0f;

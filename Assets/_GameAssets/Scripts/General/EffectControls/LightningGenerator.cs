@@ -14,13 +14,13 @@ public class LightningGenerator : MonoBehaviour
     float _seed;
 
     [HideInInspector] public SupportTower _supportTower;
-    [HideInInspector] public EnemyAI _enemyAI;
+    [HideInInspector] public BossAI _bossAI;
 
     public HealthComponent bossHealth;
 
     void Awake()
     {
-        _enemyAI = end.GetComponent<EnemyAI>();
+        _bossAI = end.GetComponent<BossAI>();
         _supportTower = GetComponent<SupportTower>();
         _line = GetComponent<LineRenderer>();
         _seed = Random.value * 100f;  // her kol farklý olsun
@@ -33,7 +33,7 @@ public class LightningGenerator : MonoBehaviour
             _line.enabled = false;
             return;
         }
-        if (_enemyAI.AILoop == null)
+        if (_bossAI.AILoop == null)
         {
             _line.enabled = false;
             return;

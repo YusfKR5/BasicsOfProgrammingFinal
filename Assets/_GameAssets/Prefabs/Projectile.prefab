@@ -175,9 +175,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2f8ea024beac0e4486d26ec940abc3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
+  _attackData: {fileID: 11400000, guid: 30e2d37145a723c4b99c8ab12a935fdf, type: 2}
   speed: 28
   damage: 20
   disableDelay: 4
+  targetTag: 
 --- !u!50 &5200880851072214506
 Rigidbody2D:
   serializedVersion: 5

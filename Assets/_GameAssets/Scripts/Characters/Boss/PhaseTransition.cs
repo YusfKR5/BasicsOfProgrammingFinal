@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 
@@ -17,11 +18,10 @@ public class PhaseTransition : MonoBehaviour
     public Transform _secondPhaseStart;
     public Transform _midScreen;
 
-    [Header("Datas")]
-    public AttackData _phase2AttackData;
-
     [Header("Timings")]
     public float _durationBefore2ndPhase;
+
+    public event Action PhaseStart;
     public IEnumerator TranslateToPhase2()
     {
         _enemyController._isDead = false;
@@ -34,10 +34,11 @@ public class PhaseTransition : MonoBehaviour
 
         _enemyController._player.SetInputHandler(false);
         SetPropsTo2ndPhase();
-        yield return new WaitForSeconds(0.4f);
+        yield return new WaitForSeconds(0.2f);
+        PhaseStart?.Invoke();
+        yield return new WaitForSeconds(0.2f);
         _healthComponent.RecoverHealth(_healthComponent.maxHealth);
         _postureComponent.SetPosture(0f);
-        StartCoroutine(_postureComponent.RecoverPosture());
         StartCoroutine(_enemyController.GoMoveState(_midScreen));
 
         yield return new WaitForSeconds(0.1f);
@@ -48,7 +49,6 @@ public class PhaseTransition : MonoBehaviour
         {
             generator._line.enabled = true;
         }
-
         CutsceneManager.instance._phase2TransitionCutscene.Play();
 
         yield return null;
@@ -57,6 +57,5 @@ public class PhaseTransition : MonoBehaviour
     {
         _healthComponent.maxHealth = _secondPhaseMaxHealth;
         _postureComponent._postureLimit = _secondPhasePostureLimit;
-        _enemyCombat._attackData = _phase2AttackData;
     }
 }

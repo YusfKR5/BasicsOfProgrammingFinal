@@ -26,19 +26,25 @@ public class WallJumpState : IState<PlayerController>
 
     public void UpdateState(PlayerController context)
     {
-
-        bool landed = context._isGrounded && context._rigidbody.linearVelocityY <= 0.01f;
-        if (!landed && !context._onWall) return;
-
+        if (context.IsDashTriggered())
+        {
+            context.ChangeState(context._dashState);
+            Finish();
+            return;
+        }
         if (context._onWall)
         {
             Finish();
             context.ChangeState(context._onWallState);
+            return;
         }
+        bool landed = context._isGrounded && context._rigidbody.linearVelocityY <= 0.01f;
+        if (!landed && !context._onWall) return;
         else if (landed)
         {
             Finish();
             context.ChangeState(context._idleState);
+            return;
         }
     }
 }

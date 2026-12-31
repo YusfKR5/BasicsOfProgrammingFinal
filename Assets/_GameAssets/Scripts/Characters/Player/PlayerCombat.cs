@@ -3,10 +3,9 @@ using System.Collections;
 using Unity.Cinemachine;
 using UnityEngine;
 
-public class PlayerCombat : MonoBehaviour, IDamageable
+public class PlayerCombat : MonoBehaviour, IDamageable, IKillable
 {
     [Header("GameObjects")]
-    public EnemyCombat enemy;
     public GameObject _defeatPanel;
 
     [Header("Components")]
@@ -69,7 +68,7 @@ public class PlayerCombat : MonoBehaviour, IDamageable
         StartHitStop(hitStop);
         ApplyCameraShake(shakeForce, shakeDuration, source, shakeType);
     }
-    public void TakeDamage(float damage, float postureDamage, GameObject damageGiver)
+    public void TakeDamage(GameObject damageGiver, AttackData attackData)
     {
         if (_playerController._isDead) return;
 
@@ -95,7 +94,7 @@ public class PlayerCombat : MonoBehaviour, IDamageable
         if (IsBlockSuccesful(damageGiver.transform))
         {
             _impulseShape = CinemachineImpulseDefinition.ImpulseShapes.Bump;
-            damage *= ((100 - _blockData._blockDirections[blockDirectionIndex]._damageAbsorption) / 100);
+            attackData.damage *= ((100 - _blockData._blockDirections[blockDirectionIndex]._damageAbsorption) / 100);
             SFXManager.instance.PlaySFX(_blockData._blockSFXPrefab, _audioSource);
             SpawnVFX(_blockData._blockVFXPrefab, _attackOrigin);
         }
@@ -105,11 +104,11 @@ public class PlayerCombat : MonoBehaviour, IDamageable
             SFXManager.instance.PlaySFX(_takeDamageSFX, _audioSource);
             SpawnVFX(_bloodVFX, transform);
 
-            float knockbackDirection = Mathf.Sign(transform.position.x - enemy.transform.position.x);
-            _knockbackCoroutine = StartCoroutine(ApplyKnockback(knockbackDirection, enemy._attackData.knockbackForce, enemy._attackData.knockbackDuration, damageGiver));
+            float knockbackDirection = Mathf.Sign(transform.position.x - damageGiver.transform.position.x);
+            _knockbackCoroutine = StartCoroutine(ApplyKnockback(knockbackDirection, attackData.knockbackForce, attackData.knockbackDuration, damageGiver));
         }
         ApplyCameraShake(0.2f, 0.2f, _impulseSource, _impulseShape);
-        _healthComponent.targetHealth = _healthComponent.health - damage;
+        _healthComponent.targetHealth = _healthComponent.health - attackData.damage;
         _healthComponent.targetHealth = Mathf.Clamp(_healthComponent.targetHealth, 0, _healthComponent.maxHealth);
         StartCoroutine(_healthComponent.SetHealth());
         if (IsBlockSuccesful(damageGiver.transform) && _blockData._blockDirections[blockDirectionIndex]._damageAbsorption == 100)
@@ -218,7 +217,7 @@ public class PlayerCombat : MonoBehaviour, IDamageable
             _impulseShape = CinemachineImpulseDefinition.ImpulseShapes.Explosion;
             enemy.TryGetComponent<CinemachineImpulseSource>(out CinemachineImpulseSource source);
             ApplyCameraShake(0.25f, 0.15f, source, _impulseShape);
-            enemy.GetComponent<IDamageable>().TakeDamage(currentAttackData.damage, currentAttackData.postureDamage, gameObject);
+            enemy.GetComponent<IDamageable>().TakeDamage(gameObject, currentAttackData);
             SFXManager.instance.PlaySFX(_weaponData.attackDatas[_attackIndex].AttackSFX, _audioSource); 
         }
         StartHitStop(_weaponData.attackDatas[attackDataIndexInWeaponData].hitStop);

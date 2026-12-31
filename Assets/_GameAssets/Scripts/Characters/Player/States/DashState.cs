@@ -8,7 +8,6 @@ public class DashState : IState<PlayerController>
     {
         IsFinished = false;
         context._animManager.PlayAnim("Dash", 0.1f);
-        context.Dash();
     }
 
     public void ExitState(PlayerController context)
@@ -22,6 +21,12 @@ public class DashState : IState<PlayerController>
 
     public void UpdateState(PlayerController context)
     {
+        if (context._onWall && !context._edgeGrabLock)
+        {
+            context.ChangeState(context._onWallState);
+            Finish();
+            return;
+        }
 
         if (context.IsAttackTriggered() && !IsFinished)
         {

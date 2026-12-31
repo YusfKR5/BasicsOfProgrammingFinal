@@ -21,7 +21,6 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float _wallJumpForceX;
     public float _edgeGrabLockTime = 0.2f;
     public float _edgeGrabLockTimer;
-    [SerializeField] private float _climbDuration = 1.2f;
 
     [Header("Checks")]
     public bool _isMoving;
@@ -35,6 +34,7 @@ public class PlayerController : MonoBehaviour
     public bool _edgeGrabLock;
     public bool _isClimbing;
     public bool _isWallJumpLocked;
+    private bool _touchingToWall;
 
     [Header("SFX")]
     public AudioClip _estusSFX;
@@ -76,6 +76,7 @@ public class PlayerController : MonoBehaviour
     public DeathState _deathState;
     public OnWallState _onWallState;
     public WallJumpState _wallJumpState;
+    public FallState _fallState;
 
     [Header("LayerMask")]
     public LayerMask _groundLayer;
@@ -92,7 +93,6 @@ public class PlayerController : MonoBehaviour
     [HideInInspector] public float _colliderSizeYWhileCrouching = 1.4f;
     [HideInInspector] public Vector2 moveVector;
     private Coroutine _stateSfxRoutine;
-    private RigidbodyInterpolation2D _oldInterpolation;
     private void Awake()
     {
         _rigidbody.sharedMaterial = _physicsMaterial;
@@ -112,6 +112,7 @@ public class PlayerController : MonoBehaviour
         _deathState = new DeathState();
         _onWallState = new OnWallState();
         _wallJumpState = new WallJumpState();
+        _fallState = new FallState();
 
         _stateMachine.Initialize(this, _idleState);
 
@@ -256,26 +257,34 @@ public class PlayerController : MonoBehaviour
         _rigidbody.DOKill();
         _rigidbody.linearVelocity = Vector2.zero;
         _rigidbody.bodyType = RigidbodyType2D.Kinematic;
-        _oldInterpolation = _rigidbody.interpolation;
-        _rigidbody.interpolation = RigidbodyInterpolation2D.None; // ýþýnlanma yumuþatýlmasýn
 
         _animManager.PlayAnim("Climb");
     }
-
-    // Animation event
     public void ClimbStep(int frame)
     {
+
+        //Called on animation event.
         if (!_isClimbing) return;
 
-        Vector2 step = frame switch
+        Vector2 step;
+        switch (frame)
         {
-            2 or 3 => new Vector2(0f, 1.3f / 3f + 0.1f),
-            4 => new Vector2(0f, 1.3f / 3f + 0.5f),
-            5 => new Vector2(0.65f, 0.15f),  // sadece x
-            7 => new Vector2(0f, 0.81f),  // sadece y
-            _ => Vector2.zero
-        };
-
+            case 2 or 3:
+                step = new Vector2(0f, 1.3f / 3f + 0.1f);
+                break;
+            case 4:
+                step = new Vector2(0f, 1.3f / 3f + 0.5f);
+                break;
+            case 5:
+                step = new Vector2(0.65f, 0.15f);
+                break;
+            case 7:
+                step = new Vector2(0f, 0.81f);
+                break;
+            default:
+                step = Vector2.zero;
+                break;
+        }
         step.x *= _facingRight ? 1f : -1f;
         transform.position += (Vector3)step;
     }
@@ -287,7 +296,6 @@ public class PlayerController : MonoBehaviour
         _isClimbing = false;
 
         _rigidbody.bodyType = RigidbodyType2D.Dynamic;
-        _rigidbody.interpolation = _oldInterpolation;
         _edgeGrabLockTimer = _edgeGrabLockTime;
         LeaveWall();
         ChangeState(_idleState);
@@ -298,12 +306,17 @@ public class PlayerController : MonoBehaviour
     _isClimbing = false;
 
     _rigidbody.bodyType = RigidbodyType2D.Dynamic;
-    _rigidbody.interpolation = _oldInterpolation;
 }
     public void Dash()
     {
-        Vector2 dashDirection = _facingRight ? Vector2.right : Vector2.left;
-        _rigidbody.linearVelocity = dashDirection * _dashSpeed;
+        //Called on animation event.
+        if (_touchingToWall)
+        {
+            float direction = _facingRight ? -1f : 1f;
+            _rigidbody.position -= new Vector2(0.25f * direction, 0f);
+        }
+        float dashDirection = _facingRight ? 1f : -1f;
+        _rigidbody.linearVelocity = new Vector2(dashDirection * _dashSpeed, _rigidbody.linearVelocity.y);
     }
     public void EndDash()
     {
@@ -430,6 +443,7 @@ public class PlayerController : MonoBehaviour
         _rigidbody.sharedMaterial = _physicsMaterial;
         _collider.sharedMaterial = _physicsMaterial;
         _onWall = false;
+        _touchingToWall = false;
     }
     private void OnCollisionEnter2D(Collision2D c)
     {
@@ -440,6 +454,7 @@ public class PlayerController : MonoBehaviour
 
         if (collision.gameObject.CompareTag("Wall"))
         {
+            _touchingToWall = true;
             if (_isClimbing || _stateMachine._currentState == _onWallState) return;
 
             Transform edge1 = collision.transform.Find("Edge");
@@ -452,9 +467,9 @@ public class PlayerController : MonoBehaviour
 
             if (Mathf.Min(d1, d2) <= 1.3f && _edgeGrabLockTimer <= 0f)
             {
-                float toEdge = edge.position.x - transform.position.x;
+                float edgeDirection = edge.position.x - transform.position.x;
 
-                if (_facingRight ? toEdge > 0f : toEdge < 0f) // sadece köþeye bakýyorsa tutun
+                if (_facingRight ? edgeDirection > 0f : edgeDirection < 0f)
                 {
                     _grabbedEdge = edge;
                     ChangeState(_onWallState);
@@ -470,6 +485,7 @@ public class PlayerController : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Wall"))
         {
+            _touchingToWall = false;
             _rigidbody.sharedMaterial = _physicsMaterial;
             _collider.sharedMaterial = _physicsMaterial;
         }

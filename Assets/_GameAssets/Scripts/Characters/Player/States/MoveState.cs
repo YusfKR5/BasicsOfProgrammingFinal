@@ -22,6 +22,11 @@ public class MoveState : IState<PlayerController>
 
     public void UpdateState(PlayerController context)
     {
+        if (!context._playerInput.Player.Jump.WasPressedThisFrame() && !context._isGrounded && !context._onWall)
+        {
+            context.ChangeState(context._fallState);
+            return;
+        }
         if (context._playerInput.Player.Block.WasPressedThisFrame())
         {
             context.ChangeState(context._blockState);

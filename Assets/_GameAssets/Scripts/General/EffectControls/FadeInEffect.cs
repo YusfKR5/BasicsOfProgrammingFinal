@@ -4,34 +4,43 @@ using UnityEngine.UI;
 
 public class FadeInEffect : MonoBehaviour
 {
-    public AnimationCurve alphaCurve;
-    private float time = 0f;
+    public AnimationCurve fadeInCurve;
+    public AnimationCurve fadeOutCurve;
+    public bool fadeInAfterStart;
+    [SerializeField] private EnemyCombat enemy;
     private void OnEnable()
     {
-        if (TryGetComponent<Image>(out Image image))
+        if (enemy != null)
         {
-            Color color = GetComponent<Image>().color;
-            GetComponent<Image>().color = new Color(color.r, color.g, color.b, 0f);
+            enemy.EnemyDeath += FadeOut;
+            enemy.GetComponent<PhaseTransition>().PhaseStart += FadeIn;
         }
-        else if (TryGetComponent<TextMeshProUGUI>(out TextMeshProUGUI tmp))
+        if (fadeInAfterStart)
         {
-            Color color = GetComponent<TextMeshProUGUI>().color;
-            GetComponent<TextMeshProUGUI>().color = new Color(color.r, color.g, color.b, 0f);
+            UIManager.instace.SetAlpthaToValue(0);
+        }
+    }
+    private void OnDisable()
+    {
+        if (enemy != null)
+        {
+            enemy.EnemyDeath -= FadeOut;
+            enemy.GetComponent<PhaseTransition>().PhaseStart -= FadeIn;
         }
     }
     void Update()
     {
-        if (TryGetComponent<Image>(out Image image))
+        if (fadeInAfterStart)
         {
-            Color color = GetComponent<Image>().color;
-            GetComponent<Image>().color = new Color(color.r, color.g, color.b, alphaCurve.Evaluate(time));
-            time += Time.deltaTime;
+            FadeIn();
         }
-        else if (TryGetComponent<TextMeshProUGUI>(out TextMeshProUGUI tmp))
-        {
-            Color color = GetComponent<TextMeshProUGUI>().color;
-            GetComponent<TextMeshProUGUI>().color = new Color(color.r, color.g, color.b, alphaCurve.Evaluate(time));
-            time += Time.deltaTime;
-        }
+    }
+    public void FadeIn()
+    {
+        StartCoroutine(UIManager.instace.FadeInOut(gameObject, fadeInCurve));
+    }
+    public void FadeOut()
+    {
+        StartCoroutine(UIManager.instace.FadeInOut(gameObject, fadeOutCurve));
     }
 }

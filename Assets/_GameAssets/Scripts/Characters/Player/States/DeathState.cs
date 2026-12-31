@@ -7,7 +7,7 @@ public class DeathState : IState<PlayerController>
     public bool allowsMovement => false;
     public void EnterState(PlayerController context)
     {
-        context.GetComponent<IDamageable>().Death();
+        context.GetComponent<IKillable>().Death();
     }
 
     public void ExitState(PlayerController context)
